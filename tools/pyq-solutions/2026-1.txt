@@ -1,0 +1,357 @@
+## 1 | ga | Verbal Aptitude: antonyms
+H: A protagonist is the leading character of a story.
+H: Who opposes the hero?
+S: The opponent of the protagonist is the **antagonist** → **(B)**.
+
+## 2 | ga | Spatial Aptitude: tiling
+H: Both tiles have 4 squares, so any shape built from them has a multiple of 4 squares.
+H: Count the squares in each option.
+S: (A) 2 × 4 = 8 (two squares or two bars) ✓. (B) 3 × 4 = 12 (three bars) ✓. (D) 4 × 5 = 20 (five vertical bars) ✓.
+(C) 3 × 5 = 15 is not a multiple of 4 → cannot be built → **(C)**.
+
+## 3 | ga | Quantitative Aptitude: knock-out tournament
+H: Every game eliminates exactly one player.
+H: How many players must be eliminated?
+S: 63 of the 64 players must lose once → **63** games → **(C)**.
+
+## 4 | ga | Quantitative Aptitude: constraints
+H: Fill the compulsory and minimum credits first.
+H: The upper limit is 70.
+S: Electives $\le 70 - 15 - 20 - 10 = 25$ → **(D)**.
+
+## 5 | ga | Analytical Aptitude: logic
+H: Statement: Teacher in room → (all stand AND all silent).
+H: The contrapositive is valid; the converse is not.
+S: (A) is the contrapositive ✓. (B) and (D) are parts of the conclusion ✓.
+(C) "all standing → teacher in room" is the converse, not necessarily true → **(C)**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: Does the passage say combinatorics is ALWAYS used?
+H: It says "often, in such models… probabilities… average values".
+S: P claims "always" — the passage says only "sometimes" → False. Q restates the last sentences → True → **(B)**.
+
+## 7 | ga | Spatial Aptitude: orthographic views
+H: Front view: a tall column on the left and a lower two-level block on the right.
+H: Top view: an L-shaped footprint, full width at the back and only the left part at the front.
+S: Check each solid against both views. Only (iv) has the tall block at the back-left, a two-step lower block to its right, and the front-right corner empty, so it produces exactly the front and top views of Panel I. The other solids fail either the step pattern in the front view or the L-footprint in the top view → **(D)**.
+
+## 8 | ga | Quantitative Aptitude: piecewise functions
+H: $H_K(S)$ is 0 up to K and then rises with slope 1.
+H: The graph rises from S = 10 and becomes flat from S = 20.
+S: $H_{10}$ starts the slope-1 rise at 10; subtracting $H_{20}$ cancels the slope after 20, leaving a constant 10.
+$N(S) = H_{10}(S) - H_{20}(S)$ → **(A)**.
+
+## 9 | ga | Analytical Aptitude: logical deduction
+H: Jakub's round-4 throw was the best of that round, yet Vesely was 2nd after round 4.
+H: So Vesely's best came before round 4, but not in rounds 1–2.
+S: After round 4, Vesely (2nd) was ahead of Jakub, so Vesely's best throw must have come before round 4. Rounds 1 and 2 had no medal-winning throws from him (i), so it was round **3**. Jakub later overtook him (in round 5; both fouled in round 6) → **(A)**.
+
+## 10 | ga | Quantitative Aptitude: probability
+H: Count ordered pairs (a, b) with a | b.
+H: a = 1 → 6 choices, a = 2 → 3, a = 3 → 2, a = 4, 5, 6 → 1 each.
+S: Favourable $= 6 + 3 + 2 + 1 + 1 + 1 = 14$ of 36 → $\frac{14}{36} = \frac{7}{18}$ → **(C)**.
+
+## 11 | em | Probability: Pólya urn
+H: Equal colours after 2 steps means 2 red and 2 blue: one red pick and one blue pick.
+H: Order RB or BR.
+S: RB: $\frac12\cdot\frac13$ (after a red pick the urn is 2R, 1B). BR: $\frac12\cdot\frac13$.
+Total $= \frac16 + \frac16 = \frac13$ → **(B)**.
+
+## 12 | em | Combinatorics: parity matrices
+H: Fill the top-left 3×3 freely.
+H: The last column and last row are forced by parity, and the corner is consistent.
+S: The 9 free cells give $2^9$ choices; the 4th entry of each row and column is forced, and the bottom-right corner is the same from both directions.
+$2^9 = \mathbf{512}$ → **(A)**.
+
+## 13 | em | Eigenvalues
+H: Think of the identity matrix.
+H: Multiplicity can never exceed the matrix size.
+S: $I_n$ has eigenvalue 1 with multiplicity n, and the characteristic polynomial has degree n → **n (A)**.
+
+## 14 | coa | Addressing modes
+H: Immediate = value inside the instruction.
+H: Base + index walks an array; base + displacement reaches a field at a fixed offset.
+S: Immediate → constant (4); indirect → pointer (2); base with index → array element (1); base with offset → record field (3) → **(B)**.
+
+## 15 | coa | Load-store architecture
+H: In a load-store ISA, ALU instructions work only on registers.
+H: Memory is touched only by LOAD and STORE.
+S: Load X and Y into registers, ADD in registers, STORE the result to Z → **(D)**.
+
+## 16 | coa | Pipeline hazards
+H: A true data dependence: one instruction needs a value another one produces.
+H: Read-after-read never conflicts.
+S: Read-after-write is a true dependence that causes data hazards in the in-order pipeline. (WAR and WAW are name dependences that matter only for out-of-order execution) → **(B)**.
+
+## 17 | algo | Master theorem
+H: First solve $T_2$: a = 5, b = 4 → $n^{\log_4 5} \approx n^{1.16}$, which dominates log n.
+H: Then $T_1 = 4T_1(n/2) + \Theta(n^{1.16})$.
+S: $T_2(n) = \Theta(n^{\log_4 5})$. For $T_1$: $n^{\log_2 4} = n^2$, which dominates $n^{1.16}$ (case 1) → $T_1(n) = \Theta(n^2)$ → **(A)**.
+
+## 18 | cn | TCP connection management
+H: TCP uses a three-way handshake and is full-duplex.
+H: Either side may close, and both may close at once.
+S: (A) ✗ three-way. (B) ✗ either side can close first. (C) ✗ full-duplex. (D) ✓ simultaneous close is part of the TCP state machine → **(D)**.
+
+## 19 | cn | HTTP/1.1
+H: HTTP/1.1 has persistent connections and pipelining.
+H: A TCP connection goes to ONE server.
+S: (A) ✓ persistent connection. (B) ✗ different servers need different connections. (C) ✓ pipelining. (D) ✓ many pages from the same server over one persistent connection → **A, C, D**.
+
+## 20 | em | Null space
+H: A non-zero vector in the null space means M is singular.
+H: The null space is a subspace: it also contains 2v, 3v, …
+S: (B) ✓ det = 0. (A) ✗. (C) ✗ — the rank can be anything up to n − 1. (D) ✓ — e.g. v and 2v → **B, D**.
+
+## 21 | dl | Boolean algebra: XOR
+H: Build the truth table of F for PQ = 00, 01, 10, 11.
+H: The result 1, 0, 0, 1 is XNOR.
+S: 00: 1 ⊕ 0 = 1; 01: 1 ⊕ 1 = 0; 10: 0 ⊕ 0 = 0; 11: 1 ⊕ 0 = 1 → $F = \overline{P\oplus Q}$.
+Equivalent: (A) ✓ and (C) $\bar P \oplus Q$ ✓. (D) $\bar P\oplus\bar Q = P\oplus Q$ ✗ → **A, C**.
+
+## 22 | dl | Sign-magnitude overflow
+H: The 8-bit sign-magnitude range is −127 … +127.
+H: X = 1|0110100 = −52, Y = 0|1001100 = +76.
+S: X + Y = 24 ✓. X − Y = −128 ✗ overflow. −X + Y = 128 ✗ overflow. −X − Y = −24 ✓ → **B, C**.
+
+## 23 | algo | Heaps: leaf indices
+H: In a 1-indexed heap of n nodes, the leaves are ⌊n/2⌋+1 … n.
+H: For odd n, ⌊n/2⌋ = (n−1)/2.
+S: Leaves: (n+1)/2 … n. So (n+1)/2 and n are leaves; (n−1)/2 and (n−3)/2 are internal → **B, C**.
+
+## 24 | algo | Hashing: linear probing
+H: h(x) = (x + 7) mod 11; on a collision try the next slot.
+H: Track the table after each insert.
+S: 1 → 8. 13 → 9. 22 → 7. 15 → 0. 11 → 7 (taken), 8, 9 (taken) → 10. 24 → 9 (taken), 10 (taken), 0 (taken) → 1.
+Filled: 0, 1, 7, 8, 9, 10. Among the options only slot **2** is empty → **C**.
+
+## 25 | toc | Ambiguity
+H: Try "abb": where does the middle b come from?
+H: S → aSbS with the first S → bS, or the second S → bS.
+S: abb = a·(S = ε)·b·(S = b) and also a·(S = b)·b·(S = ε) → two parse trees, so the grammar is ambiguous (A ✓, B ✓).
+abab has a single parse (C ✓). CFG membership and the language are decidable (D ✗) → **A, B, C**.
+
+## 26 | toc | Subset construction
+H: An NFA with n states gives a DFA with at most 2ⁿ states.
+H: 2⁶ = 64.
+S: The minimal DFA has between 1 and 64 states; 32 and 1 are possible, but 65 and 128 are impossible → **B, D**.
+
+## 27 | cd | Error types
+H: An unterminated string literal is caught by the lexer.
+H: Assigning char* to int* is a type error.
+S: S1: missing closing quote → lexical error. S2 is fine (the ';' is inside the string). S3: type mismatch → semantic error → **(C)**.
+
+## 28 | cd | LL(1) grammars
+H: LL(1) parsers are predictive: no backtracking.
+H: Left recursion and common prefixes both break LL(1).
+S: (A) ✗. (B) ✗ (it must NOT be left-recursive). (C) ✓. (D) ✗ — SLR handles grammars that LL(1) cannot → **C**.
+
+## 29 | os | Deadlocks
+H: The Banker's algorithm avoids deadlock dynamically; it does not prevent it.
+H: Assignment edge: resource → process.
+S: (A) FALSE (avoidance, not prevention). (B) true. (C) FALSE (process → resource is a request edge). (D) true → **A, C**.
+
+## 30 | db | Functional dependencies
+H: Augmentation: adding attributes to the left side keeps an FD valid.
+H: Combine P → R and Q → S on PQ.
+S: (C) ✓ PQ → R and PQ → S give PQ → RS. (D) ✓ augmentation.
+(A) ✗ Q → R is not implied. (B) ✗ e.g. R = f(P, Q) needing both → **C, D**.
+
+## 31 | db | Normalisation and dependency preservation
+H: 3NF synthesis always preserves dependencies and is lossless.
+H: BCNF can lose dependencies.
+S: (A) ✓. (B) ✓ (1NF needs no decomposition). (C) ✓ e.g. R(A,B,C) with AB → C, C → B. (D) ✗ — a 3NF decomposition is also 2NF and preserves dependencies → **A, B, C**.
+
+## 32 | em | Continuity
+H: $\log(1/x) = -\log x \to +\infty$ as $x\to0^+$.
+H: The limit must equal f(0) = 3.
+S: $\lim_{x\to0^+} c_1e^x - c_2\ln(1/x)$ is finite only if $c_2 = 0$; then it is $c_1 = 3$.
+$c_1 + c_2 = \mathbf{3}$.
+
+## 33 | algo | Full binary trees
+H: A full binary tree with n nodes has (n − 1)/2 internal nodes.
+H: Make it a "caterpillar": each internal node has one leaf child.
+S: Internal nodes $= (23-1)/2 = 11$. A chain of 11 internal nodes, each with one leaf, has height **11**.
+
+## 34 | pds | C: scope and shadowing
+H: The inner `int i` exists only inside the if-block.
+H: printf is outside that block.
+S: The loop changes only the inner i (and j). The printf uses the parameter i = 9 → **9**.
+
+## 35 | os | Deadlock avoidance by resource count
+H: Worst case: every process holds 1 instance and waits for its 2nd.
+H: One extra instance breaks the circular wait.
+S: $k = 5\times(2-1) + 1 = \mathbf{6}$.
+
+## 36 | coa | IEEE 754 addition
+H: Decode: X = 0x35C00000 → exponent 0x6B = 107, mantissa 1.1₂; Y = 0x34A00000 → exponent 105, mantissa 1.01₂.
+H: Align Y to exponent 107 by shifting right 2 places.
+S: $X = 1.1_2\times2^{-20}$, $Y = 1.01_2\times2^{-22} = 0.0101_2\times2^{-20}$.
+Sum $= 1.1101_2\times2^{-20}$: sign 0, exponent 107 = 01101011, mantissa 1101 000…
+Bits: 0011 0101 1110 1000 0… = **0x35E80000** → **(C)**.
+
+## 37 | dl | Sequential circuits: D flip-flop inputs
+H: For D flip-flops, D = next state.
+H: Read the minterms of $Q_1^+$ and $Q_0^+$ from the table (P Q1 Q0).
+S: $Q_1^+ = 1$ at 001, 010, 011, 111 → $D_1 = \bar PQ_1 + \bar PQ_0 + Q_1Q_0$.
+$Q_0^+ = 1$ at 000, 010, 011, 110 → $D_0 = \bar P\bar Q_0 + \bar PQ_1 + Q_1\bar Q_0$ → **(B)**.
+
+## 38 | coa | Cache tag size
+H: Direct mapped: lines = 2²³/2⁷ = 2¹⁶, so index = 16 bits, offset = 7 bits.
+H: K-way: the number of sets drops by K = 2ᴸ, so the index loses L bits.
+S: $M = 32 - 16 - 7 = 9$. Set-associative: index $= 16 - L$, so $N = 9 + L = M + L$ → **(A)**.
+
+## 39 | pds | Recursion on linked lists
+H: The list is non-empty; the base case is the last node.
+H: Recurse on the rest of the list.
+S: If head->next == NULL return 1; else return 1 + getListSize(head->next). Options with head == NULL would return 1 for an empty list (overcounting), and recursing on head never terminates → **(B)**.
+
+## 40 | algo | BST insertion order
+H: A complete BST on 1…15 is perfect: root 8, then 4 and 12.
+H: Each node must be inserted after its ancestors.
+S: Insert 1 = 8; insert 2 = 4 or 12; insert 3 = the other of 4/12, or a child of the second (2, 6 or 10, 14).
+5 is at depth 3 (a leaf under 6), so it needs 8, 4 and 6 before it — it can't be 3rd → **(D)**.
+
+## 41 | algo | Shortest paths with limited length
+H: d_{k+1} allows every path that d_k allows (and more).
+H: For S2 try a vertex u that is far from s in edge count.
+S: S1 ✓ monotone. S2 ✗: s–a (1), a–u (1), u–v (1), s–v (10). The shortest s→v path is s-a-u-v and uses (u, v), but $d_1(u) = \infty > d_1(v) = 10$ → **(A)**.
+
+## 42 | cd | Common subexpressions
+H: An expression is redundant in a block if it is available on EVERY incoming path with its operands unchanged.
+H: B3 redefines b; only B3 computes c + m.
+S: g*k: computed in B2 and in B3, with g, k not changed → redundant in B4 ✓.
+b+i: computed in B1, but B3 redefines b → not available.
+c+m in B5: comes only via B3, not via B2 → not available → B4 {g*k}, B5 { } → **(D)**.
+
+## 43 | db | Relational calculus to algebra
+H: ⟨u, v⟩ ∈ R means u = R.P, v = R.Q.
+H: ⟨v, w⟩ ∈ S means S.X = v = R.Q.
+S: Join on S.X = R.Q, then project P: $\Pi_P(S \bowtie_{S.X = R.Q} R)$ → **(B)**.
+
+## 44 | cn | TCP slow start
+H: cwnd doubles every RTT (1 ms): 1, 2, 4, …
+H: In RTT number n (starting at t = n ms) segments $2^n \ldots 2^{n+1}-1$ are sent.
+S: Segment 2000 lies in [1024, 2047], which is the window sent at t = 10 ms (cwnd 1024, below ssthresh) → $10 \le t < 11$ → **(B)**.
+
+## 45 | cn | Sliding window: utilisation
+H: $T_t = 1000/10^5 = 10$ ms; $T_p = 100$ ms.
+H: For 100% utilisation: $W\cdot T_t \ge T_t + 2T_p$.
+S: $W \ge \frac{10 + 200}{10} = 21$ → **21 (B)**.
+
+## 46 | em | Calculus: piecewise analysis
+H: Split into x ≥ 0 and x < 0.
+H: x ≥ 0: f = (−x/2)(x/2); x < 0: f = (−3x/2)(3x/2).
+S: $f(x) = -\frac{x^2}{4}$ for x ≥ 0 and $-\frac{9x^2}{4}$ for x < 0: f ≤ 0 with f(0) = 0 → local maximum ✓ (A); no local minimum (B ✗).
+$f'(x) = -x/2$ or $-9x/2$, both → 0 at 0: f' is continuous ✓ (C).
+f'' jumps from −9/2 to −1/2 at 0: f' is not differentiable at 0 ✓ (D) → **A, C, D**.
+
+## 47 | em | Vertex cover
+H: If v ∉ S, every neighbour of v must be in S.
+H: Compare deg(v) with |S| = k.
+S: (A) ✓: deg(v) ≥ k + 1 and v ∉ S would force ≥ k + 1 vertices into S.
+(B), (C), (D) ✗: e.g. G = K₃ has k = 2, and a vertex on an edge (a clique of size 2) or on paths/cycles may be left out of S → **A**.
+
+## 48 | dl | K-map minimisation
+H: Essential prime implicants: $\bar PS$ (1, 3, 5, 7) and $Q\bar R$ (4, 5, 12, 13).
+H: Remaining minterms 2, 10, 14 need two more terms.
+S: Candidates: $\bar P\bar QR$ (2, 3), $\bar QR\bar S$ (2, 10), $PR\bar S$ (10, 14), $PQ\bar S$ (12, 14).
+Covers of {2, 10, 14} with two terms: $\bar P\bar QR + PR\bar S$ (B ✓) or $\bar QR\bar S + PQ\bar S$ (D ✓). (A) misses 14; (C) misses 2 → **B, D**.
+
+## 49 | algo | MST properties
+H: Cycle property: the heaviest edge of a cycle is in no MST.
+H: Cut property: the lightest edge at a vertex crosses the cut {v} and is in every MST.
+S: (A) ✓, (D) ✓.
+(B) ✗ the lightest edge of a cycle may be avoided via an even lighter path elsewhere. (C) ✗ a vertex of degree 1 must keep its only (largest) edge → **A, D**.
+
+## 50 | algo | DFS on a DAG
+H: In a DAG there are no back edges.
+H: DFS intervals are either nested or disjoint.
+S: (B) means v is an ancestor of u: the edge u→v would be a back edge → a cycle, so it can NEVER happen.
+(D) has overlapping but not nested intervals — never possible in DFS.
+(A) tree/forward edge and (C) cross edge are possible → **B, D**.
+
+## 51 | toc | Closure properties
+H: Every regular language is context-free.
+H: Take L₂ = ∅ to see that L₁ can be anything.
+S: (C) ✓ L₂ is regular, hence context-free.
+With L₂ = ∅, L₁ ∩ L₂ = ∅ is regular for any L₁, so L₁ may be non-CF → (A), (B), (D) ✗ → **C**.
+
+## 52 | toc | CFG: counting a's and b's
+H: B → aBb | ab produces equal a's and b's.
+H: Each A-production adds one more a than b; S's fixed part is balanced.
+S: S: aba…bba has 3a, 3b. A → aaBBAb: +1 (a over b); A → bBabaa: +1. So $n_1 - n_2 = $ number of A-expansions ≥ 2 → B ✓, A ✗.
+Ratio: in each A-production a ≤ 2·b (2 vs 1, 3 vs 2), B's are 1:1, and S's fixed part is 3:3, so $n_1 \le 2n_2$ → D ✓, C ✗ → **B, D**.
+
+## 53 | cd | Syntax-directed definitions
+H: Both grammars generate "type id id … id".
+H: SDD1 passes V.type down (inherited); SDD2 passes D.type up (synthesized).
+S: (A) ✓ the same language. (B) ✓ SDD2 is S-attributed. (C) ✗ SDD1 also has synthesized attributes (T.type, D.type). (D) ✓ both put every id with the declared type → **A, B, D**.
+
+## 54 | coa | TLB, page table and cache
+H: A TLB hit means the page is in memory; no page-table walk happens.
+H: A page-table miss is a page fault: the page is not in memory, so its cache blocks were invalidated.
+S: (B) TLB hit followed by a page-table miss is impossible. (C) a page fault followed by a cache hit is impossible (the blocks are invalid).
+(A) and (D) can happen → NEVER: **B, C**.
+
+## 55 | algo | Bipartite graphs
+H: 2-colourable ⇔ bipartite ⇔ no odd cycle.
+H: BFS/DFS colouring is linear.
+S: (A) ✗. (B) ✓ (e.g. C₄). (C) ✓ BFS in Θ(|V| + |E|). (D) ✗ not optimal → **B, C**.
+
+## 56 | cn | CIDR allocation
+H: 6000 addresses need a /19 block (8192).
+H: A /19 must start at a third-octet value that is a multiple of 32, inside 202.16.0.0 – 202.17.255.255.
+S: (A) 202.16.0.0 ✓. (B) 202.17.64.0 ✓. (C) 202.16.32.0 ✓. (D) 202.17.24.0 — 24 is not a multiple of 32 ✗ → **A, B, C**.
+
+## 57 | em | Counting matchings in a path
+H: Let m(n) be the number of matchings of the path on n vertices (including the empty one).
+H: The last vertex is either unmatched or matched to its neighbour: m(n) = m(n−1) + m(n−2).
+S: m(1) = 1, m(2) = 2, then 3, 5, 8, 13, 21, **34** for n = 8.
+
+## 58 | em | Expectation
+H: Group the values by probability.
+H: E[X] = Σ x·P(x).
+S: $\frac{1+2+5+7}{6} + \frac{3+4+6+8}{12} = \frac{15}{6} + \frac{21}{12} = 2.5 + 1.75 = \mathbf{4.25}$.
+
+## 59 | os | Disk access time
+H: 15000 rpm → 4 ms per rotation; average latency 2 ms; transfer of one sector = 4/400 = 0.01 ms.
+H: Seek: 0→5→12→7 = 5 + 7 + 5 tracks.
+S: Seek $= 17$ ms. Per sector $2 + 0.01 = 2.01$ ms × 30 sectors $= 60.3$ ms.
+Total $= 17 + 60.3 = \mathbf{77.3}$ ms.
+
+## 60 | coa | Structural hazards
+H: An instruction needing t ns in EX occupies ⌈t⌉ cycles → ⌈t⌉ − 1 stall cycles.
+H: Multiply by the count of each type.
+S: LOAD 1×15 = 15; IMUL 1×10 = 10; IDIV 2×5 = 10; FADD 1×10 = 10; FSUB 1×5 = 5; FMUL 2×15 = 30; FDIV 3×5 = 15; others 0.
+Total $= \mathbf{95}$ stall cycles.
+
+## 61 | algo | Recursion: iterated logarithm
+H: bar(n) = ⌊log₂ n⌋.
+H: foo(n) = 1 + foo(⌊log₂ n⌋): count how many logs reach 1.
+S: foo(1) = 1, foo(2) = 2, foo(4) = 3, foo(16) = 4, foo(2¹⁶) = 5.
+The smallest n with ⌊log₂ n⌋ = 16 is $2^{16} = \mathbf{65536}$.
+
+## 62 | algo | Tree traversals
+H: Rebuild the BST from the preorder (insert in that order).
+H: Postorder = left, right, root.
+S: Tree: 50 → left 25 (13, 40 (30, 47)), right 75 (60 (→70), 80 (77)).
+Postorder: 13, 30, 47, 40, 25, **70, 60**, 77, 80, 75, 50 → 60 is at position **7**.
+
+## 63 | os | fork() in a loop
+H: After fork, the parent breaks and prints; the child continues the loop.
+H: The chain is parent → child → grandchild → …
+S: i = 0: P forks C1, P breaks and prints. C1 at i = 1 forks C2, breaks and prints. C2 at i = 2 forks C3, breaks and prints. C3 leaves the loop (i = 3) and prints.
+Total **4**.
+
+## 64 | os | FCFS waiting time
+H: Merge the arrivals in time order: A 10, C 11, A 20, C 22, …
+H: Waiting = start − arrival.
+S: Schedule: A1 10–16, C1 16–24, A2 24–30, C2 30–38, A3 38–44, C3 44–52, A4 52–58, C4 58–66, A5 66–72, C5 72–80.
+Waits: 0, 5, 4, 8, 8, 11, 12, 14, 16, 17 → total 95 → average **9.5** s.
+
+## 65 | db | Counting superkeys
+H: A superkey contains AB or AC.
+H: Use inclusion–exclusion.
+S: Containing AB: $2^2 = 4$ (C, D free). Containing AC: 4. Containing ABC: 2.
+$4 + 4 - 2 = \mathbf{6}$.
