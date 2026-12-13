@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GateMentor — GATE CS & DA preparation</title>
+  <meta name="description" content="GATE CS and Data Science & AI preparation: hint-first practice questions, timed mock tests, syllabus tracker, formula flashcards and study timer. Free, works offline.">
+  <meta name="theme-color" content="#1d2a5b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="icons/icon.svg" alt="" width="30" height="30">
+      <span>Gate<b>Mentor</b></span>
+    </a>
+    <div class="paper-switch" role="group" aria-label="Choose GATE paper">
+      <button data-paper="CS">CS</button>
+      <button data-paper="DA">DA</button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a href="#/practice" data-tab="practice"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.9V16h5v-.2c0-.8.4-1.5 1-1.9A6 6 0 0 0 12 3z"/></svg><span>Practice</span></a>
+    <a href="#/tests" data-tab="tests"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M8.5 13l2.5 2.5 4.5-5"/></svg><span>Tests</span></a>
+    <a href="#/syllabus" data-tab="syllabus"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span>Syllabus</span></a>
+    <a href="#/cards" data-tab="cards"><svg viewBox="0 0 24 24"><path d="M8 8h12v12H8zM4 16V4h12"/></svg><span>Cards</span></a>
+    <a href="#/timer" data-tab="timer"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg><span>Timer</span></a>
+  </nav>
+
+  <script src="vendor/katex/katex.min.js" defer></script>
+  <script src="vendor/katex/auto-render.min.js" defer></script>
+  <script src="data/syllabus.js" defer></script>
+  <script src="data/questions-ga.js" defer></script>
+  <script src="data/questions-cs.js" defer></script>
+  <script src="data/questions-da.js" defer></script>
+  <script src="data/questions-pyq.js" defer></script>
+  <script src="data/flashcards.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

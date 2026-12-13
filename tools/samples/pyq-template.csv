@@ -1,0 +1,3 @@
+id,paper,year,set,subject,topic,type,marks,question,optA,optB,optC,optD,answer,hint1,hint2,solution
+sample-cs-0001,CS,2099,1,os,CPU scheduling,NAT,1,"(Template row: replace with a real question.) Three processes with bursts 2, 4, 6 arrive at t = 0. With FCFS, what is the average waiting time?",,,,,"2.66:2.67","Waiting time of each process = sum of bursts before it.","0, 2 and 6.","(0 + 2 + 6) / 3 = 2.67"
+sample-da-0001,DA,2099,,ml,PCA,MCQ,1,"(Template row) PCA finds directions of",maximum variance,minimum variance,maximum class separation,zero mean,A,"Think about what the first PC captures.","Eigenvectors of the covariance matrix.","**Maximum variance** directions."

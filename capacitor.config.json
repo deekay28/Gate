@@ -1,0 +1,6 @@
+{
+  "appId": "com.gatementor.app",
+  "appName": "GateMentor",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

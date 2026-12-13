@@ -1,0 +1,25 @@
+{
+  "name": "gatementor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GateMentor - GATE CS & DA preparation: hint-first practice, timed mocks, syllabus tracker, flashcards and study timer. Web (PWA) + Android (Capacitor).",
+  "scripts": {
+    "vendor": "node tools/copy-vendor.mjs",
+    "validate": "node tools/validate.mjs",
+    "import": "node tools/import-questions.mjs",
+    "serve": "npx --yes http-server www -p 8080 -c-1",
+    "android:init": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug",
+    "build": "node tools/copy-vendor.mjs && node tools/validate.mjs && node tools/build-sw.mjs",
+    "icons": "NODE_PATH=$(npm root -g) node tools/make-icons.cjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "katex": "^0.19.1"
+  }
+}
