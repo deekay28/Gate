@@ -1,0 +1,309 @@
+## 1 | ga | Verbal Aptitude: determiners
+H: "paper" is uncountable here; questions with "Didn't…?" take "any".
+S: "Didn't you buy **any paper** when you went shopping?" → **(A)**.
+
+## 2 | ga | Verbal Aptitude: meaning
+H: "Immensely" enjoyed = a very good time.
+S: She had a **terrific** time at the party → **(C)**.
+
+## 3 | ga | Verbal Aptitude: word meanings
+H: To wheedle is to coax or flatter someone into doing something.
+S: Acquiescence/submission, flippancy/lightness and profligate/extravagant are matching pairs. Wheedle ≠ roundabout → **(B)**.
+
+## 4 | ga | Analytical Aptitude: data sufficiency
+H: The number of steps depends only on the vertical rise per step.
+S: I alone: 9 ÷ (3/4) = 12 steps ✔. II (the width of a step) is irrelevant → **(A)**.
+
+## 5 | ga | Quantitative Aptitude: probability
+H: There are 4 × 5 = 20 equally likely pairs.
+S: Pairs summing to 16: (2,14), (3,13), (4,12), (5,11) — 4 of them. Probability 4/20 = **0.20** → **(A)**.
+
+## 6 | ga | Verbal Aptitude: idioms
+H: "Take to one's heels" = run away.
+S: The chain snatchers **took to flight** → **(C)**.
+
+## 7 | ga | Analytical Aptitude: courses of action
+H: A sensible response to a shortage reduces consumption fairly, without being extreme.
+S: A partial supply cut (I) and an appeal for minimal use (II) are reasonable. Banning supply to some areas (III) is discriminatory and extreme → **(A)**.
+
+## 8 | ga | Data Interpretation: pie chart
+H: Electrical (20%) has 40 males with M : F = 5 : 4, so it has 72 students.
+S: Total = 72/0.2 = 360. Civil = 30% = 108 students, of whom 4/9 = 48 are female. Mechanical = 10% = 36 students, of whom 16 are female.
+Difference = 48 − 16 = **32**.
+
+## 9 | ga | Quantitative Aptitude: probability
+H: P(exactly 3) = P(≥ 2) − P(exactly 2); P(exactly 1) = P(≥ 1) − P(≥ 2).
+H: $m + p + c$ = expected number of passes = 1·P(1) + 2·P(2) + 3·P(3).
+S: P(3) = 0.5 − 0.4 = 0.1, P(2) = 0.4, P(1) = 0.75 − 0.5 = 0.25.
+$m + p + c = 0.25 + 0.8 + 0.3 = 1.35 = \frac{27}{20}$ (I ✔). With independent subjects, $mpc = P(\text{all three}) = 0.1 = \frac{1}{10}$ (III ✔) → **(D)**.
+
+## 10 | ga | Data Interpretation: weighted average
+H: Every row totals 44 students.
+S: Marks = 2(21) + 3(15) + 1(11) + 2(23) + 5(31) = 42 + 45 + 11 + 46 + 155 = 299. Average = 299/44 ≈ **6.795** → **(C)**.
+
+## 11 | em | Calculus: composite functions
+H: $g(h(x)) = 1 - \frac{x}{x-1} = \frac{-1}{x-1}$ and $h(g(x)) = \frac{1-x}{-x} = \frac{x-1}{x}$.
+S: The ratio is $\frac{-1}{x-1}\cdot\frac{x}{x-1} = \frac{-x}{(x-1)^2}$.
+Also $\frac{h(x)}{g(x)} = \frac{x/(x-1)}{1-x} = \frac{-x}{(x-1)^2}$ — the same → **(A)**.
+
+## 12 | em | Calculus: limits
+H: Take logarithms: $\ln x^{1/x} = \frac{\ln x}{x}$.
+S: $\frac{\ln x}{x} \to 0$, so $x^{1/x} \to e^0$ = **1** → **(C)**.
+
+## 13 | algo | Algorithm Design: paradigms
+H: Prim = greedy; Floyd–Warshall = DP; merge sort = divide and conquer.
+S: P-ii, Q-iii, R-iv; a Hamiltonian circuit is found by backtracking (S-i) → **(C)**.
+
+## 14 | algo | Recurrences: quicksort worst case
+H: The worst case is when the pivot is the smallest or largest element.
+S: The partitions have sizes $n-1$ and 1, with linear partitioning work: $T(n) = T(n-1) + T(1) + cn$ → **(B)**.
+
+## 15 | pds | Binary Trees: node counts and height
+H: The most nodes come from a complete tree; the fewest from a single chain.
+S: Height 5 means 6 levels. Maximum $2^6 - 1 = 63$; minimum is a path of 6 nodes → **(A)**.
+
+## 16 | ga | Software Testing: terminology
+H: Coverage criteria look inside the code; partitioning inputs does not.
+S: Condition coverage → white-box (iii); equivalence partitioning → black-box (i); volume testing → performance (iv); alpha testing → system testing (ii) → **(C)**.
+
+## 17 | pds | BST: inorder traversal
+H: The inorder traversal of a BST is sorted in ascending order.
+S: I (3,5,7,8,15,19,25) and IV (4,6,7,9,18,20,25) are sorted. II has 12 before 10 and III has 10 before 8 → **(A)**.
+
+## 18 | cd | Parsing: viable prefixes
+H: A viable prefix is a prefix of a right-sentential form that does not extend past the handle.
+S: In shift-reduce parsing, the stack content is always a viable prefix → **(C)**.
+
+## 19 | dl | Propositional Logic: equivalences
+H: $p\leftrightarrow q$ is true when p and q agree.
+S: (A) $(q\to p)\wedge(p\to q)$ ✔; (B) the same ✔; (C) both true or both false ✔. (D) $(\neg p\wedge q)\vee(p\wedge\neg q)$ is XOR, the negation of $p\leftrightarrow q$ → **(D)**.
+
+## 20 | dl | Set Theory: power sets
+H: Members of $2^A$ are subsets of A. ∅ is a subset of every set.
+S: I ✔ (∅ ⊆ A). II ✔ (∅ ⊆ anything). III ✔ ({5,{6}} ⊆ A). IV ✘ it would need 5 ∈ $2^A$, but 5 is not a set of elements of A → **(C)**.
+
+## 21 | dl | Counters: Johnson counter
+H: A Johnson counter shifts in the complement of the last bit.
+S: 0000 → 1000 → 1100 → 1110 → 1111 → 0111 → 0011 → 0001 → 0000, i.e. 0, 8, 12, 14, 15, 7, 3, 1, 0 → **(D)**.
+
+## 22 | coa | Instruction Formats: address fields
+H: An explicit address field names a location: a memory word or a register.
+H: An "implied" register is, by definition, not named by any field.
+S: Each field specifies either a memory operand (S1) or a processor register (S2). The implied accumulator needs no field → **(A)**.
+
+## 23 | cn | TCP: properties
+H: TCP sequence numbers count bytes, not segments.
+H: The receiver's advertised window changes with its free buffer space.
+S: I ✘ the next sequence number is $m$ + (bytes in the segment). II ✔ RTO ≥ estimated RTT. III ✘ the window changes. IV ✔ unacknowledged data ≤ advertised window.
+False: I and III → **(B)**.
+
+## 24 | cn | Cryptography: symmetric keys
+H: Every pair of people needs its own shared secret key.
+S: Number of pairs = $\binom N2 = \frac{N(N-1)}{2}$ → **(C)**.
+
+## 25 | cn | Web: XML vs HTML
+H: XML is case-sensitive and every tag must be closed.
+S: I ✔ and III ✔ are true. II ✘ (XML is case-sensitive, HTML is not) and IV ✘ (XML tags must be closed) are false → **(C)**.
+
+## 26 | cn | IPv4: header fields at routers
+H: Routers decrement the TTL, which changes the checksum; fragmentation changes the length.
+S: The source address stays the same end-to-end (no NAT assumed) → **(B)**.
+
+## 27 | cn | Application Protocols: multiple connections
+H: FTP uses separate control and data connections.
+H: A browser opens several HTTP connections for page resources.
+S: Both HTTP and FTP may use multiple TCP connections between the same client and server → **(A)**.
+
+## 28 | toc | Closure Properties: CFL and r.e.
+H: Every CFL is recursive; recursive languages are closed under complement.
+H: R.e. languages are closed under union.
+S: I ✔ (complement of a recursive set). II ✘ ($L_2$ is not recursive, so neither is its complement). III ✘ (CFLs aren't closed under complement). IV ✔ ($L_1$ is r.e., and so is the union).
+I and IV → **(D)**.
+
+## 29 | os | Paging: page table size
+H: Number of pages = $2^{32}/2^{12} = 2^{20}$.
+S: Page table = $2^{20}$ entries × 4 B = $2^{22}$ B = **4** MB.
+
+## 30 | os | Concurrency: race conditions
+H: Interleave the reads and writes of B in every possible way.
+S: - P1 then P2: B = 2 → 4 → 3 → **3**.
+- P2 then P1: B = 3 → 4 → **4**.
+- Interleaved, both reading B = 2: P1 computes C = 1, P2 computes D = 4. The last write wins: B = 2·1 = 2 or B = 4 − 1 = 3 → **2** or 3.
+
+Distinct final values {2, 3, 4} → **3**.
+
+## 31 | db | SQL vs Relational Algebra: SELECT
+H: The SQL SELECT clause chooses columns; WHERE chooses rows.
+S: SELECT corresponds to projection (π), but SQL keeps duplicates unless DISTINCT is used → **(D)**.
+
+## 32 | db | Indexing: clustered index
+H: Data records are physically ordered by the index's search key.
+S: That is a **clustered** index → **(C)**.
+
+## 33 | em | Linear Algebra: LU decomposition
+H: Write $L = \begin{bmatrix}l_{11}&0\\l_{21}&l_{22}\end{bmatrix}$ and $U = \begin{bmatrix}1&u_{12}\\0&1\end{bmatrix}$ (Crout form).
+S: $l_{11} = 2$, $l_{11}u_{12} = 2 \Rightarrow u_{12} = 1$, $l_{21} = 4$, $l_{21}u_{12} + l_{22} = 9 \Rightarrow l_{22}$ = **5**.
+
+## 34 | pds | C Programming: call by value vs pointers
+H: `f1` swaps local copies only; `f2` swaps through pointers.
+S: After `f2(&b, &c)`: b = 6, c = 5, and a = 4 is unchanged.
+c − a − b = 5 − 4 − 6 = **−5**.
+
+## 35 | pds | BST: worst-case operations
+H: An unbalanced BST can degenerate into a linked list.
+S: Both insertion and deletion take $\Theta(n)$ in the worst case → **(B)**.
+
+## 36 | cn | Stop-and-Wait: link utilisation
+H: Utilisation $= \dfrac{T_t}{T_t + \text{(propagation wait)}}$, with $T_t$ = frame bits / 64 kbps.
+H: For ≥ 50%, the transmission time must at least equal the propagation wait.
+S: The official key (**160** bytes) treats the 20 ms as the whole propagation wait per frame. Then $T_t \ge 20$ ms, so frame ≥ 64000 × 0.02 = 1280 bits = **160** bytes.
+(If one-way delay is doubled for the ACK's return, the same method gives 320 bytes. GATE's key is 160.)
+
+## 37 | pds | Heaps: insertion
+H: Place 35 at index 10 and sift up: parent of $i$ is $\lfloor i/2\rfloor$.
+S: Index 10's parent is index 5 (15) → swap. Index 5's parent is index 2 (30) → swap. Index 1 is 40 > 35, so stop.
+Result: 40, 35, 20, 10, 30, 16, 17, 8, 4, 15 → **(B)**.
+
+## 38 | ga | Software Engineering: cyclomatic complexity
+H: V(G) = number of decision predicates + 1.
+S: Predicates: `while (first <= last)`, `if (array[middle] < search)`, `else if (array[middle] == search)`, `if (first > last)` — 4 in all. V(G) = 4 + 1 = **5**.
+
+## 39 | cn | MAC Protocols: slotted access
+H: Success = exactly one station transmits in the slot.
+S: P = 0.1·0.8·0.7·0.6 + 0.9·0.2·0.7·0.6 + 0.9·0.8·0.3·0.6 + 0.9·0.8·0.7·0.4
+= 0.0336 + 0.0756 + 0.1296 + 0.2016 = **0.4404** (official range 0.40–0.46).
+
+## 40 | dl | Boolean Operators: properties of XOR
+H: The truth table of ≠ is exactly XOR.
+S: XOR is both commutative ($p\oplus q = q\oplus p$) and associative ($(p\oplus q)\oplus r = p\oplus(q\oplus r)$) → **(A)**.
+
+## 41 | em | Series: telescoping sums
+H: $\frac{1}{x(x+1)} = \frac1x - \frac1{x+1}$.
+S: The sum telescopes to $1 - \frac{1}{100}$ = **0.99**.
+
+## 42 | dl | Lattices: distributivity
+H: This is the diamond lattice $M_3$ with atoms q, r, s — it is not distributive.
+H: Find exactly which triples break $x\vee(y\wedge z) = (x\vee y)\wedge(x\vee z)$.
+S: Take three distinct atoms, e.g. x = q, y = r, z = s: LHS = q ∨ p = q, RHS = t ∧ t = t ✘.
+Every other triple satisfies the law (some element repeats, or the triple includes p or t). The failing triples are the 3! = 6 orderings of {q, r, s}.
+$p_r = \frac{125 - 6}{125} = \frac{119}{125}$, which lies between 1/5 and 1 → **(D)**.
+
+## 43 | dl | Boolean Functions: functional completeness
+H: Post's theorem: a complete set must escape every class — 0-preserving, 1-preserving, self-dual, monotone, linear.
+H: Check g(0,0,0) first.
+S: $g(0,0,0) = 0$, so g preserves 0 and {g} is not complete.
+f: $f(0,0,0) = 1$ (not 0-preserving), $f(1,1,1) = 0$ (not 1-preserving, not monotone), $f(0,1,1) = f(1,0,0) = 1$ (not self-dual), and it is non-linear. So {f} is complete → **(B)**.
+
+## 44 | dl | Graph Theory: Euler's formula
+H: Each edge borders two faces: $3f = 2e$.
+S: $v - e + f = 2 \Rightarrow 10 - e + \frac{2e}{3} = 2 \Rightarrow e$ = **24**.
+
+## 45 | dl | Recurrences: strings with "11"
+H: Classify by the first bit: 0…, 10…, or 11….
+S: Starting with 0: $a_{n-1}$. Starting with 10: $a_{n-2}$. Starting with 11: any of the remaining $2^{n-2}$ strings.
+$a_n = a_{n-1} + a_{n-2} + 2^{n-2}$ → **(A)**.
+
+## 46 | cd | Data-flow Analysis: liveness
+H: Live at a point = used later along some path before being redefined.
+H: Block 1 uses q, r, v before defining p, s, u.
+S: At block 2 (v = r + u): r and u are used here, and r is used again in block 4. At block 3 (q = s ∗ u): s and u are used here, and v, r are needed in blocks 4/1.
+Live at both: **r, u** → **(C)**.
+
+## 47 | cd | Intermediate Code: static single assignment
+H: In SSA every temporary is assigned exactly once; follow operator precedence.
+S: t1 = r/3; t2 = q + t1; t3 = t2 + s; t4 = t∗5; t5 = t3 − t4; t6 = u∗v; t7 = t6/w; t8 = t5 + t7.
+Minimum = **8** temporaries.
+
+## 48 | db | ER to Relational: minimum tables
+H: An m:n relationship needs its own table; a 1:n relationship goes into the "n" side.
+S: Tables: E1(a11, a12), E2(a21, a22), E3(a31, a32, a11 as FK for R13), R12(a11, a21).
+Minimum **4** relations, all in 3NF.
+
+## 49 | toc | DFA: intersection
+H: M accepts the strings ending in a; N accepts the strings ending in b.
+S: No string ends in both a and b, so L(M) ∩ L(N) = ∅. The minimal DFA has a single non-accepting state: **1**.
+
+## 50 | toc | PDA: tracing a computation
+H: q₀ pushes input symbols; one symbol (or ε) moves to q₁; q₁ pops on the *opposite* symbol (0 pops 1, 1 pops 0).
+H: So the language is $w\,x\,\overline{w^R}$, where the overline means complement and x is the optional middle symbol.
+S: Take w = 10110 and the middle symbol 0. The remainder must be the complement of $w^R$ = 01101, i.e. **10010**. Then 101100·10010 empties the stack and accepts → **(B)**.
+
+## 51 | algo | BFS: levels of non-tree edges
+H: In BFS from s, any edge (u, v) joins vertices whose distances differ by at most 1.
+S: $d(u) - d(v) \in \{-1, 0, 1\}$, so 2 is impossible → **(D)**.
+
+## 52 | os | Real-time Scheduling: rate monotonic
+H: Shorter period = higher priority: T1 (period 3, needs 1) > T2 (7, 2) > T3 (20, 4).
+H: Lay out the timeline ms by ms; T1 arrives at 0, 3, 6, 9…; T2 at 0, 7, 14….
+S: 0–1 T1 | 1–3 T2 | 3–4 T1 | 4–6 T3 (2 of 4 done) | 6–7 T1 | 7–9 T2 | 9–10 T1 | 10–12 T3 (done).
+T3 completes at the end of **12** ms.
+
+## 53 | dl | Sequential Circuits: D and JK flip-flops
+H: $D^+ = Q_{JK}$ and $J = K = Q_D$: the JK toggles when $Q_D = 1$ and holds when $Q_D = 0$.
+S: Start with $(Q_D, Q_{JK}) = (1, 0)$. Then (1,0) → (0,1) → (1,1) → (1,0) → … and the cycle repeats.
+The JK output is 0, 1, 1, 0, 1, 1, 0, … → **(A)**.
+
+## 54 | os | Disk Access: total read time
+H: Per sector: seek + half a rotation + transfer of one sector.
+H: One rotation = 60/10000 s = 6 ms.
+S: Per sector: 4 + 3 + 6/600 = 7.01 ms. For 2000 sectors: **14020** ms.
+
+## 55 | coa | Pipelining: speedup
+H: Time per instruction = CPI / clock rate.
+S: Non-pipelined: 4/2.5 GHz = 1.6 ns. Pipelined (CPI 1): 1/2 GHz = 0.5 ns. Speedup = 1.6/0.5 = **3.2**.
+
+## 56 | os | Disk Scheduling: SSTF vs SCAN
+H: SSTF: always go to the nearest pending track. SCAN: sweep up to 100, then reverse.
+S: **SSTF** from 50: 50 (0) → 45 (5) → 60 (15) → 70 → 80 → 90 (30) → 25 (65) → 20 (5) → 10 (10) = 130.
+**SCAN**: 50 → 100 (50), then 100 → 10 (90) = 140.
+Extra distance for SCAN over SSTF = **10** tracks.
+
+## 57 | os | Page Replacement: FIFO vs LRU
+H: Simulate both with 5 frames; the first 6 references (5 distinct pages) give 5 faults either way.
+S: **FIFO:** faults at 3, 8, 2, 9, 1, 6 (evict 3), 3 (evict 8), 8 (evict 2), 2 (evict 9) → 9 faults.
+**LRU:** faults at 3, 8, 2, 9, 1, 6 (evict 8), 8 (evict 2), 2 (evict 1), 1 (evict 8) → 9 faults.
+Both incur 9 → **(A)**.
+
+## 58 | em | Calculus: substitution
+H: Let $u = 1/x$, so $du = -dx/x^2$.
+S: $\int \frac{\cos(1/x)}{x^2}dx = -\sin(1/x)$.
+Evaluating from $1/\pi$ to $2/\pi$: $-\sin\frac{\pi}{2} + \sin\pi = -1$ → **−1**.
+
+## 59 | em | Linear Algebra: eigenvalues from trace and determinant
+H: Trace = sum of the eigenvalues = 6; determinant = product = −7.
+S: $1 + a = 6 \Rightarrow a = 5$. $a - 4b = -7 \Rightarrow b = 3$ → **(D)**.
+
+## 60 | pds | Data Structures: choosing by total cost
+H: There are $N$ inserts but only $\sqrt{\log N}$ of each other operation.
+H: Delete and decrease-key come with a pointer to the record.
+S: Unsorted array: insert $O(1)$ × N; find $O(N)$ × $\sqrt{\log N}$; delete and decrease-key $O(1)$. Total $O(N\sqrt{\log N})$.
+A min-heap costs $N\log N$ just for the inserts; the sorted structures cost $O(N)$ per insert. Best → **(A)**.
+
+## 61 | db | SQL: GROUP BY
+H: Grouping is by Student_Name, not Roll_No.
+S: The two students named Raj (rolls 1 and 3) fall into one group, plus Rohit. **2** rows.
+
+## 62 | pds | C Programming: 2-D array pointers
+H: `x + 3` skips 3 rows of 3 ints (12 bytes each).
+H: `*(x+3)` is row 3 itself — the same address, now with type `int*`.
+S: x + 3 = 2000 + 36 = 2036. *(x+3) = 2036. *(x+2) + 3 = 2024 + 3 × 4 = 2036.
+2036, 2036, 2036 → **(A)**.
+
+## 63 | algo | MST: cycle property
+H: The MST edges are AC = 9, BC = 2, BE = 15, EF = 4, DF = 6 (total 36).
+H: Each non-MST edge must be heavier than every MST edge on the path between its endpoints, and all weights are distinct.
+S: - AB: path A–C–B has maximum 9, so AB ≥ 10.
+- CD: path C–B–E–F–D has maximum 15, so CD ≥ 16.
+- ED: path E–F–D has maximum 6, so ED ≥ 7.
+
+These weights are all unused. Minimum total = 36 + 10 + 16 + 7 = **69**.
+
+## 64 | algo | Loop Analysis: nested logarithms
+H: The first inner loop makes $p \approx \log n$.
+H: The second inner loop runs $\log p$ times.
+S: For each of the ~n outer iterations, q grows by $\log\log n$. So $q \approx n\log(\log n)$ → **(D)**.
+
+## 65 | pds | Program Correctness: postconditions
+H: The loop keeps the invariant $x = qy + r$.
+H: It exits when $r < y$.
+S: At termination: $x = qy + r$ and $r < y$ → **(B)**.
