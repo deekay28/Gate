@@ -1,0 +1,314 @@
+## 1 | ga | Verbal Aptitude: error spotting
+H: Check the tense of each part against the others.
+S: The fall is a completed past action, so it should be "**lost** consciousness", not "was losing consciousness". Part IV is inappropriate → **(D)**.
+
+## 2 | ga | Verbal Aptitude: conditionals
+H: A third conditional, about an unreal past: "If she had …, she could have …".
+S: "If she **had known** how to calibrate the instrument, she **could have** done the experiment" → **(C)**.
+
+## 3 | ga | Verbal Aptitude: antonyms
+H: Coherent = logically connected and clear.
+S: The opposite is **rambling** (wandering, disconnected) → **(C)**.
+
+## 4 | ga | Analytical Aptitude: number series
+H: Try $n^2 + 1$.
+S: 1+1, 4+1, 9+1, 16+1, 25+1, 36+1, 49+1, 64+1 → 2, 5, 10, 17, 26, 37, 50, 65. **64** does not belong → **(C)**.
+
+## 5 | ga | Data Interpretation: averages
+H: Every row totals 44 students; there is no negative marking.
+S: Marks = 2(21) + 3(15) + 2(23) = 42 + 45 + 46 = 133. Average = 133/44 ≈ **3.02** → **(C)**.
+
+## 6 | ga | Verbal Aptitude: instructions
+H: Participants and their parents come an hour early; everyone else comes on time.
+S: Participants come at 9.00 a.m. with a parent; other parents and students come by 10.00 a.m. → **(B)**.
+
+## 7 | ga | Verbal Aptitude: inference
+H: The passage only says the clinching evidence came from an experimental measurement.
+S: (i)–(iii) over-generalise. Only (iv) — experimental evidence was important to the shift — follows → **(D)**.
+
+## 8 | ga | Quantitative Aptitude: percentages and exchange rates
+H: GDP in USD = GDP in Rs ÷ exchange rate.
+S: Factor $= 1.07 \times \frac{50}{60} = 0.892$, a fall of about **11%** → **(D)**.
+
+## 9 | ga | Data Interpretation: ratios
+H: From the graph M/F is 1 in 2011 and 1.5 in 2012.
+S: With equal F in both years, M₁₂ : M₁₁ = 1.5 : 1 → **(C)**.
+
+## 10 | ga | Quantitative Aptitude: octal arithmetic
+H: $Y = (7526)_8 - (4364)_8$; borrow 8, not 10.
+S: Units 6 − 4 = 2. Eights: 2 − 6 needs a borrow, 10₈ + 2 − 6 = 4. 64s: (5 − 1) − 3 = 1. 512s: 7 − 4 = 3.
+Y = **(3142)₈** → **(C)**.
+
+## 11 | dl | Propositional Logic: contrapositive
+H: P: good → not cheap. Q: cheap → not good.
+S: Q is the contrapositive of P (¬¬good → ¬cheap, read backwards). So P ≡ Q, which makes L, M and N all true → **(D)**.
+
+## 12 | dl | Functions: images and preimages
+H: Preimages preserve every set operation; images do not.
+S: $x \in f^{-1}(S\cap T) \iff f(x) \in S$ and $f(x) \in T \iff x \in f^{-1}(S)\cap f^{-1}(T)$ → **(D)**.
+(A), (B), (C) fail when $f$ is not injective (e.g. A and B mapping to the same point).
+
+## 13 | dl | Group Theory: Lagrange's theorem
+H: The order of a subgroup divides the order of the group.
+S: Divisors of 15: 1, 3, 5, 15. With $|L| \ge 4$ and $L \ne G$, $|L|$ = **5**.
+
+## 14 | em | Linear Algebra: trace and determinant
+H: Determinant = product of the eigenvalues; trace = their sum.
+S: A negative determinant needs an odd number of negative (real) eigenvalues, so at least one is negative → **(A)**.
+(B), (C), (D) fail for e.g. diag(3, −1, −1) (trace 1 > 0, det 3 > 0).
+
+## 15 | em | Linear Algebra: dimension of an intersection
+H: $\dim(V_1 + V_2) = \dim V_1 + \dim V_2 - \dim(V_1\cap V_2) \le 6$.
+S: $\dim(V_1\cap V_2) \ge 4 + 4 - 6$ = **2**.
+
+## 16 | em | Calculus: definite integrals
+H: On $[\pi, 2\pi]$, $\sin x < 0$, so split the integral there.
+H: $\int x\sin x\,dx = -x\cos x + \sin x$.
+S: $\int_0^{\pi}x\sin x\,dx = \pi$ and $\int_\pi^{2\pi}(-x\sin x)\,dx = 3\pi$.
+Total $4\pi$, so $k$ = **4**.
+
+## 17 | dl | K-Maps: don't cares
+H: Mark the 1-cells 0, 5, 10, 15 and the don't-cares 2, 7, 8, 13.
+H: Look for two 4-cell groups.
+S: $\bar Q\bar S$ covers 0, 2, 8, 10. $QS$ covers 5, 7, 13, 15. Together they cover every 1 → $F = \bar Q\bar S + QS$ → **(B)**.
+
+## 18 | dl | Combinational Circuits: multiplexer
+H: The output copies one of two inputs, chosen by a control bit.
+S: $y = a$ when $x = 1$ and $y = b$ otherwise: a 2-to-1 multiplexer with select line $x$ → **(C)**.
+
+## 19 | coa | Pipelining: clock frequency
+H: The clock period equals the slowest stage latency.
+S: Slowest stages: P1 2 ns, P2 1.5 ns, P3 1 ns, P4 1.1 ns. P3 has the shortest period, so the highest frequency (1 GHz) → **(C)**.
+
+## 20 | pds | Arrays: swapping in a loop
+H: `Temp − C` restores the original `A[i][j]`, so each step is just a swap of A[i][j] and A[j][i].
+H: The loops visit both (i, j) and (j, i).
+S: Every off-diagonal pair is swapped twice — once at (i, j) and once at (j, i) — so it returns to its original place. The output is the matrix A itself → **(A)**.
+
+## 21 | algo | Polynomial Evaluation: counting operations
+H: Write $P(X) = X\big(X(X(X\cdot X + 4)) + 6\big) + 5$ — Horner's rule on the non-zero terms.
+H: Keep a single running variable.
+S: t = X·X (1); t = t + 4 (2); t = t·X (3) → $X^3 + 4X$; t = t·X (4) → $X^4 + 4X^2$; t = t + 6 (5); t = t·X (6); t = t + 5 (7).
+Minimum = **7** operations.
+
+## 22 | pds | Trees: in-order traversal of a general tree
+H: In-order for an n-ary tree: first subtree, then the root, then the remaining subtrees.
+S: Q's subtree gives S Q. Then P. R's subtree gives T, R, then U's subtree (W U), then V.
+SQPTRWUV → **(A)**.
+
+## 23 | algo | DFS: recursion depth
+H: The recursion depth equals the length of the longest simple path DFS can follow.
+H: A 3 × 3 grid has a Hamiltonian path from corner to corner, but not from a corner to the middle of a side (chessboard-colour argument).
+S: Start in the far corner of the left grid and visit all 9 of its vertices, ending at its bottom-right corner. Step onto the connecting vertex (1). Enter the right grid at its bottom-left corner and traverse all 9 of its vertices, ending at a corner (or 8 vertices, ending beside the pendant, plus the pendant).
+Maximum depth = 9 + 1 + 9 = **19**.
+
+## 24 | algo | Sorting: quicksort worst case
+H: A central pivot can still be the smallest or largest element every time.
+S: Bad inputs can make every partition split $1 : n-1$, giving $O(n^2)$. The tightest upper bound is $O(n^2)$ → **(A)**.
+
+## 25 | toc | Regular Expressions: strings not in a language
+H: Check every string of length 1, 2, 3 in turn.
+H: Once you have read a b and then an a, every later b must be immediately followed by an a.
+S: All strings of length ≤ 2 are in the language (aa, ab, ba, bb all match). Try **bab**: after "b" and "a", the final "b" can't be matched by $(ba)^*$ or $a^*$. bab is not in L, so the shortest length is **3**.
+
+## 26 | toc | Countability: Σ* and its power set
+H: Σ* is a countable union of finite sets (strings of each length).
+H: By Cantor's theorem, the power set of a countably infinite set is uncountable.
+S: Σ* is countable and $2^{\Sigma^*}$ is uncountable → **(C)**.
+
+## 27 | cd | Intermediate Code: purpose
+H: The IR separates the front end from the back end.
+S: A machine-independent IR lets the same optimiser (and front ends) be reused across compilers and targets → **(C)**.
+
+## 28 | cd | Runtime Environments: recursion
+H: Every call of a recursive procedure needs its own activation record.
+S: 1 ✔ static allocation can't support recursion. 3 ✔ activation records must be allocated dynamically (on a stack). 2 ✘ garbage collection isn't needed. 4 ✘ a heap isn't needed.
+1 and 3 → **(D)**.
+
+## 29 | ga | Software Engineering: modular design
+H: Modules should be focused internally and independent of each other.
+S: Desirable: **high cohesion and low coupling** → **(B)**.
+
+## 30 | os | Page Replacement: LRU
+H: On a fault, evict the page whose last use is oldest.
+S: 4, 7, 6 → 3 faults. 1: evict 4 → fault 4 {7, 6, 1}. 7, 6, 1 hit. 2: the LRU page is 7 → fault 5 {6, 1, 2}. 7: the LRU page is 6 → fault 6 {1, 2, 7}. 2 hits.
+Total **6** faults.
+
+## 31 | db | Relational Algebra: query optimisation
+H: Successive selections combine into one selection with AND.
+H: When $A1 \subseteq A2$, the inner projection is redundant.
+S: $\sigma_{F1}(\sigma_{F2}(r)) = \sigma_{F1\wedge F2}(r)$ and $\pi_{A1}(\pi_{A2}(\cdot)) = \pi_{A1}(\cdot)$, giving $\pi_{A1}(\sigma_{F1\wedge F2}(r))$ → **(A)**.
+
+## 32 | db | Keys: prime attributes
+H: Prime = part of at least one candidate key.
+S: A prime attribute appears in **some** candidate key of R → **(B)**.
+
+## 33 | cn | OSI Model: layer functions
+H: Synchronising bits on the wire is a physical-layer job.
+S: Routing (network), end-to-end process communication (transport) and channel sharing (MAC) are correctly paired. Bit synchronisation belongs to the physical layer, not the data link layer → **(B)**.
+
+## 34 | cn | Framing: bit stuffing
+H: The sender inserts a 0 after every five consecutive 1s; the receiver removes it.
+S: 01111100101 → after 0 11111, drop the stuffed 0 → 0111110101 → **(B)**.
+
+## 35 | cn | IPv4: header fields that change in transit
+H: Routers decrement the TTL and recompute the checksum.
+H: Routers may also fragment the datagram.
+S: TTL changes at every hop, so the checksum changes too. If fragmentation happens on the way, the fragment offset differs as well. All three → **(D)**.
+
+## 36 | cn | CIDR: longest prefix match
+H: Write the second octet in binary: 23 = 00010111.
+H: Check each prefix: /12 fixes 4 bits of octet 2, /14 fixes 6, /15 fixes 7, /16 all 8.
+S: - /12: 131.16.0.0 covers 16–31 ✔.
+- /14: 131.28.0.0 covers 28–31 ✘.
+- /16: 131.19 ✘.
+- /15: 131.22.0.0 covers 22–23 ✔.
+
+The longest match is /15 → interface **1**.
+
+## 37 | cn | Unique IDs: wrap-around time
+H: Use 32 bits for the host's IPv4 address, so 18 bits remain.
+H: 1000 IDs per second needs 10 bits ($2^{10} = 1024$) for a per-second counter.
+S: That leaves 50 − 32 − 10 = 8 bits for the clock's seconds. The IDs wrap around after $2^8$ = **256** seconds.
+
+## 38 | cn | IPv4: fragmentation
+H: Data per fragment = 1500 − 20 = 1480 bytes (a multiple of 8, ✔).
+H: Offsets are counted in units of 8 bytes.
+S: Payload = 4404 − 20 = 4384 = 1480 + 1480 + 1424.
+The third fragment carries 1424 data bytes, so its length is 1444. Its offset is 2960/8 = 370, and as the last fragment it has MF = 0 → **(A)**.
+
+## 39 | db | Serializability: precedence graphs
+H: List the conflicting pairs (same item, at least one write) in each schedule.
+S: **S1:** r3(X)<w1(X) → T3→T1; r2(Y)<w3(Y) → T2→T3; r2(Z), w2(Z) before r1(Z), w1(Z) → T2→T1. Acyclic, equivalent to T2, T3, T1 ✔.
+**S2:** r1(Z) < w2(Z) → T1→T2, and w2(Z) < w1(Z) → T2→T1. A cycle ✘.
+Only S1 → **(A)**.
+
+## 40 | db | Relational Algebra: set difference
+H: The subtracted part = employees having at least one dependent with age ≥ theirs.
+S: Removing those leaves employees older than **all** of their dependents (every employee has at least one dependent) → **(D)**.
+
+## 41 | os | Deadlock: minimum resources
+H: Worst case: every program holds one fewer unit than it needs.
+S: With 3 × (3 − 1) = 6 units, all three programs can each hold 2 and wait forever. One more unit lets someone finish: **7**.
+
+## 42 | os | CPU Scheduling: SRTF waiting time
+H: Re-decide at every arrival; pick the least remaining time.
+S: Gantt chart: P1 0–2 | P2 2–6 | P3 6–12 | P4 12–17 | P1 17–27. At t = 8, P3 has 4 left, which beats P4's 5.
+Waiting time: P1 = 27 − 0 − 12 = 15, P2 = 0, P3 = 6 − 3 = 3, P4 = 12 − 8 = 4.
+Average = 22/4 = **5.5** ms.
+
+## 43 | os | Paging: TLB effective access time
+H: Hit: TLB + memory. Miss: TLB + page-table access + memory.
+S: EAT = 0.6(10 + 80) + 0.4(10 + 80 + 80) = 54 + 68 = **122** ms.
+
+## 44 | cd | Basic Blocks: DAG construction
+H: Use algebraic identities: e = d − b where d = b + c, so e = c.
+H: Then a = e + b = c + b = d. Re-using equal values adds no new nodes.
+S: Leaves b, c₀, d₀. Interior nodes:
+- $a_1 = b + c_0$
+- $c_1 = a_1 + d_0$
+- $d_1 = b + c_1$
+
+Then e is the same node as $c_1$ and the final a is the same node as $d_1$, so they only attach labels.
+Nodes = 3 leaves + 3 operators = 6. Edges = 2 per operator = 6 → **(A)**.
+
+## 45 | toc | Decidability: CFG problems
+H: Membership (CYK), emptiness and finiteness of CFLs are all decidable.
+S: Ambiguity of a CFG is undecidable (it reduces from the Post correspondence problem) → **(A)**.
+
+## 46 | toc | DCFLs: which languages are deterministic
+H: A DPDA needs to know when to switch from pushing to popping.
+H: In $wcw^r$ the c marks the middle; in $ww^r$ nothing does.
+S: $0^n1^n$ and $wcw^r$ are DCFLs (the switch point is visible). $ww^r$ needs to guess the middle, so it is a CFL but not a DCFL. Only $L_1$ and $L_2$ → **(C)**.
+
+## 47 | algo | Dynamic Programming: shortest steps with a shortcut
+H: From 9 you either step to 10 or jump to 15.
+H: $T(9) = 1 + \min(T(10), T(15))$, so $y$ and $z$ are just the two places you can reach.
+S: $y = 10$ and $z = 15$, so $yz$ = **150**.
+
+## 48 | algo | Complexity: 2-SAT
+H: Each clause $(a\vee b)$ becomes two implications $\neg a\to b$ and $\neg b\to a$.
+H: The formula is unsatisfiable iff some $x$ and $\neg x$ are in the same strongly connected component.
+S: Building this implication graph and checking reachability takes polynomial time. 2-SAT is in P → **(B)**.
+
+## 49 | pds | BST: range sum query
+H: Finding the boundaries takes $O(\log n)$; then visit the $m$ keys in range.
+S: Time $O(\log n + m)$: $a = 0, b = 1, c = 1, d = 0$. So $a + 10b + 100c + 1000d$ = **110**.
+
+## 50 | pds | Hashing: probability
+H: Each insertion independently lands in one of 100 slots.
+H: All three must avoid the first 3 slots.
+S: Each insertion avoids them with probability 97/100, so the answer is $\frac{97\times97\times97}{100^3}$ → **(A)**.
+
+## 51 | pds | Trees: left-child right-sibling recursion
+H: A node with no leftmost child is a leaf and contributes 1.
+H: Otherwise the value comes from its children; siblings are added via `rightSibling`.
+S: The function adds 1 for every leaf and 0 for every internal node. It returns the number of leaf nodes → **(D)**.
+
+## 52 | algo | Searching: recognising binary search
+H: i and j bracket the search range; k is the midpoint.
+S: If x ≤ A[k], the right end moves left; if A[k] ≤ x, the left end moves right. The range halves each time until i > j, and the function then checks A[k] == x. This is binary search → **(B)**.
+
+## 53 | coa | Pipelining: branch penalty
+H: Clock = slowest stage; a branch stalls IF until the stage that resolves it finishes.
+H: Old design: 2.2 ns clock, branch known after stage 3. New design: 1 ns clock, branch known after stage 6.
+S: Old: CPI = 1 + 0.2 × 2 = 1.4, so P = 1.4 × 2.2 = 3.08 ns.
+New: CPI = 1 + 0.2 × 5 = 2.0, so Q = 2 × 1 = 2 ns.
+P/Q ≈ **1.54**.
+
+## 54 | coa | Cache: average access time
+H: Reads: 100 instruction fetches + 60 operand reads = 160; writes: 40.
+S: Read time = 0.9(1) + 0.1(5) = 1.4 ns. Write time = 0.9(2) + 0.1(10) = 2.8 ns.
+Average = (160 × 1.4 + 40 × 2.8)/200 = (224 + 112)/200 = **1.68** ns.
+
+## 55 | dl | Sequential Circuits: JK flip-flop state sequence
+H: From the wiring: $J_2 = \bar Q_0, K_2 = Q_0$; $J_1 = Q_2, K_1 = \bar Q_2$; $J_0 = Q_1, K_0 = \bar Q_1$.
+H: With J = $\bar K$ each flip-flop simply loads its J input, so this is a shift register.
+S: Next state: $Q_2^+ = \bar Q_0$, $Q_1^+ = Q_2$, $Q_0^+ = Q_1$.
+000 → 100 → 110 → 111 → **(C)**.
+
+## 56 | em | Numerical Integration: error behaviour
+H: $x^2$ is convex: a chord lies above the curve.
+H: Simpson's rule is exact for polynomials of degree ≤ 3.
+S: I ✔ the trapezoidal rule overestimates a convex function. II ✔ Simpson's rule gives $x^2$ exactly → **(C)**.
+
+## 57 | em | Calculus: integration by parts
+H: $\int x^2\cos x\,dx = x^2\sin x + 2x\cos x - 2\sin x$.
+S: At $\pi$: $0 + 2\pi(-1) - 0 = -2\pi$. At 0: 0. So the integral is $-2\pi$ → **(A)**.
+
+## 58 | em | Probability: maximising a product
+H: Mutually exclusive with union S means $P(B) = 1 - P(A)$.
+S: $P(A)(1 - P(A))$ is largest at $P(A) = \tfrac12$: the maximum is **0.25**.
+
+## 59 | dl | Functions: involutions
+H: $f(f(i)) = i$ means $f$ is its own inverse, hence a bijection.
+H: Non-fixed points pair up as $i \leftrightarrow f(i)$.
+S: R ✔ every such $f$ is onto. The domain has 2015 elements (odd), so pairing can't cover them all: at least one $i$ has $f(i) = i$ (Q ✔). P ✘ (swapping two elements is allowed) → **(B)**.
+
+## 60 | dl | Group Theory: generated groups
+H: $x^2 = y^2 = e$ and $(xy)^2 = e$ (so $xy = yx$).
+S: Every product reduces to one of e, x, y, xy. This is the Klein four-group, with at most **4** elements.
+
+## 61 | dl | Graph Theory: forests
+H: A tree on $m$ vertices has $m - 1$ edges.
+S: Adding over the $k$ trees: $\sum (n_i - 1) = n - k$ → **(C)**.
+
+## 62 | dl | Graph Theory: planar graphs and Euler's formula
+H: $\delta \ge 3$ gives $2e \ge 3n$.
+H: Euler: $f = e - n + 2$, and this is the same for every embedding.
+S: $f = e - n + 2 \ge \frac{3n}{2} - n + 2 = \frac{n}{2} + 2$ → **(A)**.
+
+## 63 | dl | Predicate Logic: translation
+H: "Not all rainy days are cold" = $\neg\forall d\,(\text{Rainy}(d)\to\text{Cold}(d))$.
+S: Pushing the negation in: $\exists d\,(\text{Rainy}(d)\wedge\neg\text{Cold}(d))$ → **(D)**.
+
+## 64 | db | SQL: NOT EXISTS
+H: The subquery lists an employee's customers whose rating is not 'GOOD'.
+H: NOT EXISTS keeps an employee only when that list is empty.
+S: An employee is selected iff none of their customers has a rating other than GOOD, i.e. **all** their customers are rated GOOD → **(D)**.
+
+## 65 | dl | Boolean Algebra: XOR identities
+H: $1\oplus a = \bar a$, $a\oplus a = 0$, $a\oplus0 = a$.
+S: $(1\oplus P)\oplus(P\oplus Q) = 1\oplus Q = \bar Q$.
+$(P\oplus Q)\oplus(Q\oplus 0) = P\oplus Q\oplus Q = P$.
+$F = \bar Q\oplus P = \overline{P\oplus Q}$ → **(D)**.
