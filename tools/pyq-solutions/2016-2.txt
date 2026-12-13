@@ -1,0 +1,330 @@
+## 1 | ga | Verbal Aptitude: articles
+H: "a security guard" — one of many guards.
+H: "the university" — the specific one he worked at.
+S: The man worked as **a security guard at the university** → **(B)**.
+
+## 2 | ga | Verbal Aptitude: phrasal verbs
+H: "Cope with" means manage or tolerate something difficult.
+H: Which phrasal verb means tolerate?
+S: "Cope with" ≈ **put up with** → **(A)**.
+
+## 3 | ga | Verbal Aptitude: odd one out
+H: Three words mean "ridicule".
+H: Which word is positive?
+S: Mock, deride and jeer mean ridicule; **praise** is the opposite → **(C)**.
+
+## 4 | ga | Analytical Aptitude: letter patterns
+H: Convert the letters to positions.
+H: Compare the steps between consecutive letters.
+S: CADBE, JHKIL, XVYWZ all follow −2, +3, −2, +3. ONPMQ goes −1, +2, −3, +4 → odd one out **(D)**.
+
+## 5 | ga | Quantitative Aptitude: roots
+H: $\alpha^{-n} + \beta^{-n} = \frac{\alpha^n + \beta^n}{(\alpha\beta)^n}$.
+H: αβ = 4.
+S: The ratio $= (\alpha\beta)^n = 4^n$ → **(B)**.
+
+## 6 | ga | Quantitative Aptitude: sets
+H: 150 − 30 = 120 use at least one app.
+H: |F ∩ W| = 55 + 85 − 120.
+S: Both = 20 → only Facebook $= 55 - 20 = \mathbf{35}$ → **(A)**.
+
+## 7 | ga | Verbal Aptitude: inference
+H: The author only wonders whether the developments are good.
+H: The passage calls the internet an unintended consequence.
+S: (i) is not stated (the author only raises a question). (ii) contradicts "unintended" → **neither (D)**.
+
+## 8 | ga | Analytical Aptitude: logic
+H: "All hill-stations have a lake" means at least one lake.
+H: Having two lakes does not contradict that.
+S: Ooty can still be a hill-station, and hill-stations may have several lakes → **neither (D)**.
+
+## 9 | ga | Spatial Aptitude: counting rectangles
+H: A rectangle is fixed by choosing 2 of the 3 horizontal lines and 2 of the 5 vertical lines.
+H: C(3,2) × C(5,2).
+S: $3\times10 = \mathbf{30}$ → **(C)**.
+
+## 10 | ga | Quantitative Aptitude: graphs of functions
+H: The graph peaks at (1, 2) with slopes +1 and −1.
+H: The shape of a − |x − h| is an inverted V with apex (h, a).
+S: $f(x) = 2 - |x - 1|$ (check: f(3) = 0, f(−3) = −2) → **(C)**.
+
+## 11 | em | Propositional logic: implication
+H: P ∧ (P ⇒ Q) ≡ P ∧ Q.
+H: Which expressions are true whenever P and Q are both true?
+S: Implied: Q, true, P ∨ Q, ¬Q ∨ P (since P). Not: false → **4**.
+
+## 12 | em | Polynomials: even and odd parts
+H: f(x) + f(−x) keeps only the even powers of f; its degree 10 means the highest even power is x¹⁰.
+H: g(x) − g(−x) keeps the odd powers of f′, which come from the even powers of f.
+S: The x¹⁰ term of f gives 10x⁹ in g, the highest odd power → degree **9**.
+
+## 13 | em | Graph colouring: planar graphs
+H: The four colour theorem.
+H: K₄ is planar and needs 4.
+S: **4** colours always suffice, and are sometimes needed.
+
+## 14 | em | Linear systems
+H: m < n can still be inconsistent (x + y = 1, x + y = 2).
+H: m > n can still be consistent (repeated equations).
+S: I ✗, II ✗, III ✓ (e.g. the identity system) → **(C)**.
+
+## 15 | em | Total probability
+H: Each type is chosen with probability 1/2.
+H: P = ½(0.7) + ½(0.4).
+S: $0.35 + 0.20 = \mathbf{0.55}$.
+
+## 16 | em | Determinants
+H: det(Mᵀ) = det(M) and det(A⁻¹) = 1/det(A).
+H: det(A) = 1 × 2 × 4.
+S: $\det((A^{-1})^T) = \frac{1}{8} = \mathbf{0.125}$.
+
+## 17 | dl | Ripple-carry adder latency
+H: The longest delay is when the carry ripples through all 8 bits.
+H: A = 0000 0001; which B makes 1 + B carry all the way?
+S: B = 1111 1111 = **−1**: the carry propagates through every bit.
+
+## 18 | dl | XOR identities
+H: x1 ⊕ x2 ⊕ x3 ⊕ x4 = 0 ⇔ x1 ⊕ x3 = x2 ⊕ x4.
+H: Complementing both inputs of an XOR does not change it.
+S: $\bar x_1\oplus\bar x_3 = x_1\oplus x_3 = x_2\oplus x_4 = \bar x_2\oplus\bar x_4$ → **(C)**.
+
+## 19 | dl | Number representations
+H: Two's complement: 2¹⁶ distinct values.
+H: Sign-magnitude has +0 and −0.
+S: $X - Y = 65536 - 65535 = \mathbf{1}$.
+
+## 20 | coa | Instruction formats
+H: 40 instructions → 6-bit opcode; 24 registers → 5-bit fields.
+H: The immediate gets the rest.
+S: $32 - 6 - 5 - 5 = \mathbf{16}$.
+
+## 21 | algo | BFS order
+H: Levels 0–3 hold at most 1 + 2 + 4 + 8 = 15 vertices.
+H: t is at depth 4, which holds up to 16 vertices.
+S: Worst case t is the last of the 16 at depth 4 → $15 + 16 = \mathbf{31}$.
+
+## 22 | pds | C: pass by value and pointer
+H: m is a copy: m = 15 inside f.
+H: *p modifies i.
+S: i = 5 + 15 = 20, j stays 10 → prints **30**.
+
+## 23 | algo | Sorting on sorted input
+H: Quicksort with an end pivot degenerates on sorted input.
+H: Insertion sort does one comparison per element.
+S: I ✓ Θ(n²). II ✗ (bubble sort with an early-exit check is Θ(n)). III ✗ (merge sort is still Θ(n log n)). IV ✓ → **(D)**.
+
+## 24 | algo | Algorithm paradigms
+H: Floyd–Warshall builds dist(i, j, k) from dist(·, ·, k − 1).
+H: Overlapping subproblems with optimal substructure.
+S: **Dynamic programming** → **(C)**.
+
+## 25 | algo | Linked-list operation costs
+H: Sorted doubly linked list: delete with a pointer is O(1); insert/find need a linear scan.
+H: Decrease-key must move the node to keep the list sorted: O(N).
+S: Θ(N) deletes × O(1) + O(log N) inserts × O(N) + O(log N) finds × O(N) + Θ(N) decrease-keys × O(N) = $O(N^2)$ → **(C)**.
+
+## 26 | toc | Minimal DFA
+H: (0+1)*(0+1)(0+1)* = (0+1)⁺.
+H: All non-empty strings.
+S: One non-accepting start state and one accepting state looping on 0, 1 → **2** states.
+
+## 27 | toc | Regular languages
+H: L1 = aⁿbⁿ.
+H: L2 = (ab)*.
+S: L1 is not regular (pumping lemma); L2 is regular → **(C)**.
+
+## 28 | toc | Closure properties
+H: Recursive languages are closed under complement; recursive ⊂ RE.
+H: The complement of a CFL need not be CF.
+S: I: $\bar L_3$ is recursive, and recursive ∪ RE is RE ✓. II: $\bar L_2$ is recursive, so $\bar L_2 \cup L_3$ is recursive ✓. III: $L_1^*$ is regular, and regular ∩ CFL is CFL ✓. IV ✗ ($\bar L_2$ may not be CF) → **(D)**.
+
+## 29 | cd | Compiler phases
+H: Lexers are built from regular expressions.
+H: Top-down parsers produce leftmost derivations.
+S: P–iii, Q–i, R–ii (type checking), S–iv (activation records) → **(B)**.
+
+## 30 | os | Belady's anomaly
+H: Stack algorithms (LRU, OPT) cannot show it.
+H: FIFO is not a stack algorithm.
+S: **FIFO** can fault more with more frames (Belady's anomaly) → **(D)**.
+
+## 31 | db | B+ trees
+H: All leaves of a B+ tree are at the same depth.
+H: Splits and merges keep it that way.
+S: All root-to-leaf paths have equal length → **(A)**.
+
+## 32 | db | Conflict serializability
+H: For a serializable schedule the precedence graph is acyclic.
+H: Which order respects every conflict edge?
+S: A **topological order** of the precedence graph gives an equivalent serial schedule → **(A)**.
+
+## 33 | cn | Digital signatures
+H: Signing uses the signer's private key.
+H: Anyone can verify with the signer's public key.
+S: Salim needs **Anarkali's public key** → **(A)**.
+
+## 34 | cn | Ethernet CSMA/CD
+H: Stations keep sensing during transmission and stop when they detect a collision.
+H: The jam signal announces a collision; it is not padding.
+S: (A), (B), (C) are false; (D) ✓ — exponential backoff spreads retransmissions out → **(D)**.
+
+## 35 | cn | Web page fetch sequence
+H: The name must be resolved before connecting.
+H: TCP must be connected before HTTP.
+S: DNS query → TCP SYN → HTTP GET → **(C)**.
+
+## 36 | em | Relations
+H: Reflexive: (a, b)R(a, b) since a ≤ a.
+H: For transitivity, try a chain that switches coordinates.
+S: P ✓. Q ✗: (1, 5)R(2, 0) (1 ≤ 2) and (2, 0)R(0, 3) (0 ≤ 3), but (1, 5)R(0, 3) fails (1 > 0, 5 > 3) → **(B)**.
+
+## 37 | em | Predicate logic: validity
+H: ∀x(p ∨ q) says each element satisfies p or q.
+H: That does not force all of them to satisfy the same one.
+S: (D) is not valid: take a domain {1, 2} with p(1) and q(2) only. (A), (B), (C) are valid → **(D)**.
+
+## 38 | em | Handshaking lemma
+H: Sum of all "reacts with" counts = 2 × number of reacting pairs (even).
+H: S contributes 9 × 3 = 27 (odd).
+S: The compounds in U \ S must contribute an odd total, so at least one of them has odd degree (II). I and III need not hold → **(B)**.
+
+## 39 | em | Modular arithmetic
+H: By Fermat, 13¹⁶ ≡ 1 (mod 17).
+H: 99 = 6·16 + 3.
+S: $13^{99} \equiv 13^3 = 2197 \equiv 2197 - 129\times17 = 4 \pmod{17}$ → **4**.
+
+## 40 | coa | Scheduling functional units
+H: G takes 3 ns, F takes 5 ns, and there are 2 of each.
+H: The F units are the bottleneck: 5 pairs × 5 ns.
+S: G's finish at 3, 6, 9, 12, 15. The F units start at 3 and are then continuously busy: 3→8→13→18→23→28.
+Total **28** ns.
+
+## 41 | coa | Instruction size
+H: 12 instructions → 4-bit opcode; 64 registers → 6-bit fields.
+H: Bits = 4 + 3·6 + 12; round up to whole bytes.
+S: 34 bits → 5 bytes per instruction → $100\times5 = \mathbf{500}$ bytes.
+
+## 42 | coa | Cache tag size
+H: Tag = address bits − index bits − offset bits = address − log₂(cache size / ways).
+H: 512 KB / 8 = 64 KB = 2¹⁶.
+S: $40 - 16 = \mathbf{24}$ bits.
+
+## 43 | coa | Pipeline clock rate
+H: Let τ₂ = 4k: then τ₁ = 3k and τ₃ = 1.5k.
+H: The clock period is set by the slowest stage (τ₂ = 4k = 1/3 ns).
+S: Split τ₂ into 2k + 2k; now the slowest is τ₁ = 3k = 0.25 ns → **4 GHz**.
+
+## 44 | algo | Heap depth
+H: Every ancestor of 9 must be smaller than 9.
+H: Only 1–8 are smaller.
+S: At most 8 ancestors: the chain 1 → 2 → … → 8 → 9 gives depth **8** (the heap with 1023 nodes has depth 9, so it fits).
+
+## 45 | algo | Loop invariants: fast exponentiation
+H: Check the invariant at the start: res = 1, a = X, b = Y.
+H: Each step keeps res·aᵇ unchanged.
+S: Initially $res\cdot a^b = X^Y$. Even b: $a^2$, $b/2$ keep $a^b$. Odd b: $res\cdot a$, $b - 1$ keep $res\cdot a^b$.
+Invariant: $X^Y = res\cdot a^b$ → **(C)**.
+
+## 46 | pds | Expression trees and traversals
+H: The RPN gives ((3·4 − 5)^2) − (6·7 + 1).
+H: New-order = root, right, left (reverse of postorder).
+S: Root −; right subtree + → "+ 1 * 7 6"; left subtree ^ → "^ 2 − 5 * 4 3".
+Result: **− + 1 * 7 6 ^ 2 − 5 * 4 3** → **(C)**.
+
+## 47 | pds | Recursion on arrays
+H: f returns the maximum of p[i] − p[i+1] over adjacent pairs (or 0).
+H: Differences: 3−5, 5−2, 2−6, 6−4.
+S: −2, 3, −4, 2 → maximum **3**.
+
+## 48 | algo | Matrix-chain multiplication
+H: Dimensions 10×5, 5×20, 20×10, 10×5.
+H: Try A1((A2A3)A4).
+S: A2A3: 5·20·10 = 1000 → 5×10; ×A4: 5·10·5 = 250 → 5×5; A1×: 10·5·5 = 250.
+Total **1500** (the minimum among all parenthesisations).
+
+## 49 | algo | Recurrences from a flowchart
+H: Count the A(n/2) calls on the longest path through the flowchart.
+H: The worst path makes 5 calls.
+S: $T(n) = 5T(n/2) + O(1) \Rightarrow T(n) = O(n^{\log_2 5})$, $\alpha = \log_2 5 \approx \mathbf{2.32}$.
+
+## 50 | algo | BST insertion orders
+H: Height 6 with 7 nodes means the tree is a path.
+H: Each insertion must be the current min or max of the remaining keys.
+S: The first 6 insertions each have 2 choices; the last is forced → $2^6 = \mathbf{64}$.
+
+## 51 | algo | Adjacency lists: twin pointers
+H: Process the vertices in order and append each edge entry with its position.
+H: A bucket by neighbour lets each twin be found in O(1).
+S: Two linear passes (e.g. building a transposed index) set every twin pointer in **Θ(n + m)** → **(B)**.
+
+## 52 | toc | NFA and regular languages
+H: An NFA with all states accepting may still reject strings that have no path.
+H: Try A = ∅.
+S: I ✗ (missing transitions reject strings). II ✓ A = ∅ gives A ∩ B = ∅ for every B → **(B)**.
+
+## 53 | toc | Context-free languages
+H: L1: push for a and b, pop for c.
+H: L2 needs three counts tied together.
+S: L1 is CF. L2 = {aⁿbⁿc²ⁿ} is not CF (pumping lemma) → **(B)**.
+
+## 54 | toc | Decidability with step bounds
+H: In 2016 steps a TM reads at most the first 2016 input symbols.
+H: So only finitely many inputs need to be checked.
+S: L1 and L2: simulate M for 2016 steps on all inputs of length ≤ 2016 → decidable. L3 (accepts ε) is undecidable (Rice) → **(C)**.
+
+## 55 | cd | Left recursion
+H: Check for direct (A → A…) and indirect (A → B…, B → A…) left recursion.
+H: Nullable prefixes can hide left recursion.
+S: (A) A → Aa direct. (C) S → Aa, A → Sc indirect. (D) A → Bd, B → Ae indirect.
+(B) has none → **(B)**.
+
+## 56 | cd | Grammars for declarations
+H: Derive int a[10][3]; in each grammar.
+H: G1 builds "[num]" pieces right-recursively; G2 left-recursively.
+S: G1: L → id [E, E → num] [E → num] ✓. G2: L → id E, E → E[num] → [num][num] ✓ → **both (A)**.
+
+## 57 | os | SRTF: turnaround time
+H: Draw the Gantt chart with preemption at each arrival.
+H: TAT = completion − arrival.
+S: P1 0–3, P2 3–7, P3 7–8, P2 8–10, P4 10–13, P1 13–20.
+TAT: P1 20, P2 7, P3 1, P4 5 → 33/4 = **8.25** ms.
+
+## 58 | os | Synchronisation: strict alternation
+H: turn alternates strictly between 0 and 1.
+H: What if process 1 doesn't want to enter?
+S: Mutual exclusion holds, but process 0 cannot re-enter until process 1 takes its turn → **progress is violated (C)**.
+
+## 59 | os | Counting semaphores
+H: The final value would be S₀ + 12 − 20.
+H: At least one P stays blocked iff it would go below 0.
+S: $S_0 - 8 < 0 \Rightarrow S_0 \le 7$ → **7**.
+
+## 60 | os | Cache sizing
+H: Average latency ≈ 1 + 9m ms (hit 1 ms; a miss costs 10 ms).
+H: Need m < 5/9 ≈ 55%.
+S: From the graph: 20 MB → 60% (6.4 ms ✗); 30 MB → 40% (4.6 ms ✓) → **30** MB.
+
+## 61 | db | Recoverability and cascading aborts
+H: Does any transaction read a value written by an uncommitted transaction?
+H: r1(Y), r2(Y) read only committed data; T2 read X before T1 wrote it.
+S: No dirty reads → no cascading abort (C ✓). S is not strict: w2(X) overwrites X while T1 is uncommitted → **(C)**.
+
+## 62 | db | SQL: aggregates
+H: Totals by district: Ajmer 20, Bikaner 40, Churu 30, Dungargarh 10.
+H: Average of the totals = 100 / 4 = 25.
+S: Districts with total ≥ 25: Bikaner, Churu → **2**.
+
+## 63 | cn | CSMA/CD minimum frame
+H: Frame time ≥ 2 × maximum propagation delay.
+H: Size = bandwidth × 2 × T_p.
+S: $20\times10^6 \times 80\times10^{-6} = 1600$ bits = **200** bytes.
+
+## 64 | cn | IEEE 802.11
+H: 2.4 GHz Wi-Fi has 3 non-overlapping channels (1, 6, 11).
+H: Wireless stations cannot detect collisions; RTS/CTS avoids them.
+S: I ✓. II ✗ (collision avoidance, not detection). III ✓ (unicast frames are ACKed) → **(B)**.
+
+## 65 | cn | Selective repeat window
+H: Tₜ = 8192 bits / 128 kbps = 64 ms; RTT = 300 ms.
+H: For 100% utilisation W ≥ (Tₜ + RTT)/Tₜ; selective repeat needs 2W sequence numbers.
+S: $W = \lceil 364/64\rceil = 6$ → sequence space 12 → $\lceil\log_2 12\rceil = \mathbf{4}$ bits.

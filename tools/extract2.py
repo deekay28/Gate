@@ -22,7 +22,7 @@ os.makedirs(f'img/{key}', exist_ok=True); os.makedirs(f'pages/{key}', exist_ok=T
 if not os.listdir(f'pages/{key}'):
     subprocess.run(['pdftoppm', '-r', str(DPI), '-gray', '-png', '-f', str(p0), '-l', str(p1), pdf, f'pages/{key}/p'], check=True)
 pngs = sorted(os.listdir(f'pages/{key}'))
-STOP = r'carry (one|two) marks?|carry (one|two)|^Q\.? ?\d+ *[–-] *Q\.? ?\d+|^END OF|^GATE ?20\d\d|^General Aptitude|^(GA|CS)[- ]?\w? *\d+ */ *\d+$|^\d+ */ *\d+$|^Page \d+ of \d+|^(CS|GA)\s*$|Organi[sz]ing Institute|Linked Answer|Common Data|Statement for'
+STOP = r'carry (one|two) marks?|carry (one|two)|^Q\.? ?\d+ *[–-] *Q\.? ?\d+|^END OF|^GATE ?20\d\d|^General Aptitude|^(GA|CS)[- ]?\w? *\d+ */ *\d+$|^\d+ */ *\d+$|^Page \d+ of \d+|^(CS|GA)\s*$|Organi[sz]ing Institute|Linked Answer|Common Data|Statement for|^CS ?\(Set [A-Z]\)'
 anchors = []; stops = {}
 for pi, (W, H, ws) in enumerate(pages):
     ls = lines_of(ws); st = []
