@@ -1,0 +1,361 @@
+## 1 | ga | Verbal Aptitude: synonyms
+H: All three words mean "make something happen faster".
+H: Retard means the opposite.
+S: Expedite, hasten, hurry → **accelerate** → **(A)**.
+
+## 2 | ga | Spatial Aptitude: completing a shape
+H: The missing part must exactly fill the white region inside square PQRS.
+H: Compare the notches of the white region with each option, allowing rotation.
+S: Trace the white (cut-out) region of Panel I: a vertical bar on the left side with horizontal arms. Only shape (iii) has arms and notches of matching lengths in matching positions, so the two parts fit into a full square without gaps or overlaps. The other shapes differ in one arm's length or position → **(C)**.
+
+## 3 | ga | Quantitative Aptitude: binomial probability
+H: Choose which 3 of the 4 days are cloudy.
+H: Each specific pattern has probability (1/2)⁴.
+S: $P = \binom43\left(\frac12\right)^4 = \frac{4}{16} = \frac14$ → **(A)**.
+
+## 4 | ga | Quantitative Aptitude: profit and loss
+H: Rs 100 in A at Rs 50 buys 2 shares; Rs 80 in B at Rs 80 buys 1 share.
+H: Value next day = shares × new price.
+S: Sale $= 2\times55 + 1\times70 = 180$ = investment $100 + 80 = 180$ → profit **Rs 0** → **(A)**.
+
+## 5 | ga | Analytical Aptitude: logic
+H: Raining → peacocks dance.
+H: Only the contrapositive is guaranteed.
+S: Contrapositive: not dancing → not raining → **(C)**. (A), (B) are the converse and (D) is the inverse — not implied.
+
+## 6 | ga | Verbal Aptitude: analogy
+H: Lack of water causes thirst.
+H: Lack of food causes …?
+S: Water : thirst :: food : **hunger** (what you feel without it) → **(A)**.
+
+## 7 | ga | Analytical Aptitude: figure puzzle
+H: Count the filled (black) dots in each tile.
+H: Check row and column totals.
+S: Filled-dot counts: row 1: 8, 1, 6; row 2: 3, 5, ?; row 3: 4, 9, ?.
+Columns 1 and 2 both total 15 (8+3+4, 1+5+9), and row 1 totals 15: a magic square.
+Row 2: 3 + 5 + x = 15 → x = 7; row 3: 4 + 9 + y = 15 → y = 2.
+Option (i) has 7 filled dots on top and 2 below → **(A)**.
+
+## 8 | ga | Analytical Aptitude: Hamiltonian cycles
+H: (i) is a 4 × 4 grid: go around the border with zigzags.
+H: In (ii), three cities have degree 2: both of their roads must be used.
+S: (i) A 4 × 4 grid (even side) has a Hamiltonian cycle (snake through the rows and return along one column) ✓.
+(ii) The three degree-2 vertices each force both of their edges, which gives the top-left vertex 3 cycle edges — impossible → no trip → **(A)**.
+
+## 9 | ga | Analytical Aptitude: grid shading
+H: Rows need 3, 1, 2, 2 shaded cells; every column needs 2.
+H: Check every row and column count for each option.
+S: Count shaded cells in each option. Only (ii) gives row counts 3, 1, 2, 2 and column counts 2, 2, 2, 2 at the same time; each of the others breaks at least one row or column count → **(B)**.
+
+## 10 | ga | Quantitative Aptitude: probability
+H: Possible prime sums: 2, 3, 5, 7, 11.
+H: Count ordered pairs for each.
+S: Sum 2: 1; 3: 2; 5: 4; 7: 6; 11: 2 → 15 of 36 → $\frac{15}{36}$ → **(C)**.
+
+## 11 | em | Predicate logic
+H: "There is a person" → ∃y comes first.
+H: "Everyone else knows y, and y doesn't know them" → ∀x (x ≠ y → …).
+S: $(\exists y)(\forall x)\,((x\ne y)\to(M(x,y)\wedge\neg M(y,x)))$ → **(A)**.
+
+## 12 | pds | Tree traversals
+H: The name says where the node goes: in = middle, pre = first, post = last.
+H: Left always comes before right.
+S: Inorder → L (left, node, right); preorder → M (node, left, right); postorder → N (left, right, node) → **(A)**.
+
+## 13 | toc | Decidability
+H: "Decides" means it halts on every input with the right answer.
+H: Halting alone or accepting alone is not enough.
+S: M decides L ⇔ M accepts every string in L AND rejects (halts) on every string not in L → **(D)**.
+
+## 14 | em | Probability distributions
+H: Compare with $\frac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/2\sigma^2}$.
+H: σ = 3, μ = 0.
+S: $f(x) = \frac{1}{3\sqrt{2\pi}}e^{-x^2/18}$ is the normal pdf with μ = 0, σ² = 9 → **(B)**.
+
+## 15 | db | Three-schema architecture
+H: Logical = what tables exist; physical = how they are stored; external = what users see.
+H: Views are user-level.
+S: Logical → relations (N); physical → file organisation and indexes (M); external → views (L) → **(C)**.
+
+## 16 | dl | Boolean algebra laws
+H: The complement laws: a · a' = 0 and a + a' = 1.
+H: Commutativity holds for + and ·.
+S: (B) $a\cdot a' = 1$ is wrong (it equals 0) → **(B)**.
+
+## 17 | pds | C memory layout
+H: Static variables go to the data segment; locals and return addresses go on the stack.
+H: malloc returns heap memory.
+S: A malloc'd array lives on the **heap** → **(C)**.
+
+## 18 | coa | Interrupts
+H: Vectored interrupts give the ISR address directly; non-vectored needs extra steps to find the source.
+H: A daisy chain passes the acknowledge signal through the devices in hardware.
+S: S1 true. S2 false — in a daisy chain the CPU does not poll the devices; the priority chain identifies the source → **(C)**.
+
+## 19 | pds | C: scope and redeclaration
+H: A local variable may shadow a global one.
+H: Two declarations of the same name in one block are an error.
+S: P1: global a and local a → OK. P2: `int a` twice in main → redeclaration error. P3: int a and float a in one block → error → **only P1 (A)**.
+
+## 20 | db | Conflicting operations
+H: Two operations conflict if they touch the same item and at least one is a write.
+H: Which option has no write?
+S: Only "both only read A" avoids a conflict → **(A)**.
+
+## 21 | cn | Throughput along a path
+H: With negligible delays and continuous streaming, the bottleneck link limits the rate.
+H: File = 4 × 10⁶ bytes = 32 × 10⁶ bits.
+S: Bottleneck = 500 kbps → time $= \frac{32\times10^6}{5\times10^5} = \mathbf{64}$ s → **(B)**.
+
+## 22 | cn | Application protocols
+H: Which protocol is used before the host even has an IP address?
+H: DHCP DISCOVER goes to 255.255.255.255.
+S: A DHCP client broadcasts DISCOVER (and often REQUEST) because it does not know the server → **(C)**.
+
+## 23 | os | CPU scheduling
+H: FCFS runs each job to completion by definition.
+H: SRTF, RR and priority can all preempt.
+S: **FCFS** cannot be preemptive → **(B)**.
+
+## 24 | algo | Growth rates
+H: $2^{\log_2 n} = n$ and $\log(n!) = \Theta(n\log n)$.
+H: Order: log n, n^{1/3}, n, n log n.
+S: $\log n \prec n^{1/3} \prec 2^{\log n} = n \prec \log(n!) = \Theta(n\log n)$ → **(A)**.
+
+## 25 | algo | Recurrences
+H: Solve each recurrence.
+H: Master theorem for the divide-and-conquer ones.
+S: (A) Θ(n) ✓. (B) $2T(n/2) + 1$ = Θ(n) ✓. (C) Θ(n log n). (D) Θ(n²) → **A, B**.
+
+## 26 | em | Relations
+H: xy is a perfect square ⇔ x and y have the same square-free part.
+H: "Same square-free part" is an equivalence.
+S: Reflexive ✓ (x² is a square). Symmetric ✓. Transitive ✓ (same square-free part). Not antisymmetric: (1, 4) and (4, 1) are both in R → **A, B, C**.
+
+## 27 | em | Definite integrals
+H: ∫₋₁¹ x dx = 0 (odd function).
+H: ∫₋₁¹ (3x² + 1) dx = [x³ + x]₋₁¹.
+S: $I(a) = 4 - a\cdot0 = 4$ for every a: independent of a ✓ (A) and positive ✓ (C) → **A, C**.
+
+## 28 | dl | Two's complement overflow
+H: The 4-bit range is −8 … 7.
+H: N1 = −5, N2 = −3, N3 = −6, N4 = −7.
+S: (A) −8 ✓ in range. (B) −9 overflow. (C) −6 − (−7) = 1 ✓. (D) −12 overflow → **B, D**.
+
+## 29 | toc | Ambiguous grammars
+H: Find a string with two parse trees.
+H: E + E * E and "a" in S → aS | Sa.
+S: (B) id + id * id has two trees ✓. (C) "a" = aS (S → ε) or Sa ✓.
+(A) and (D) have exactly one derivation for each string → **B, C**.
+
+## 30 | algo | Hashing with chaining
+H: Compute k mod 9 for each key.
+H: Count the keys per slot.
+S: 5→5, 28→1, 19→1, 15→6, 26→8, 33→6, 12→3, 17→8, 10→1. Slot 1 holds 28, 19, 10 → longest chain **3**.
+
+## 31 | em | Linear systems: infinitely many solutions
+H: The coefficient and constant ratios must all be equal: a/16 = 1/a = b/24.
+H: a² = 16.
+S: a = 4 → b = 6; a = −4 → b = −6. Either way $ab = \mathbf{24}$.
+
+## 32 | algo | Merge sort
+H: The merges are: 4 pairs, then 2 merges of size 4, then the final one.
+H: Void merge ⇔ max(L) ≤ min(R).
+S: Pairs: (10, 7) ✗, (8, 19) ✓, (41, 35) ✗, (25, 31) ✓.
+Size 4: [7, 10] + [8, 19] ✗ (8 < 10); [35, 41] + [25, 31] ✗.
+Final: [7, 8, 10, 19] + [25, 31, 35, 41] ✓ → **3**.
+
+## 33 | cn | Subnetting
+H: 255.255.240.0 = /20 → 12 host bits.
+H: Subtract the network and broadcast addresses.
+S: $2^{12} - 2 = \mathbf{4094}$.
+
+## 34 | coa | IEEE 754 decoding
+H: 0xC2710000 = 1100 0010 0111 0001 0000 …
+H: Sign 1; exponent 1000 0100 = 132 → 2⁵.
+S: Mantissa $1.1110001_2$. Value $= -1.1110001_2\times2^5 = -111100.01_2 = \mathbf{-60.25}$.
+
+## 35 | cd | Lexical analysis
+H: The lexer takes the longest match; a number stops where a letter starts.
+H: "23mm" → number 23 + id mm.
+S: x1 (1), 23 | mm (2), 78 (1), y (1), 7 | z (2), zz5 (1), 14 | A (2), 8 | H (2), AaYcD (1).
+Total **13**.
+
+## 36 | algo | Spanning trees: Jaccard coefficient
+H: Can two spanning trees of Kₙ share no edge?
+H: Kₙ (n ≥ 4) has two edge-disjoint spanning trees (Nash-Williams).
+S: For n > 4, Kₙ has $\binom n2 \ge 2(n-1)$ edges and contains edge-disjoint spanning trees (e.g. two different Hamiltonian paths that share no edge) → intersection ∅ → Jaccard **0** → **(C)**.
+
+## 37 | algo | Shortest paths in a DAG
+H: Topologically sort, then relax the edges in that order.
+H: Negative weights don't matter in a DAG.
+S: Topological sort Θ(m + n) + one relaxation per edge → **Θ(m + n) (A)**.
+
+## 38 | algo | Algorithm design
+H: The condition says consecutive differences are strictly increasing.
+H: Comparing adjacent differences is enough (transitivity).
+S: Compute $d_i = A[i+1] - A[i]$ and check $d_{i+1} > d_i$ for all i: one pass → **Θ(n) (A)**.
+
+## 39 | algo | Dynamic programming order
+H: T[i][j] needs T[i−1][j] (above) and T[i][j−1] (left).
+H: Row-major order and anti-diagonal order both compute these first.
+S: B₁ (row by row) has both dependencies ready ✓.
+B₂ processes s = i + j in increasing order; both dependencies have s − 1, already computed ✓ (just slower, O(n³)) → **both correct (A)**.
+
+## 40 | dl | K-map simplification
+H: Write the minterms in binary: 0–3 = 00xx, 8–11 = 10xx.
+H: Which bit is 0 in all of them?
+S: B (the second bit) is 0 in all 8 minterms and they cover all values of A, C, D → $F = B'$ → **(B)**.
+
+## 41 | cd | LR(0) conflicts
+H: Every state that has an ε-item "X → •" together with a shift item conflicts.
+H: Also look at B → b• vs B → b•B.
+S: I₀ (A → •aA, A → •): conflict 1. After A (C → •cC, C → •): 2. After a (A → a•A, A → •aA, A → •): 3. After c (C → c•C, C → •cC, C → •): 4. After b (B → b•, B → b•B, shift b): 5.
+Total **5** shift–reduce conflicts → **(D)**.
+
+## 42 | db | Armstrong's axioms: deriving union
+H: Augment X → Y with X: X → XY.
+H: Augment X → Z with Y: XY → YZ; then use transitivity.
+S: $X\to XY$ (augmentation), $XY\to YZ$ (augmentation), so $X\to YZ$ (transitivity). Reflexivity is not needed → **augmentation and transitivity (D)**.
+
+## 43 | cn | CRC
+H: Generator 1001 has degree 3: append 3 zeros.
+H: Divide 110001011000 by 1001 using XOR (mod-2) division.
+S: Mod-2 division of 110001011000 by 1001 leaves remainder **100** → transmitted frame 110001011**100** → **(D)**.
+
+## 44 | coa | Expanding opcodes
+H: M-type: 4 + 4 + 6 = 14 operand bits → 2-bit opcode (4 codes, 2 used).
+H: Each spare prefix expands for the next type.
+S: 2 spare 2-bit codes × 4 = 8 four-bit opcodes for R-type (12 operand bits); 7 used, 1 spare.
+C-type has 4 + 6 = 10 operand bits → 6-bit opcode: 1 spare × 2² = **4** → **(B)**.
+
+## 45 | cd | Liveness analysis
+H: in(B) = use(B) ∪ (out(B) − def(B)); out(B) = ∪ in(successors).
+H: B3 loops back to B1.
+S: out(B4) = ∅, in(B4) = {d, e} → out(B2) = {d, e}, in(B2) = {a, e}.
+Iterate: in(B1) = {b, c} ∪ (out(B1) − {a}); out(B1) = in(B2) ∪ in(B3); in(B3) = {a, f} ∪ (in(B1) − {e}).
+Fixed point: out(B1) = {a, b, c, e, f}, out(B3) = in(B1) = {b, c, e, f} → **(A)**.
+
+## 46 | db | Dense and sparse indexes
+H: A hash index has no ordering, so you cannot infer missing keys.
+H: A clustered B+ tree can index one key per block.
+S: S1 ✓ a hash index must have an entry for every key. S2 ✓ a B+ tree can be sparse over a sorted file → **(A)**.
+
+## 47 | toc | Finite automata
+H: Both machines return to the start (the only accepting) state after exactly 3 symbols.
+H: List the 3-symbol blocks each one accepts.
+S: D₁ loops on the blocks {000, 001, 010, 101}; D₂ on {011, 111, 100, 110}.
+These are disjoint, so $L(D_1)\cap L(D_2) = \{\epsilon\}$ (C ✓), and together they are all 8 blocks, so $(L_1\cup L_2)^*$ = all strings whose length is a multiple of 3 (D ✓). (A), (B) ✗ → **C, D**.
+
+## 48 | toc | Context-free languages
+H: A stack can match nested pairs or running totals, not crossing pairs.
+H: (B) i = k and j = ℓ is the crossing pattern aⁱbʲcⁱdʲ.
+S: (A) i + k = j + ℓ: one counter (+ for a, c; − for b, d) ✓.
+(C) i = ℓ, j = k nested ✓. (D) push for a, b; pop for c, d ✓.
+(B) is not context-free → **A, C, D**.
+
+## 49 | algo | BST properties
+H: For a leaf L, the successor is an ancestor; the open interval (L, Suc(L)) holds no existing key.
+H: The new key is inserted as the right child of L.
+S: (A) ✓ — different leaves give disjoint intervals between consecutive keys.
+(B) ✗ — a right-skewed chain has one leaf, the maximum, with no successor → K is empty.
+(C) ✓ — each new key becomes a child of a leaf, so the height grows by at most 1.
+(D) ✗ — only leaves get new keys → **A, C**.
+
+## 50 | pds | Stack and queue
+H: The stack is emptied first (reverse of insertion), then the queue (insertion order).
+H: The output starts 4 3 1: the stack's contents in reverse order.
+S: (A) S = {1, 3, 4} pops 4, 3, 1; Q = {2, 5} → 4 3 1 2 5 ✓.
+(B) S = {3, 4} → 4, 3; Q = {1, 2, 5} → 4 3 1 2 5 ✓.
+(C) pops 5 4 … ✗. (D) pops 3 2 1 … ✗ → **A, B**.
+
+## 51 | os | Semaphores: possible outputs
+H: ＄ is printed by the 2nd process to enter, inside its critical section, right after its own ∗.
+H: # can be printed only after B is signalled, which happens together with the ＄.
+S: The first two ∗'s come first, then ＄ (from the 2nd process) before it releases A. After that, the third process's ∗ and the #'s can interleave freely.
+(A) ∗∗＄∗###, (B) ∗∗＄#∗## and (C) ∗∗＄##∗# are possible.
+(D) ∗∗∗＄### is impossible: the third ∗ cannot come between the 2nd process's ∗ and its ＄, because both happen while that process holds A → **A, B, C**.
+
+## 52 | coa | Direct-mapped cache conflicts
+H: 256 lines of 16 B: offset 4 bits, index 8 bits, tag 12 bits.
+H: Split each address: tag | index | offset.
+S: P = 845|B3|2, Q = 845|B2|6, R = 845|B3|6 (same block as P), S = 846|B3|2 (same line as P, different tag).
+Each round: P misses (S evicted it), R hits (just loaded with P), S misses, Q hits after the first time.
+(A) ✓, (B) ✓, (C) ✗, (D) ✗ → **A, B**.
+
+## 53 | os | Free-space lists
+H: Blocks = 16 GB / 2 KB = 2²³.
+H: Each list block holds 2048/4 = 512 numbers, one of which is the next-pointer.
+S: Free block numbers per list block = 511.
+$\lceil 2^{23}/511\rceil = \lceil 16416.06\rceil = \mathbf{16417}$.
+
+## 54 | os | TLB size
+H: Entries = TLB reach / page size.
+H: Entry = PID 4 + VPN + PFN + 2 control bits.
+S: Entries $= 2^{20}/2^{12} = 256$. VPN $= \log_2(64\text{G}/4\text{K}) = 24$; PFN $= \log_2(1\text{G}/4\text{K}) = 18$.
+Entry $= 4 + 24 + 18 + 2 = 48$ bits = 6 B → $256\times6 = \mathbf{1536}$ bytes.
+
+## 55 | os | Best fit
+H: Best fit picks the smallest hole that is big enough.
+H: P1 = 16 → the 18 KB hole; P2 = 9 → the 9 KB hole.
+S: Holes after allocation: 20, 4, 25, 2, 7, 15, 12 (the 9 KB hole is used up).
+Holes < 8 KB: 4, 2, 7 → **3**.
+
+## 56 | coa | Direct-mapped cache: address bits
+H: 0xA2C28 = 1010 0010 1100 0010 1000; 176 = 1011 0000.
+H: Find where 10110000 appears as the index field, then extend the index with leading zeros.
+S: Bits 13…6 are 10110000, so the offset is 6 bits (64-byte blocks).
+Bits 16, 15, 14 are 0, so the index can be 11 bits (000 1011 0000 = 176); bit 17 is 1, so it cannot be longer.
+Max cache $= 2^{11}\times2^6 = 2^{17}$ B = **128 KB**.
+
+## 57 | coa | Pipelining speedup with clock change
+H: Time per instruction = CPI / frequency.
+H: Pipelined CPI = 1 + 0.3 × 2.
+S: Non-pipelined: $5/1.6 = 3.125$ ns. Pipelined: $1.6/1.2 = 1.333$ ns.
+Speedup $= 3.125/1.333 = \mathbf{2.34}$.
+
+## 58 | cn | TCP slow start
+H: ssthresh = 16 KB = 8 MSS.
+H: cwnd: 1, 2, 4, 8 MSS.
+S: Round 1: 1 MSS, round 2: 2, round 3: 4, round 4: 8 = ssthresh → congestion avoidance begins → **4** rounds.
+
+## 59 | dl | Decoder and multiplexer
+H: Mux inputs: I0 = D0 = A'B', I1 = 0, I2 = 1, I3 = D3 = AB.
+H: Count (A, B) combinations for each select value.
+S: S1S0 = 00: 1 (A = B = 0). 01: 0. 10: all 4. 11: 1 (A = B = 1).
+Total $1 + 0 + 4 + 1 = \mathbf{6}$.
+
+## 60 | pds | C pointers
+H: Track a, b, c after each statement.
+H: *ptr = c writes into a.
+S: a = 20 (via ptr); ptr = &c; a = b = 11; c = *ptr − a = 20 − 11 = **9**.
+
+## 61 | pds | Recursion analysis
+H: Only the length L = end + 1 − start matters (for valid indices).
+H: L ≡ 1 adds 1 and goes to L − 1 ≡ 0; then the value moves down through ≡ 0, ≡ 2 only.
+S: L ≡ 0 → f(L − 1) (≡ 2); L ≡ 2 → f(L − 2) (≡ 0); L ≡ 1 → 1 + f(L − 1).
+After one step the length never becomes ≡ 1 again, so 1 is added at most once. Maximum = **1** (e.g. L = 1 or 4).
+
+## 62 | em | Determinants
+H: det(kA) = kⁿ det(A).
+H: n = 4.
+S: $\det(2A) = 2^4\times3 = \mathbf{48}$.
+
+## 63 | em | Conditional probability
+H: The events share only toss 2.
+H: Given E₂, by symmetry toss 2 is heads with probability 1/2.
+S: If toss 2 = H, E₁ needs ≥ 1 head in tosses 4, 6: 3/4. If T, both heads: 1/4.
+$P(E_1|E_2) = \frac12\cdot\frac34 + \frac12\cdot\frac14 = \mathbf{0.5}$.
+
+## 64 | em | Continuity
+H: f can only jump where the second decimal digit changes: at points k/100.
+H: f changes value only when crossing between {2, 3, 6, 7} and other digits.
+S: Crossing k/100, the second digit goes from (k − 1) mod 10 to k mod 10. f changes for k ending in 2 (1→2), 4 (3→4), 6 (5→6), 8 (7→8); not for 0 (9→0, both outside the set).
+k = 1…99: 4 endings × 10 decades = **40** points.
+
+## 65 | cn | Sequence-number size
+H: The sequence space must not wrap within 60 s at full rate.
+H: Also check that it covers the bandwidth-delay product.
+S: Bytes in 60 s $= 10^8\times60/8 = 7.5\times10^8 < 2^{30}\ (\approx1.07\times10^9)$ but $> 2^{29}$ → 30 bits.
+BDP: RTT = 2 × 3×10⁶ m × 5 ns = 30 ms → 375,000 bytes, which needs only 19 bits.
+N = max(30, 19) = **30**.

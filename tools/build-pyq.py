@@ -39,7 +39,7 @@ for f in sorted(os.listdir(f'{W}/sol')):
         elif t == 'MSQ': ans = key.split(';')
         else: lo, hi = key.split('to'); ans = [float(lo), float(hi)]
         for im in q['imgs']: shutil.copy(f'{W}/img/{paper}/{im}', f'{dst}/{im}')
-        text = re.sub(r'[ \t]+', ' ', q['text'])
+        text = re.sub(r'[ \t]+', ' ', q['text']).replace('$', '＄')  # PDF text has no maths markup: keep a literal dollar sign out of KaTeX
         out.append(dict(id=f'pyq-cs-{year}-s{sset}-q{n:02d}', papers=['CS', 'DA'] if s['subject'] == 'ga' and False else ['CS'],
                         subject=s['subject'], topic=s['topic'], type=t, marks=k['marks'], source='pyq', year=year, set=sset, qno=n,
                         q=text, imgs=[f'pyq/{paper}/{im}' for im in q['imgs']], **({'options': ['A', 'B', 'C', 'D']} if t != 'NAT' else {}),

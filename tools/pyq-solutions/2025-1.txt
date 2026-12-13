@@ -315,11 +315,11 @@ $L_2$: $S \to aSc \mid aTc$, $T \to bTc \mid bc$ generates $a^mb^nc^{m+n}$ → *
 
 ## 46 | cd | Parsing: FIRST and FOLLOW
 H: ε can be in FIRST sets but never in FOLLOW sets.
-H: The end marker $ is placed in FOLLOW of the start symbol.
+H: The end marker ＄ is placed in FOLLOW of the start symbol.
 S: (A) $A \to \epsilon$ puts ε in FIRST(A). ✓
-(B) $ is never part of FIRST. ✗
+(B) ＄ is never part of FIRST. ✗
 (C) FOLLOW sets never contain ε. ✗
-(D) $ ∈ FOLLOW(S) by rule 1 of the FOLLOW computation. ✓
+(D) ＄ ∈ FOLLOW(S) by rule 1 of the FOLLOW computation. ✓
 → **A, D**.
 
 ## 47 | db | Normal forms and decomposition
