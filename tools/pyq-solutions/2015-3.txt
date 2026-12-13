@@ -1,0 +1,305 @@
+## 1 | ga | Verbal Aptitude: sentence completion
+H: They ignore anything that is *not* needed for the exam.
+S: "close their minds to anything **extraneous** to the requirements" → **(B)**.
+
+## 2 | ga | Verbal Aptitude: analogies
+H: A paediatrician treats a *group of people* (children), not an organ.
+S: Children : Paediatrician :: Females : Gynaecologist → **(B)**.
+
+## 3 | ga | Verbal Aptitude: articles and prepositions
+H: A specific film version → "the"; "found no takers"; "release on (a day)".
+S: "The Tamil version of **the** … Madras Cafe **was** cleared … the film's distributors **found** no takers … for a release in Tamil Nadu **on** this Friday" → **(C)**.
+
+## 4 | ga | Analytical Aptitude: coding
+H: R→U, O→R, A→D, D→G: each letter moves forward by 3.
+S: S→V, W→Z, A→D, N→Q gives **VZDQ** → **(B)**.
+
+## 5 | ga | Quantitative Aptitude: linear functions
+H: Slope = (39 − 29)/(3 − (−2)) = 2.
+S: $f(5) = f(3) + 2\times2 = 39 + 4$ = **43** → **(C)**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: "since he had conquered Persia" makes the conquest the *reason* for the turn to India.
+S: Without the conquest of Persia he would not have turned towards India → **(A)**. The other options add claims the sentence doesn't make.
+
+## 7 | ga | Verbal Aptitude: inference
+H: The passage says he has the skills but lacks temperament, and throws away good starts.
+S: (ii) He must improve his temperament ✔. (iii) He fails to convert good starts ✔. (i) contradicts the passage and (iv) ignores temperament → **(B)**.
+
+## 8 | ga | Data Interpretation: bar charts
+H: Add exports and imports for each year, then compare year-on-year growth.
+S: Combined totals: 2000: 90, 2001: 110, 2002: 130, 2003: 130, 2004: 150, 2005: 160, 2006: 220, 2007: 230.
+The largest jump is 160 → 220 (+37.5%) in **2006**.
+
+## 9 | ga | Quantitative Aptitude: graphs with modulus
+H: For $y \ge 0$, the thick line is the y-axis itself ($x = 0$).
+H: For $y < 0$, the line passes through (0, 0) and (2, −1), i.e. $x = -2y$.
+S: $x = -(y - |y|)$ gives 0 for $y \ge 0$ and $-2y$ for $y < 0$. Both pieces match → **(B)**.
+
+## 10 | ga | Analytical Aptitude: constraint puzzle
+H: Check each option against: U excluded if S is in; R only Home/Finance/none; if S has Power or Telecom, Q gets the other; T must be in if P is.
+S: (B) R-Home ✔; S-Power with Q-Telecom ✔; U not included ✔; P is in and T has Finance ✔.
+The others break a rule: (A) R-Defense, (C) U with S, (D) R-Telecom → **(B)**.
+
+## 11 | pds | C Programming: strings and pointers
+H: `p = s1 + 2` points at the character '3'.
+S: `*p = '0'` changes "1234" to "1204", so it prints **1204** → **(C)**.
+
+## 12 | dl | Set Theory: set identities
+H: $X \setminus Y = X \cap Y'$.
+S: $Y' \setminus X' = Y' \cap X = X \setminus Y$ for every X, Y → **(D)**.
+(A) fails for |X| ≠ 3; (B) needs 10 elements of a 6-element set; (C) fails when X ⊆ Y.
+
+## 13 | db | Functional Dependencies: trivial FDs
+H: A trivial FD has its right side contained in its left side.
+S: $\{P, S\} \to \{S\}$ is trivial → **(C)**.
+
+## 14 | os | Process States: ready queue
+H: The ready queue holds processes waiting for *any* CPU.
+S: Its size is limited by the number of processes, not by the number of CPUs → **(D)**.
+
+## 15 | cd | LR Parsing: power and ease
+H: SLR has the simplest tables; canonical LR(1) has the largest and is the most powerful.
+S: Easiest to implement: SLR. Most powerful: canonical LR → **(C)**.
+
+## 16 | dl | Boolean Operators: NAND properties
+H: $X \# Y = X' + Y' = (XY)'$ is NAND.
+S: S2 ✔ NAND is commutative. S1 ✘ NAND is not associative: with P = Q = 0, R = 1, $(P\#Q)\#R = 1\#1 = 0$ but $P\#(Q\#R) = 0\#1 = 1$ → **(B)**.
+
+## 17 | ga | Software Engineering: function points
+H: UFP = Σ(count × weight); FP = UFP × (0.65 + 0.01 × ΣF).
+S: UFP = 30·4 + 60·5 + 23·4 + 8·10 + 2·7 = 120 + 300 + 92 + 80 + 14 = 606.
+ΣF = 4·0 + 4·3 + 6·4 = 36, so FP = 606 × 1.01 ≈ **612**.
+
+## 18 | cn | HTML: relative URLs
+H: Relative links resolve against the page's base URL; locally saved, that base is the file system.
+S: Adding `<base href="http://www.yourname.com/">` makes every "var.html" resolve to the web server → **(B)**.
+
+## 19 | cn | TCP: properties
+H: TCP supports the SACK option and provides a byte stream.
+S: I ✔ full duplex. II ✘ SACK exists. III ✘ TCP is a byte stream, not a message stream → **(A)**.
+
+## 20 | algo | Asymptotic Notation: sum of cubes
+H: $\sum_{i=0}^n i^3 = \left(\frac{n(n+1)}{2}\right)^2 = \Theta(n^4)$.
+S: Θ(n⁴) ✔, O(n⁵) ✔, Ω(n³) ✔; Θ(n⁵) ✘ → I, III or IV but not II → **(C)**.
+
+## 21 | pds | Binary Trees: leaves vs degree-2 nodes
+H: In any binary tree, $n_0 = n_2 + 1$.
+S: 200 leaves → **199** nodes with two children.
+
+## 22 | pds | Hashing: load factor
+H: α = number of elements / number of slots.
+S: α = 2000/25 = **80**.
+
+## 23 | em | Linear Algebra: eigenvectors
+H: Solve $(A - I)v = 0$.
+S: $A - I = \begin{bmatrix}0&-1&2\\0&0&0\\1&2&0\end{bmatrix}$. Row 1: $-y + 2z = 0 \Rightarrow y = 2z$. Row 3: $x + 2y = 0 \Rightarrow x = -4z$.
+$v = \alpha(-4, 2, 1)$ → **(B)**.
+
+## 24 | em | Calculus: limits of exponentials
+H: Take logs: $e^{-x}\ln(1 + x^2)$.
+S: The exponential decay beats the logarithmic growth, so the log → 0 and the limit is $e^0$ = **1** → **(C)**.
+
+## 25 | dl | Combinatorics: non-decreasing digits
+H: A non-decreasing number is fixed once you know how many 1s, 2s and 3s it has.
+S: Choose a multiset of size 4 from 3 digits: $\binom{4+3-1}{3-1} = \binom62$ = **15**.
+
+## 26 | ga | Analytical Aptitude: truth-teller and liar puzzle
+H: Consider both types and both results.
+S: A truth-teller says "head iff I tell the truth (true)", so the result must be head. A liar's statement is false: "head iff false" being false means head again.
+The result is head → **(A)**.
+
+## 27 | pds | BST: insertion levels
+H: Insert in order: 71 is the root.
+S: 65 is the left child of 71 and 84 its right child. 69 is the right child of 65. 67 is the left child of 69 (level 3). 83 is the left child of 84.
+The deepest node is **67** → **(B)**.
+
+## 28 | pds | Stacks: postfix evaluation
+H: Push operands; an operator pops two values.
+S: 10 5 + → 15; 60 6 / → 10; ∗ → 150; 8 − → **142** → **(C)**.
+
+## 29 | db | SQL: ALL comparison
+H: A maximum must be ≥ every capacity, including its own.
+S: `capacity >= ALL (select capacity …)` picks exactly the theatres with maximum capacity. (C) uses `>`, which no row can satisfy → **(A)**.
+
+## 30 | pds | Heaps: bottom-up heapify
+H: Heapify from the last internal node (index 6 of 13) back to the root, counting swaps.
+S: - Index 6 (15): its children are 9 and 100 → swap with 100 (1).
+- Indices 5 (12), 4 (17) and 2 (19) are fine.
+- Index 3 (50): its children are now 100 and 2 → swap (2); below, 50 beats 9 and 15.
+- Root 89: its children are 19 and 100 → swap (3); below, 89 beats 50 and 2.
+
+Minimum **3** interchanges → **(D)**.
+
+## 31 | os | Synchronisation: flag-based protocol
+H: Each process enters the loop body (its "critical section") only while the *other* flag is true.
+H: Nothing here ever makes a process wait indefinitely.
+S: If both set their flags to true, both can execute the critical section together → no mutual exclusion. Neither process ever blocks waiting, so there is no deadlock → **(A)**.
+
+## 32 | toc | DFA: complement
+H: Complementing a DFA only swaps its accepting states, so the state count stays the same.
+S: The minimal DFA for $\Sigma^*0011\Sigma^*$ tracks progress through 0011: states for ε, 0, 00, 001, and 0011 found (trap-accept) → 5 states. The complement also needs **5** → **(B)**.
+
+## 33 | ga | Software Engineering: fault seeding
+H: The fraction of seeded faults found estimates the fraction of real faults found.
+S: Seeded found: 75/100 = 0.75. Real faults found = 159 − 75 = 84, so total real ≈ 84/0.75 = 112.
+Undetected ≈ 112 − 84 = **28**.
+
+## 34 | coa | Cache Mapping: address fields
+H: 20-bit address = tag (4) | line (12) | offset (4).
+S: E201F splits as E | 201 | F: tag E, line 201 → **(A)**.
+
+## 35 | cn | CSMA/CD: minimum frame size
+H: Transmission time of the smallest frame ≥ round-trip propagation time.
+S: $\frac{1250\times8}{10^8} = 10^{-4}$ s $= \frac{2\times1\text{ km}}{v}$, so $v$ = **20000 km/s** → **(D)**.
+
+## 36 | em | Numerical Integration: Simpson's 1/3 rule
+H: The bike starts from rest, so v(0) = 0; take h = 2 with t = 0, 2, …, 20.
+H: $S = \frac h3[v_0 + v_n + 4\sum v_{odd} + 2\sum v_{even}]$.
+S: Odd-index values: 10 + 25 + 32 + 11 + 2 = 80. Even interior values: 18 + 29 + 20 + 5 = 72.
+$S = \frac23[0 + 0 + 4(80) + 2(72)] = \frac23(464) \approx$ **309.33** km.
+
+## 37 | algo | Asymptotic Analysis: scaling merge sort
+H: Time ∝ $n\log_2 n$; 64·6 = 384 units take 30 s.
+S: 6 min = 360 s is 12× longer, so $n\log n = 4608$. $n = 512$ gives 512 × 9 = 4608 → **(B)**.
+
+## 38 | pds | Recursion: counting calls
+H: $C(n) = 1 + C(n-1) + C(n-3)$ for $n \ge 1$, and $C(n) = 1$ for $n < 1$.
+S: C(1) = 3, C(2) = 5, C(3) = 7, C(4) = 1 + 7 + 3 = 11, C(5) = 1 + 11 + 5 = 17, C(6) = 1 + 17 + 7 = **25** → **(B)**.
+
+## 39 | db | B+ Trees: node capacity
+H: A non-leaf node with $p$ block pointers holds $p - 1$ keys.
+S: $8p + 12(p-1) \le 1024 \Rightarrow 20p \le 1036 \Rightarrow p = 51$. Maximum keys = **50**.
+
+## 40 | dl | Boolean Functions: canonical forms
+H: List the minterms of $P' + QR$.
+S: $P' = 1$ gives 0, 1, 2, 3; $QR = 1$ gives 3, 7. So $F = \Sigma(0,1,2,3,7)$ (S2 ✔) and $F = \Pi(4,5,6)$ (S3 ✔) → **(A)**.
+
+## 41 | toc | Reductions: transferring membership in P
+H: $A \le_p B$ and $B \in P$ give $A \in P$; nothing passes the other way.
+H: The reductions are $L_1 \le L_2$ and $L_3 \le L_2 \le L_4$.
+S: I ✔ $L_2 \le L_4$. IV ✔ $L_1 \le L_2 \le L_4$ and $L_3 \le L_4$. II ✘ and III ✘ would need reductions in the opposite direction → **(C)**.
+
+## 42 | pds | C Programming: storage classes
+H: f1's x is a fresh local each call; f2's x is static; f3 modifies the global x.
+H: main's local x = 1 hides the global.
+S: f1() = 26; f2() = 51; f3(): global x = 10 × 10 = 100; f2() = 52.
+Sum = 26 + 51 + 100 + 52 = 229, so x = 1 + 229 = **230**.
+
+## 43 | pds | C Programming: pointer to pointer
+H: After `ptr++`, ptr points to p[1] = a + 3.
+S: ptr − p = 1 and **ptr = a[3] = 40. Printed with no space: **140**.
+
+## 44 | toc | Context-free Languages: identification
+H: In $a^mb^na^nb^m$ the counts are nested — a stack can match them.
+H: In $a^mb^na^mb^n$ the counts cross.
+S: $L_1$ is a CFL (nested). $L_3$ is a CFL (push 2 per b, then match). $L_2$ has crossing dependencies, so it is not a CFL → **(B)**.
+
+## 45 | os | Deadlock Prevention: policies
+H: Breaking hold-and-wait (I) or circular wait (II, III, IV) prevents deadlock.
+S: I releases everything if anything is unavailable (no hold-and-wait). II, III and IV impose a total order on requests (no circular wait). Any of them works → **(D)**.
+
+## 46 | cn | IP Addressing: subnet range
+H: A /27 leaves 5 host bits, so blocks of 32 in the last octet.
+S: 144 lies in the block 128–159. The broadcast address is .159, so the last assignable host is **158**.
+
+## 47 | cn | Go-Back-N: sequence number size
+H: For full utilisation the window must cover $T_t + 2T_p$.
+H: Go-Back-N with window N needs at least N + 1 sequence numbers.
+S: $T_t = 10^7/(500\times10^6) = 0.02$ s and $T_p = 8\times10^6/(4\times10^6) = 2$ s.
+$N = \frac{0.02 + 4}{0.02} = 201$, so 202 sequence numbers are needed → $\lceil\log_2 202\rceil$ = **8** bits.
+
+## 48 | coa | Pipelining: reservation tables
+H: Forbidden latencies = the distances between marks in the same row: S1 → 4, S2 → 2.
+H: Collision vector (latencies 4…1) = 1010. Explore the state diagram for cycles.
+S: Latency 3 from the initial state gives state 1011, from which latency 3 is allowed again: a constant cycle (3). The cycle (1, 5) averages 3 too, and nothing averages less.
+MAL = **3**.
+
+## 49 | coa | Pipelining: data dependences
+H: Anti-dependence (WAR): a later instruction writes a register that an earlier one reads.
+S: S1 ✘ I2 and I5 both write R7 — that is an output dependence (WAW), not an anti-dependence. S2 ✔ I2 reads R3 and I4 writes R3 (WAR). S3 ✘ anti-dependences can be removed by register renaming, so they need not stall → **(B)**.
+
+## 50 | coa | Memory Layout: row-major access
+H: C stores 2-D arrays row by row.
+S: S1 ✔ X[0][i] = i = X[i][0], so Y ends up the same. S2 ✔ X[0][i] walks along a row (contiguous). S3 ✘ X[i][0] jumps by a whole row each time → **(C)**.
+
+## 51 | db | Transactions: recoverability
+H: T2 reads A, which T1 wrote, and T2 commits before T1.
+S: If T1 then fails, T2 has already committed a value read from T1's uncommitted write and can't be rolled back. The schedule is non-recoverable, so atomicity can't be ensured → **(B)**.
+
+## 52 | em | Linear Algebra: non-trivial solutions
+H: A homogeneous system has non-trivial solutions iff the determinant is 0.
+H: This coefficient matrix is circulant.
+S: $\det = -(p^3 + q^3 + r^3 - 3pqr) = -(p+q+r)\cdot\tfrac12[(p-q)^2 + (q-r)^2 + (r-p)^2]$.
+It is zero iff $p + q + r = 0$ or $p = q = r$ → **(C)**.
+
+## 53 | pds | C Programming: switch fall-through
+H: j = 2∗3/4 + 2.0/5 + 8/5 = 1 + 0.4 + 1 = 2.4, truncated to 2. Then k −= −−j gives j = 1, k = −1.
+H: Without `break`, a matching case falls through to every case below it.
+S: i + k takes the values −1, 0, 1, 2, 3.
+- −1 and 0 → default only: 1 print each.
+- 1 → cases 1, 2, 3 and default: 3 prints.
+- 2 → 3 prints.
+- 3 → 2 prints.
+
+Total = 1 + 1 + 3 + 3 + 2 = **10**.
+
+## 54 | em | Calculus: functional equations
+H: Replace x by 1/x to get a second equation, then solve for f(x).
+S: The two equations are $af(x) + bf(1/x) = \frac1x - 25$ and $bf(x) + af(1/x) = x - 25$.
+Eliminating $f(1/x)$: $f(x) = \frac{a(1/x - 25) - b(x - 25)}{a^2 - b^2}$.
+$\int_1^2 f\,dx = \frac{1}{a^2-b^2}\left[a(\ln2 - 25) - b\left(\tfrac32 - 25\right)\right] = \frac{1}{a^2-b^2}\left[a(\ln2 - 25) + \tfrac{47b}{2}\right]$ → **(A)**.
+
+## 55 | algo | MST: uniform weight increase
+H: Adding the same amount to every edge does not change which spanning tree is minimal.
+S: The MST has 99 edges, so its new weight = 500 + 99 × 5 = **995**.
+
+## 56 | cn | Packet Switching: pipelined delay
+H: Two 5000-bit packets; each takes 500 μs to transmit at $10^7$ bps.
+H: The switch forwards a packet 35 μs after fully receiving it; each link adds 20 μs of propagation.
+S: Packet 2 leaves the host at 500–1000 μs and is fully at the switch at 1020 μs. It is forwarded from 1055 to 1555 μs (packet 1 finished on link 2 at 1055). The last bit arrives at 1555 + 20 = **1575** μs.
+
+## 57 | os | CPU Scheduling: comparing algorithms
+H: Compute the average turnaround time for each scheme.
+S: SRTF: A 0–3, B 3–4, C 4–8, D 8–10, B 10–15. Turnaround: A 3, B 14, C 4, D 4 → average 6.25.
+FCFS averages 7.25 and non-preemptive SJF 6.75; round robin is worse still. SRTF gives the lowest → **(C)**.
+
+## 58 | ga | Software Engineering: cyclomatic complexity
+H: V(G) = E − N + 2 = decisions + 1. For sequential composition, $V_Z = V_X + V_Y - 1$.
+S: Program X: decisions `if`, `while`, `if` → V = 4.
+Program Y: 8 nodes and 10 edges (7 straight + 3 extra) → V = 10 − 8 + 2 = 4.
+Program Z = X followed by Y: 4 + 4 − 1 = 7 → **(A)**.
+
+## 59 | dl | Number Systems: unknown bases
+H: $(43)_x = 4x + 3$ and $(y3)_8 = 8y + 3$.
+S: $4x = 8y \Rightarrow x = 2y$. The digit 4 needs $x \ge 5$, and $y$ is an octal digit (1–7).
+$y = 3, 4, 5, 6, 7$ → **5** solutions.
+
+## 60 | dl | Relations: reflexive and symmetric
+H: Test $((p,q),(p,q))$: is $p - q = q - p$?
+S: That needs $p = q$, so R is not reflexive. If $p - s = q - r$, then $r - q = s - p$, i.e. $((r,s),(p,q)) \in R$. So R is symmetric → **(C)**.
+
+## 61 | em | Probability: conditional with XOR
+H: Given $X_3 = 0$, $Y = X_1X_2$.
+S: $X_1X_2 = 0$ unless both are 1: $P = 1 - \frac14$ = **0.75**.
+
+## 62 | dl | K-Maps: prime implicants
+H: The minterms are 0000, 0010, 0100, 0101, 0110, 1010 (w x y z).
+S: The largest groups are:
+- $\bar w\bar z$ = {0, 2, 4, 6};
+- $\bar x y\bar z$ = {2, 10};
+- $\bar w x\bar y$ = {4, 5}.
+
+None of these is contained in another, so there are **3** prime implicants.
+
+## 63 | algo | Number Theory: modular exponentiation
+H: This is square-and-multiply: it computes $a^{(c)_2} \bmod n$.
+S: c = 1011₂ = 11, so the result is $2^{11} \bmod 8 = 2048 \bmod 8$ = **0**.
+
+## 64 | algo | Asymptotic Notation: oscillating functions
+H: $n^{1+\sin n}$ swings between about $n^0$ and $n^2$.
+S: When $\sin n \approx -1$, $g \approx 1$, so $f \ne O(g)$. When $\sin n \approx 1$, $g \approx n^2$, so $f \ne \Omega(g)$. Neither holds → **(D)**.
+
+## 65 | cd | Parsing: ambiguous grammars
+H: The string "c" can be derived via F or via H.
+S: Two parse trees exist for "c", so G is ambiguous. No ambiguous grammar is LL(1) or LR(1) → **(D)**.
