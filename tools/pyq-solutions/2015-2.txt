@@ -1,0 +1,292 @@
+## 1 | ga | Verbal Aptitude: word order
+H: Adverbs like "completely" go before the past-tense verb; "just" goes before "don't".
+S: "We **completely forgot** our friend's birthday and we **just don't know** how to make it up to him" → **(C)**.
+
+## 2 | ga | Verbal Aptitude: personal vs personnel
+H: "Personnel" means the staff of an organisation.
+S: "All personnel are being given the day off" is the only correct use → **(C)**.
+
+## 3 | ga | Verbal Aptitude: vocabulary
+H: Which word covers all clothing items?
+S: **Apparel** is the generic term for clothing → **(D)**.
+
+## 4 | ga | Analytical Aptitude: data sufficiency
+H: Each statement on its own gives the weight of one pole.
+S: I: one pole = 4 × 5 = 20 kg → 10 poles = 200 kg. II: 10w − 2w = 160 → w = 20 → 200 kg. Either alone suffices → **(C)**.
+
+## 5 | ga | Quantitative Aptitude: maxima
+H: $|x| \ge 0$, with equality at $x = 0$.
+S: $f(x) = 1 - |x|$ is largest at $x = 0$, where $f = 1$ → **(C)**.
+
+## 6 | ga | Verbal Aptitude: grammar and usage
+H: Look for clean grammar, the right adverb form and a sensible tense.
+S: (A) is correct. (B) is awkward ("there were no needed information"), (C) uses "real" for "really", and (D) has a confused tense → **(A)**.
+
+## 7 | ga | Quantitative Aptitude: angle bisector length
+H: The bisector of a 120° angle: area(PQR) = area(PQS) + area(PRS).
+S: $\frac12 qr\sin120° = \frac12 r\cdot PS\sin60° + \frac12 q\cdot PS\sin60°$.
+Since $\sin120° = \sin60°$: $qr = PS(q + r)$, so $PS = \frac{qr}{q+r}$ → **(B)**.
+
+## 8 | ga | Analytical Aptitude: defined functions
+H: First evaluate h(2, 5, 7, 3): p × q = 10 and r × s = 21.
+S: 21 > 10, so h = 21 mod 10 = 1.
+Then fg(1, 4, 6, 8) = f × g = max × min = 8 × 1 = **8**.
+
+## 9 | ga | Quantitative Aptitude: arithmetic sequences
+H: Multiplying every term by a constant, or subtracting a constant from every term, keeps the difference constant.
+S: I: common difference 2d ✔. II: difference d ✔. III: the squares of an AP don't have a constant difference (unless d = 0) ✘ → **(B)**.
+
+## 10 | ga | Quantitative Aptitude: coordinates and distance
+H: Put O at the origin: P = (0, −2); N = (1/√2, −1/√2) (south-east, 1 km away); M is 4 km north of N.
+S: M = (0.707, 3.293). $MP = \sqrt{0.707^2 + 5.293^2} = \sqrt{28.5} \approx$ **5.34** km → **(A)**.
+
+## 11 | dl | Propositional Logic: inference
+H: S1's contrapositive: elected → not known to be corrupt.
+H: Chain it with S2: kind → elected.
+S: Kind → elected → not known to be corrupt. So "if a person is kind, he is not known to be corrupt" → **(C)**.
+
+## 12 | dl | Set Theory: power sets
+H: A set with n elements has $2^n$ subsets.
+S: {0, 1, …, 10} has 11 elements, so its power set has $2^{11}$ = **2048** elements.
+
+## 13 | dl | Relations: properties
+H: aRb needs a ≠ b, so aRa never holds.
+H: Try 2R6, 6R3 — is 2R3?
+S: Symmetric ✔ (the condition is symmetric). Not reflexive (requires distinct elements). Not transitive: 2R6 and 6R3 but gcd(2, 3) = 1 → **(D)**.
+
+## 14 | dl | Number Theory: counting divisors
+H: Factorise: $2100 = 2^2 \cdot 3 \cdot 5^2 \cdot 7$.
+S: Number of divisors = (2+1)(1+1)(2+1)(1+1) = **36**.
+
+## 15 | em | Linear Algebra: eigenvalues
+H: Characteristic equation: $\lambda^2 - (\text{trace})\lambda + \det = 0$.
+S: $\lambda^2 - 5\lambda + (4 - 10) = \lambda^2 - 5\lambda - 6 = (\lambda - 6)(\lambda + 1)$. The larger eigenvalue is **6**.
+
+## 16 | algo | Selection: neither max nor min
+H: Any 3 distinct elements contain one that is neither their max nor their min.
+S: Take the first 3 elements and return their median: that element is not the max or min of the whole list. It needs a constant number of comparisons → $\Theta(1)$ → **(D)**.
+
+## 17 | dl | Counters: repeated counts
+H: Repeated values mean the counter needs extra internal states.
+H: Count the distinct steps in one cycle.
+S: The cycle 0,0,1,1,2,2,3,3 has 8 steps, so 8 distinct internal states → $\lceil\log_2 8\rceil$ = **3** flip-flops (a mod-8 counter whose upper two bits are the output).
+
+## 18 | coa | Cache: average access time
+H: Weight each access time by its probability.
+S: 0.8 × 5 + 0.2 × 50 = 4 + 10 = **14** ns.
+
+## 19 | os | TLB: tag bits
+H: 8 KB pages → 13 offset bits, so the VPN has 40 − 13 = 27 bits.
+H: 32 sets → 5 index bits taken from the VPN.
+S: Tag = 27 − 5 = **22** bits.
+
+## 20 | toc | Decidability: basic facts
+H: Decidable languages are closed under complement, and NP ⊆ decidable.
+S: I ✔. II ✘ every NP language is decided by a (non-deterministic → deterministic) TM. III ✔.
+Only I and III → **(D)**.
+
+## 21 | pds | Recursion: printing in reverse
+H: Each call recurses first, then prints — so the characters come out in reverse.
+H: Recursion stops at the end of the string or at a space.
+S: Only "ABCD" is processed (it stops at the space), printed in reverse: **DCBA** → **(D)**.
+
+## 22 | pds | Heaps: heapify cost
+H: Both subtrees are already heaps; only the root may be out of place.
+S: A single sift-down from the root costs $O(\log n)$, and in the worst case the root must travel the whole height. Lower bound $\Omega(\log n)$ → **(A)**.
+
+## 23 | pds | Binary Trees: leaves vs degree-2 nodes
+H: In any binary tree, leaves = (nodes with two children) + 1.
+S: 20 leaves → **19** nodes with two children.
+
+## 24 | pds | Recursion: evaluating a function
+H: fun(n) = 1 + Σ fun(k)·fun(n−k) for k = 1..n−1, with fun(1) = 1.
+S: fun(2) = 1 + 1 = 2. fun(3) = 1 + 2 + 2 = 5. fun(4) = 1 + 5 + 4 + 5 = 15. fun(5) = 1 + 15 + 10 + 10 + 15 = **51**.
+
+## 25 | ga | Software Engineering: SRS
+H: An SRS states WHAT the system must do, not HOW it is built.
+S: Design specification belongs to the design phase, not to the requirements document → **(C)**.
+
+## 26 | toc | Complexity: reductions to 3-SAT
+H: $Q_1 \le_p$ 3-SAT puts $Q_1$ in NP; 3-SAT $\le_p Q_2$ makes $Q_2$ NP-hard.
+S: $Q_1$ is in NP and $Q_2$ is NP-hard → **(A)**.
+
+## 27 | cd | Compiler Phases: techniques
+H: Lexers are built from minimised DFAs; parsers build parse (production) trees.
+S: Lexical analysis → DFA minimisation (2); parsing → production tree (4); register allocation → graph colouring (1); expression evaluation → post-order traversal (3) → **(C)**.
+
+## 28 | cd | Intermediate Representations: AST vs CFG
+H: Loops create cycles in a CFG; a switch can give a node many successors.
+S: (A) ✘ CFG back edges point to earlier code. (B) ✘ CFGs of loops have cycles. (D) ✘ CFG nodes are basic blocks of many statements. (C) ✔ the number of successors depends on the program → **(C)**.
+
+## 29 | ga | Software Engineering: basic COCOMO
+H: Effort grows as a power of size; development time grows as a power of effort.
+S: $E = a_b(\text{KLOC})^{b_b}$ and $D = c_b(E)^{d_b}$ (the "exp" in the options means "raised to the power") → **(A)**.
+
+## 30 | os | Deadlock: resource counting
+H: With N processes each needing at most 2, deadlock is impossible if $N(2-1) + 1 \le 6$.
+S: For $N \le 5$, even when every process holds 1 resource, a spare one is left, so somebody can finish. Strictly, none of N = 1–4 can deadlock. The official key marks **(D) 4** — the largest option — as the answer. Remember the standard rule: deadlock-free iff $\sum(\text{max}_i - 1) < \text{resources}$.
+
+## 31 | db | Transactions: ACID properties
+H: "The sum must stay the same" is a correctness rule over the data.
+S: Keeping the database's integrity constraints true is **consistency** → **(B)**.
+
+## 32 | db | B+ Trees: range queries
+H: Descend to the leaf containing 7, then follow the leaf links.
+S: Root [9] → internal [5] → leaf [5, 7] → leaf [9, 11] → leaf [13, 15]. The scan stops at 15, so **5** nodes are fetched.
+
+## 33 | cn | Sockets: server call order
+H: A server names its socket, starts listening, takes a connection, then reads data.
+S: bind → listen → accept → recv → **(B)**.
+
+## 34 | cn | Stop-and-Wait: efficiency
+H: Efficiency $= \dfrac{T_t}{T_t + 2T_p}$.
+S: $T_t = 8000/10^6$ s = 8 ms. $0.25 = \frac{8}{8 + 2T_p} \Rightarrow 8 + 2T_p = 32 \Rightarrow T_p$ = **12** ms.
+
+## 35 | cn | HTTP: cookies
+H: A cookie is a small piece of data, not executable code.
+S: (B), (C), (D) are true of cookies. (A) is not → **(A)**.
+
+## 36 | cn | IP Routing: masks and next hops
+H: AND each address with every mask and compare; prefer the longest matching prefix.
+S: - i) 171 AND 254 = 170 → 128.96.170.0 → Interface 0 (a).
+- ii) 167 AND 254 = 166 → R2 (c).
+- iii) 163 AND 254 = 162 and 163 AND 252 = 160: neither matches → default R4 (e).
+- iv) 165 AND 254 = 164 doesn't match a /23 entry, but 165 AND 252 = 164 matches 128.96.164.0/22 → R3 (d).
+
+i-a, ii-c, iii-e, iv-d → **(A)**.
+
+## 37 | cn | IPv4: fragmentation
+H: The IP payload is 8880 + 8 (UDP header) = 8888 bytes; each fragment carries 1480 bytes of payload.
+S: 6 × 1480 = 8880, leaving 8 bytes → 7 fragments. The last fragment's offset is 8880/8 = **1110** → **(C)**.
+
+## 38 | cn | TCP: window scaling
+H: Without scaling the window is at most 65535 bytes. Scaling is needed once the bandwidth–delay product exceeds that.
+H: The scale factor is at most $2^{14}$.
+S: $\alpha = \frac{65535\times8}{1048560} \approx 0.5$ s = 500 ms, and $\beta = 65535\times2^{14}$ → **(C)**.
+
+## 39 | db | Recovery: undo and redo lists
+H: Transactions committed before the checkpoint need nothing; committed after it → redo; uncommitted → undo.
+S: T4 committed before the checkpoint → nothing. T2 committed after it → redo. T1 and T3 never committed → undo.
+Undo: T3, T1; Redo: T2 → **(A)**.
+
+## 40 | db | Joins: full outer join
+H: Match on A; keep unmatched tuples from both sides, padded with NULLs.
+S: A = 1 matches: (1, 5, 7) = e. A = 3 exists only in R1: (3, 7, null) = f. A = 4 exists only in R2: (4, null, 9) = g.
+R contains e, f, g but not a, b → **(C)**.
+
+## 41 | os | Memory Allocation: best fit
+H: For each process, pick the smallest free partition that fits.
+S: 357 → 400; 210 → 250; 468 → 500; 491 → 600. Unused partitions: **200 KB and 300 KB** → **(A)**.
+
+## 42 | os | Disk Access: average time per sector
+H: One rotation = 60/15000 s = 4 ms, so the average rotational delay = 2 ms and the seek = 4 ms.
+S: Transfer = 512/(50×10⁶) s ≈ 0.01 ms; controller time = 10 × 0.01 = 0.1 ms.
+Total ≈ 4 + 2 + 0.01 + 0.1 ≈ **6.11** ms.
+
+## 43 | os | Paging: virtual address length
+H: Frame number = 32 − 13 = 19 bits, so each entry is 19 + 1 + 1 + 3 = 24 bits = 3 bytes.
+S: Entries = 24 MB / 3 B = $8\text{M} = 2^{23}$. Virtual address = 23 + 13 = **36** bits.
+
+## 44 | cd | Control Flow Graphs: basic blocks
+H: Leaders: the first statement, every jump target (2 and 3), and every statement after a jump (10).
+S: Blocks: {1}, {2}, {3–9}, {10–11}, plus ENTRY and EXIT = 6 nodes.
+Edges: ENTRY→B1, B1→B2, B2→B3, B3→B3 (j loop), B3→B4, B4→B2 (i loop), B4→EXIT = 7 → **(B)**.
+
+## 45 | toc | DFA Minimisation: strings ending in 10
+H: The DFA only needs to remember how much of the suffix "10" it has just seen.
+S: States: "no progress", "last symbol 1", "last two symbols 10" (accepting) → **3** states.
+
+## 46 | toc | Regular Languages: identification
+H: In $L_1$, the middle x can absorb everything except the first and last symbols.
+H: $m \ne n$ requires counting; $a^pb^qc^r$ is just $a^*b^*c^*$.
+S: $L_1$ = strings of length ≥ 3 that start and end with the same symbol → regular ✔. $L_2$ needs to compare counts → not regular. $L_3 = a^*b^*c^*$ ✔.
+$L_1$ and $L_3$ → **(A)**.
+
+## 47 | algo | Algorithm Design: paradigms
+H: Dijkstra = greedy; Floyd–Warshall = DP; binary search = divide and conquer; backtracking = depth-first search.
+S: 1-iii, 2-ii, 3-i, 4-iv → **(C)**.
+
+## 48 | pds | Young Tableau: deletion
+H: Fill the hole with the smaller of its right and lower neighbours, then repeat from the new hole.
+S: Hole (0,0): min(2, 3) = 2 moves left. Hole (0,1): min(5, 4) = 4 moves up. Hole (1,1): min(6, 12) = 6. Hole (1,2): min(23, 18) = 18. Hole (2,2): min(25, ∞) = 25. Hole (2,3) is filled with ∞.
+Entries shifted: 2, 4, 6, 18, 25 → **5**.
+
+## 49 | algo | Selection: quickselect
+H: After partitioning, the pivot is at index `left_end` and is the (left_end + 1)-th smallest.
+S: If $k$ is smaller, recurse on the left part (a, left_end, k). If larger, recurse on the right part, starting at a + left_end + 1, with n − left_end − 1 elements and rank k − left_end − 1 → **(A)**.
+
+## 50 | pds | Hashing: uniformity
+H: Look at the last digits of the values for i = 0 … 9 (the pattern repeats every 10).
+S: $i^3 \bmod 10$ for i = 0…9 gives 0,1,8,7,4,5,6,3,2,9 — all ten buckets equally. Squares hit only 0,1,4,5,6,9, and 12i mod 10 hits only even digits → **(B)**.
+
+## 51 | em | Numerical Methods: secant method
+H: Draw the line through $(x_a, f(x_a))$ and $(x_b, f_b)$ and find where it crosses zero.
+S: $x_t = x_b - (x_b - x_a)\dfrac{f_b}{f_b - f(x_a)}$ → **(C)**.
+
+## 52 | pds | C Programming: static stack
+H: opcode −1 sets size = 10; opcode 0 pushes; any other opcode pops.
+S: Push 5, then push 10. The two pops return 10 and 5, so the sum printed is **15**.
+
+## 53 | coa | Pipelining: multi-cycle execute stage
+H: The PO stage takes 3 cycles for MUL, 5 for DIV and 1 for ADD/SUB; only one instruction can use PO at a time.
+H: With forwarding, a dependent instruction's PO can begin right after the producer's PO ends.
+S: - MUL: IF 1, OF 2, PO 3–5, WB 6.
+- DIV: IF 2, OF 3, PO 6–10 (waits for PO to be free), WB 11.
+- ADD (needs R5 and R6): PO 11, WB 12.
+- SUB (needs R7): PO 12, WB 13.
+
+Total **13** cycles.
+
+## 54 | coa | Subroutine Calls: stack pointer
+H: The stack grows upward and SP points to the top element, so each 2-byte push adds 2 to SP.
+S: CALL pushes the PC (return address) and then the PSW: 016E → 0170 → 0172 → **(D)**.
+
+## 55 | dl | Boolean Algebra: simplification
+H: Simplify the inside first; look at D = 0 and D = 1 separately.
+S: For D = 1 the inside is $AB' + A'C + AC' + A'C' = AB' + A'C + C' = A' + B' + C'$. For D = 0, $D'$ makes it 1.
+So the inside is $A' + B' + C' + D'$, and its complement is $ABCD$ — **1** minterm.
+
+## 56 | em | Calculus: improper integrals
+H: $x^{-1/3}$ blows up at $x = 0$, but the singularity is integrable.
+S: I ✘ f is undefined (and unbounded) at 0. II ✔.
+III: the area is $2\int_0^1 x^{-1/3}dx = 2\cdot\frac32 = 3$, finite and non-zero ✔.
+II and III → **(C)**.
+
+## 57 | em | Linear Algebra: determinants
+H: Compare column 3 with column 1: 45 = 15·3, 105 = 15·7, 195 = 15·13.
+S: Column 3 = 15 × column 1, so det = 0. Adding a row to a row, or a column to a column, leaves the determinant unchanged, so it stays **0**.
+
+## 58 | dl | Combinatorics: onto functions
+H: Inclusion–exclusion: $3^4 - \binom31 2^4 + \binom32 1^4$.
+S: 81 − 48 + 3 = **36**.
+
+## 59 | em | Probability: one-to-one functions
+H: Total functions = $20^2$; injective ones = $20\times19$.
+S: $P = \frac{380}{400}$ = **0.95**.
+
+## 60 | toc | Regular Grammars: solving equations
+H: Substitute $X_2$ into $X_1$, then use Arden's rule: $X = AX + B \Rightarrow X = A^*B$.
+S: $X_1 = 0X_1 + 1(0X_1 + \lambda) = (0 + 10)X_1 + 1$, so $X_1 = (0+10)^*1$.
+Then $X_0 = 1X_1 = 1(0+10)^*1$ → **(C)**.
+
+## 61 | dl | Graph Theory: self-complementary graphs
+H: G and its complement together hold all $\frac{n(n-1)}{2}$ edges, so G has $\frac{n(n-1)}{4}$.
+S: $n(n-1)$ divisible by 4 means $n \equiv 0$ or $1 \pmod 4$ → **(D)**.
+
+## 62 | dl | Graph Theory: bridges
+H: Removing an edge of a cycle leaves its endpoints connected via the rest of the cycle.
+S: A bridge cannot lie on any cycle → **(B)**. (A) every tree edge is a bridge. (C) clique edges lie on triangles. (D) a graph can have both bridges and cycles.
+
+## 63 | dl | Predicate Logic: tautologies
+H: $P \to R \equiv \neg P \vee R$, inside any quantifiers.
+S: (C)'s two sides are logically identical, so it is a tautology. (A) swaps ∀∃, (B) fails when R is never true, and (D) fails for asymmetric P → **(C)**.
+
+## 64 | ga | Software Engineering: code reviews
+H: Inspections use checklists, including coding standards.
+S: (A) ✘ inspection comes before unit testing. (B) ✘ they are different processes. (D) ✘ the author's peers walk through the code. (C) ✔ adherence to coding standards is checked during inspection → **(C)**.
+
+## 65 | dl | Adders: ripple-carry delay
+H: XOR = 2.4 μs and AND/OR = 1.2 μs. One full adder = two half adders + an OR.
+H: GATE's key takes the full adder's worst-case delay (XOR → XOR, or XOR → AND → OR = 4.8 μs) and assumes the stages run one after another.
+S: Full adder delay = 2.4 + 2.4 = 4.8 μs. Four stages in series: 4 × 4.8 = **19.2** μs.
+(A finer analysis, with carries ready earlier, gives less. GATE's key is 19.2.)
