@@ -1,0 +1,313 @@
+## 1 | ga | Verbal Aptitude: sentence completion
+H: "Post-colonial" means after a period of being a colony.
+S: India is post-colonial because it was a former British colony → **(A)**.
+
+## 2 | ga | Verbal Aptitude: grammar
+H: In a question, "did you say" is inserted after "Who".
+S: "Who **did you say** was coming to see us this evening?" → **(B)**.
+
+## 3 | ga | Verbal Aptitude: word meanings
+H: eradicate = wipe out; saturate = soak through.
+S: eradicate → destroy utterly (S); distort → misrepresent (P); saturate → soak completely (Q); utilize → use (R) → **(A)**.
+
+## 4 | ga | Quantitative Aptitude: averages
+H: The multiples of 10 from 2 to 198 are 10, 20, …, 190 — an arithmetic progression.
+S: Average of an AP = (first + last)/2 = (10 + 190)/2 = **100** → **(B)**.
+
+## 5 | ga | Quantitative Aptitude: nested radicals
+H: Let $x = \sqrt{12 + x}$.
+S: $x^2 - x - 12 = 0 \Rightarrow (x-4)(x+3) = 0$. The value is positive, so $x$ = **4.000** → **(C)**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: Russia lies to the east of Lithuania; Kaliningrad is enclosed by Poland, Lithuania and the sea.
+S: Kaliningrad is Russian territory but is not joined to the rest of Russia → **(B)**.
+
+## 7 | ga | Verbal Aptitude: critical reasoning
+H: Options that explain the rise without a mosquito-control failure *weaken* the conclusion.
+S: (A) imported cases, (B) better reporting and (C) better diagnosis each explain the rise away. (D) more malaria, also mosquito-borne, is consistent with mosquito control failing → **(D)**.
+
+## 8 | ga | Quantitative Aptitude: equations with modulus
+H: $x^2 - 2x + 3$ is always positive (its discriminant is negative), so drop the modulus.
+S: $x^2 - 2x + 3 = 11 \Rightarrow x^2 - 2x - 8 = 0 \Rightarrow x = 4$ or $x = -2$.
+$x = 4$: $|-64 + 16 - 4| = 52$. $x = -2$: $|8 + 4 + 2| = 14$. So 14 and 52 → **(D)**.
+
+## 9 | ga | Data Interpretation: ratios
+H: From the graph the ratio M/F is 2.5 in 2008 and 3 in 2009.
+S: Let F₀₈ = F, so M₀₈ = 2.5F. In 2009 F₀₉ = 2F and M₀₉ = 3 × 2F = 6F.
+Increase $= \frac{6F - 2.5F}{2.5F} = 140\%$ → **140**.
+
+## 10 | ga | Quantitative Aptitude: clocks
+H: At 6:m, the hour hand is at $180 + 0.5m$ degrees and the minute hand at $6m$ degrees.
+S: Angle $= 180 - 5.5m = 60 \Rightarrow m \approx 21.8$. The closest option is **6:22 a.m.** → **(A)**.
+
+## 11 | em | Probability: hypergeometric
+H: Choose 4 of the 10 computers; 4 of them work and 6 don't.
+H: Count the samples with exactly 3 working, plus all 4 working.
+S: $p = \dfrac{\binom43\binom61 + \binom44}{\binom{10}{4}} = \dfrac{24 + 1}{210} = 0.119$, so $100p \approx$ **11.9**.
+
+## 12 | em | Probability: expected value
+H: Every word is equally likely, so the expectation is the plain average of the word lengths.
+S: Lengths: The 3, quick 5, brown 5, fox 3, jumps 5, over 4, the 3, lazy 4, dog 3 — total 35.
+Expected length = 35/9 ≈ **3.9**.
+
+## 13 | dl | Graph Theory: bipartite graphs
+H: A complete bipartite graph $K_{a,b}$ has $ab$ edges, with $a + b = 12$.
+S: $ab$ is largest when $a = b = 6$: **36** edges.
+
+## 14 | em | Linear Algebra: rank-one matrices
+H: A column times a row gives a rank-1 matrix.
+S: $A$ is 3 × 3 with rank 1 < 3, so $\det A$ = **0**.
+
+## 15 | em | Calculus: polynomial roots
+H: $f(x) = c(x-1)(x-2)(x-3)$ with $c \ne 0$.
+S: $f(0) = -6c$ and $f(4) = 6c$, so $f(0)f(4) = -36c^2 < 0$ → **(A)**.
+
+## 16 | dl | Boolean Functions: self-dual functions
+H: Self-dual means $F(\bar x_1,\dots,\bar x_n) = \overline{F(x_1,\dots,x_n)}$.
+H: Input rows pair up with their complements; choosing F on one row of a pair fixes the other.
+S: There are $2^{n-1}$ complementary pairs, each with 2 choices: $2^{2^{n-1}}$ self-dual functions → **(D)**.
+
+## 17 | dl | Counters: decoder after a counter
+H: As the counter steps 0, 1, 2, …, exactly one decoder output goes high in turn.
+S: A single 1 circulates around the $k = 2^n$ outputs — that is a $k$-bit ring counter → **(C)**.
+
+## 18 | dl | Number Systems: unknown bases
+H: $(123)_5 = 25 + 10 + 3 = 38$.
+H: In $(x8)_y$ the digit 8 forces $y \ge 9$, and $x < y$.
+S: $38 = xy + 8 \Rightarrow xy = 30$. With $y \ge 9$ and $1 \le x < y$: (1, 30), (2, 15), (3, 10). That gives **3** solutions.
+
+## 19 | coa | Cache Mapping: tag bits
+H: Block = 8 words × 4 bytes = 32 bytes, giving 5 offset bits.
+H: Number of sets = 16 KB / (32 B × 4 ways).
+S: Lines = 16384/32 = 512, so sets = 512/4 = 128 → 7 index bits.
+A 4 GB space needs 32 address bits, so tag = 32 − 7 − 5 = **20** bits.
+
+## 20 | pds | C Programming: bit counting loop
+H: The loop shifts `num` right until it becomes 0.
+H: So `count` = the number of bits up to the highest set bit.
+S: 435 = 110110011₂ (256 ≤ 435 < 512) → 9 bits → **9**.
+
+## 21 | pds | C Programming: integer overflow and division
+H: Unsigned integer division truncates, and large intermediate products overflow.
+H: Every division must be exact, and the intermediate values should stay small.
+S: (B) n·(n−1)/2 is exact (one of two consecutive numbers is even). Multiplying by (n−2) gives 3·C(n,3), so /3 is also exact. The intermediate value stays near $n^3/2$.
+(A) computes $n^3$ first (overflow risk). (C) divides n(n−1) by 3, which may be inexact. (D) uses floating point → **(B)**.
+
+## 22 | pds | Heaps: insertion
+H: Insert at the next free position, then sift up while the parent is smaller.
+S: Insert 1 as the child of 5 → 10, 8, 5, 3, 2, 1. Insert 7 as the other child of 5; 7 > 5, so swap → 10, 8, 7, 3, 2, 1, 5 → **(A)**.
+
+## 23 | algo | Recurrences: master theorem
+H: $a = 2$, $b = 2$, so $n^{\log_b a} = n$.
+H: $f(n) = \log n$ is polynomially smaller than $n$.
+S: Master theorem case 1: $T(n) = \Theta(n)$ → **(A)**.
+
+## 24 | algo | BFS: properties of the BFS tree
+H: In an unweighted graph, BFS reaches every vertex by the fewest edges.
+S: The BFS tree gives the shortest paths from W to every vertex — not all pairs, and not only to leaves → **(B)**.
+
+## 25 | toc | Regular Languages: concatenation
+H: $\{a^n\}\cdot\{b^m\}$ takes independent counts.
+S: $L_1L_2 = \{a^nb^m \mid n, m \ge 0\} = a^*b^*$, which is regular (I ✔). It is not $\{a^nb^n\}$ (II ✘) → **(A)**.
+
+## 26 | toc | Reductions: mapping reducibility
+H: $A \le_m B$ means A is no harder than B: properties pass DOWN from B to A.
+H: Hardness passes UP from A to B.
+S: (A), (B) and (C) follow directly. (D) ✘: B being non-r.e. says nothing about A, since an easy A can reduce to a hard B → **(D)**.
+
+## 27 | cd | Grammars: associativity
+H: Left recursion (T → T ∗ U) makes an operator left-associative.
+H: Right recursion (P → Q + P) makes it right-associative.
+S: + comes from P → Q + P (right recursive), so it is right-associative. ∗ comes from T → T ∗ U (left recursive), so it is left-associative → **(B)**.
+
+## 28 | cd | Compiler Phases: compile time vs run time
+H: Which of these can only happen while the program runs?
+S: Type checking, symbol-table management and inline expansion are all compile-time tasks. Dynamic memory allocation (malloc/new) happens at run time → **(A)**.
+
+## 29 | ga | Software Engineering: requirements
+H: Validation asks: are these the right requirements?
+S: (A) the requirements document says *what*, not *how*. (B) completeness is rarely achieved. (D) a requirements review checks the requirements, not the design. Prototyping is a requirements-validation technique → **(C)**.
+
+## 30 | os | File Systems: FAT overhead
+H: One FAT entry per disk block.
+S: Blocks = 100×10⁶ / 10³ = 10⁵. FAT size = 10⁵ × 4 B = 0.4×10⁶ B.
+Maximum file = 100×10⁶ − 0.4×10⁶ = **99.6** ×10⁶ bytes.
+
+## 31 | db | Keys: counting superkeys
+H: Any superset of the key E is a superkey.
+S: E plus any subset of {F, G, H}: $2^3$ = **8** superkeys.
+
+## 32 | db | Keys: checking an instance
+H: Find a value of X that would make two rows agree on (StudentName, StudentAge).
+S: The other Shankar row (7853) has age 19. If X = **19**, (Shankar, 19) appears twice, so it would not be a key.
+
+## 33 | cn | Routing: interior gateway protocols
+H: RIP: hop-count vectors to neighbours. OSPF: link-state flooding + Dijkstra.
+S: RIP uses distance-vector routing and OSPF uses link-state routing → **(A)**.
+
+## 34 | cn | Sockets: TCP server calls
+H: A server socket starts out "active" and must be told to accept incoming connections.
+S: `listen()` marks the socket as passive (ready for connections). `accept()` then takes connections from its queue → **(C)**.
+
+## 35 | cn | IPv4: TTL decrements
+H: Only devices working at the network layer (routers) decrement the TTL; bridges/switches (the triangles) don't.
+H: Count the network-layer hops from S to R.
+S: The official key is **26**, i.e. 6 TTL decrements from the initial 32. The figure shows 5 router boxes between the LANs and ISPs (L1 edge, two in ISP1, the ISP2 entry and the L2 entry). GATE's key counts 6 network-layer hops on this path: $32 - 6 = 26$.
+
+## 36 | cn | Store-and-Forward: packetisation delay
+H: With 3 links and store-and-forward, time = (number of packets + 2) × (packet transmission time).
+H: At $10^6$ B/s, 1 byte takes 1 μs.
+S: - T1: one packet of 1000 + 100 = 1100 B → 3 × 1100 = 3300 μs.
+- T2: 10 packets of 100 + 100 = 200 B → (10 + 2) × 200 = 2400 μs.
+- T3: 20 packets of 50 + 100 = 150 B → (20 + 2) × 150 = 3300 μs.
+
+So T1 = T3 and T3 > T2 → **(D)**.
+
+## 37 | cn | Security: what a sniffer sees
+H: Session-layer encryption hides the application data (the URL), but not the TCP/IP headers.
+H: Link-layer addresses change at every hop.
+S: At R2 the sniffer sees the TCP ports (I2) and the IP addresses of Q and H (I3). The URL is encrypted, and the MAC addresses on R2's links belong to R1/R2/R3, not Q and H → **(C)**.
+
+## 38 | cn | HTTP: persistent connections
+H: The HTML page and the embedded image are separate resources.
+H: HTTP/1.1 can reuse one TCP connection for several requests.
+S: At least 2 HTTP requests (page + image) are needed, and both can travel over a single persistent TCP connection → **(B)**.
+
+## 39 | db | Transactions: serializability and recoverability
+H: Precedence edges come from R(X)/W(X) conflicts and the W(Y)→R(Y) conflict.
+H: Recoverable: a transaction that reads another's write commits after the writer commits.
+S: Edges: T2→T3, T2→T1 (T2 read X first), T3→T1 (W–W on X), T1→T4, T3→T4, T2→T4. No cycle, so it is conflict-serializable (T2, T3, T1, T4).
+T4 reads X and Y only after T1 and T2 have committed → recoverable → **(C)**.
+
+## 40 | db | Joins: nested-loop cost
+H: Cost ≈ $b_{outer} + b_{outer}\cdot b_{inner}$ with one buffer per relation.
+S: The outer relation is read once and the inner relation is read once per outer block. A smaller outer relation therefore means fewer block accesses: put r(R) in the outer loop → **(A)**.
+
+## 41 | os | Synchronisation: semaphore ordering
+H: The consumer does `semWait(s)` before `semWait(n)`.
+S: With an empty buffer (n = 0), a consumer that gets s then blocks on n while holding s. The producer can never get s to add an item, so the system deadlocks → **(C)**.
+
+## 42 | os | CPU Scheduling: round robin
+H: Each process needs one CPU burst before its first I/O: A 100, B 350, C 200 ms.
+H: Simulate 50 ms slices in the order A, B, C.
+S: A 0–50, B 50–100, C 100–150, A 150–200 (A done, starts I/O), B 200–250, C 250–300, B 300–350, C 350–400, B 400–450, C 450–500 (C's burst done).
+C's I/O runs 500–1000, so it completes at **1000** ms.
+
+## 43 | os | Page Replacement: cyclic access
+H: 100 distinct pages are accessed in a loop with only 20 frames.
+H: LRU and FIFO evict exactly the page needed soonest — the worst possible choice for loops.
+S: On repeated loops, optimal replacement keeps some pages and evicts the most recently used page (needed farthest in future). MRU does exactly the same, giving the same number of faults as optimal → **(D)**.
+
+## 44 | cd | Intermediate Code: array address arithmetic
+H: The multiplier of the last index is the element size in bytes.
+H: Then 32 = 8 elements × 4 bytes is the row size, and 1024 = 32 rows × 32 bytes.
+S: Element size 4 → int. The last dimension is 32/4 = 8. The middle dimension is 1024/32 = 32.
+So `int X[32][32][8]` → **(A)**.
+
+## 45 | toc | Decidability: Rice's theorem
+H: "M accepts some string of length 2014" is a non-trivial property of the language of M.
+H: To confirm yes-instances, run M on every length-2014 string in parallel.
+S: Rice's theorem makes it undecidable. Dovetailing M on the $2^{2014}$ strings accepts whenever one of them is accepted, so it is recursively enumerable → **(B)**.
+
+## 46 | toc | Regular Languages: counting patterns
+H: In any binary string, occurrences of 110 and 011 alternate, so their counts differ by at most 1.
+H: No such link exists between 000 and 111.
+S: Whether #110 ≥ #011 depends only on how the string starts and ends, which finite memory can check. So $L_1$ is regular. $L_2$ needs unbounded counting, so it is not regular → **(A)**.
+
+## 47 | algo | Dynamic Programming: LCS
+H: Fill the LCS table; then count the distinct longest subsequences.
+S: The LCS length is $x = 4$. The distinct LCSs are qpqr, qprr and pqrr, so $y = 3$.
+$x + 10y = 4 + 30$ = **34**.
+
+## 48 | algo | Greedy: optimal merge pattern
+H: Always merge the two shortest lists (Huffman-style).
+H: Merging lists of sizes $m$ and $n$ costs $m + n - 1$ comparisons in the worst case.
+S: 20+24 → 44 (43 comparisons); 30+35 → 65 (64); 44+50 → 94 (93); 65+94 → 159 (158).
+Total = 43 + 64 + 93 + 158 = **358**.
+
+## 49 | pds | Expression Trees: maximising a value
+H: To maximise a − b, maximise a and minimise b.
+S: Left subtree $(l_1 + l_2) - (l_3 - l_4)$: max $= 2 - (0 - 1) = 3$.
+Right subtree $(r_1 - r_2) + (r_3 + r_4)$: max $= 1 + 2 = 3$.
+Root = 3 + 3 = **6**.
+
+## 50 | em | Numerical Methods: Newton's iteration
+H: $\frac{x}{2} + \frac{1.5}{x} = \frac12\left(x + \frac{3}{x}\right)$ is Newton's method for $x^2 = 3$.
+S: The recursion stops when $x^2 \approx 3$, so $f(q) = q$ for $q = \sqrt3 \approx$ **1.73**.
+
+## 51 | pds | Stacks and Queues: REVERSE operation
+H: A queue adds at one end and removes at the other.
+H: REVERSE lets you reach the bottom of the stack.
+S: ENQUEUE = REVERSE, PUSH, REVERSE (the new item goes to the bottom). DEQUEUE = POP (the oldest item is on top). Three instructions and one → **(C)**.
+
+## 52 | pds | Recursion: static variables
+H: `i` is static and is never changed, so it stays 50.
+H: What happens when `j == 50`?
+S: For $j \ne 50$ it returns 0 at once. For $j = 50$ it prints and calls `f(i)` = `f(50)` again, forever — it recurses until the stack overflows → **(D)**.
+
+## 53 | coa | Cache Design: block size
+H: Smaller blocks mean less spatial locality is exploited.
+S: (A) ✘ larger blocks exploit spatial locality. (B), (C) ✘ the tag size depends on the set count, and smaller blocks mean more lines and more index bits, not a smaller overhead. (D) ✔ a smaller block takes less time to fetch, so the miss penalty is lower → **(D)**.
+
+## 54 | coa | Cache Design: associativity
+H: Doubling the ways halves the sets: index bits shrink and tag bits grow.
+S: The tag comparator width, set-index decoder and way-selection multiplexer all change. The processor-to-memory data bus width does not depend on cache associativity → **(D)**.
+
+## 55 | coa | Floating Point: IEEE-754 encoding
+H: $14.25 = 1110.01_2 = 1.11001_2 \times 2^3$.
+H: Biased exponent $= 3 + 127 = 130 = 10000010_2$; sign 1.
+S: Bits: 1 10000010 11001000…0 → 1100 0001 0110 0100 0000 … = **C1640000H** → **(A)**.
+
+## 56 | em | Numerical Methods: Newton–Raphson
+H: $x_{n+1} = x_n - f(x_n)/f'(x_n)$ with $f'(x) = 2.25x^2 - 4x - 2$.
+S: $x_0 = 2$: $f = -2$, $f' = -1$, so $x_1 = 0$.
+$x_1 = 0$: $f = 4$, $f' = -2$, so $x_2 = 2$.
+The sequence oscillates 2, 0, 2, 0, … so $x_3 = 0$ (I ✔) but it never converges (II ✘) → **(A)**.
+
+## 57 | em | Linear Algebra: eigenvalues of a block matrix
+H: Rows/columns 1 and 5 form one block; rows/columns 2–4 form a separate block.
+S: The block $\begin{bmatrix}1&1\\1&1\end{bmatrix}$ has eigenvalues 2, 0. The 3 × 3 all-ones block has eigenvalues 3, 0, 0.
+The product of the non-zero eigenvalues is 2 × 3 = **6**.
+
+## 58 | em | Probability: inclusion–exclusion
+H: Count the integers from 1 to 100 divisible by 2, 3 or 5.
+S: $|A\cup B\cup C| = 50 + 33 + 20 - 16 - 10 - 6 + 3 = 74$.
+Not divisible by any: 26, so the probability is 26/100 = **0.26**.
+
+## 59 | dl | Number Theory: counting divisors
+H: Factorise 2014.
+S: $2014 = 2 \times 19 \times 53$. Number of divisors $= 2\times2\times2$ = **8**.
+
+## 60 | dl | Relations: unusual orderings
+H: Compare the full set S and the empty set ∅ with any other subset V.
+S: U = S: the symmetric difference with V is S∖V, whose minimum lies in S, so S < V for every V — S is smaller than every other subset (S2 ✔).
+U = ∅: the symmetric difference is V, whose minimum lies in V, so V < ∅ — ∅ is larger than every other subset (S1 ✔) → **(A)**.
+
+## 61 | dl | Graph Theory: self-complementary cycles
+H: The complement of $C_n$ has $\frac{n(n-1)}{2} - n$ edges; it must equal $n$.
+S: $\frac{n(n-1)}{2} = 2n \Rightarrow n = 5$. Indeed $\overline{C_5}$ is again a 5-cycle (the pentagram) → **5**.
+
+## 62 | algo | MST: counting minimum spanning trees
+H: First take every weight-1 edge (none of them forms a cycle).
+H: Then count the ways to join the remaining components with weight-2 edges.
+S: The weight-1 edges give the components {upper-left, centre, left, bottom-left}, {upper-right, right}, {triangle peak, far-bottom-right} and {bottom-middle}.
+- {upper-right, right} joins the main part through any one of three weight-2 edges (top, upper-right–centre, centre–right): 3 ways.
+- The bottom-middle vertex must use the long bottom edge (its only link).
+- The triangle pair then joins via either of its two weight-2 edges: 2 ways.
+
+Total 3 × 2 = **6** MSTs.
+
+## 63 | dl | Propositional Logic: tautologies
+H: Look for a falsifying assignment.
+S: (B) with a = c = F and b = F: $a\leftrightarrow c$ is T, $\neg b$ is T, $a\wedge c$ is F, so the implication is F. (A) is transitivity, (C) and (D) are valid → **(B)**.
+
+## 64 | db | SQL: IN vs JOIN with duplicates
+H: `IN` returns each R tuple once, however many S rows match.
+H: A plain join repeats R tuples once per matching S row.
+S: Making S's values distinct first (`select distinct a from S`) gives each R tuple at most one match while keeping R's own duplicates. This equals the IN query → **(C)**. (B) wrongly removes duplicates that were already in R.
+
+## 65 | coa | Memory Interleaving: throughput
+H: The bus is busy 100 ns per write; each module is busy 600 ns per write.
+H: With 8 modules used in turn, a module is free again after 800 ns of bus activity.
+S: Since 8 × 100 = 800 ns ≥ 600 ns, the bus is the bottleneck: one store every 100 ns.
+In 1 ms: $10^{-3} / 10^{-7}$ = **10000** stores.

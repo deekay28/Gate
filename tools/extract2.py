@@ -28,7 +28,7 @@ for pi, (W, H, ws) in enumerate(pages):
     ls = lines_of(ws); st = []
     for l in ls:
         txt = ' '.join(w['t'] for w in l); y = min(w['y0'] for w in l)
-        if re.search(STOP, txt, re.I) or y < 45 or y > H - 40: st.append((y, max(w['y1'] for w in l)))
+        if re.search(STOP, txt, re.I) or y < 45 or y > H - 50: st.append((y, max(w['y1'] for w in l)))
         if re.search(r'carry (one|two)', txt, re.I) or re.match(r'^Q\.? ?\d+ *[–-]', txt): continue
         t0 = l[0]['t']; num = None
         m = re.match(r'^Q\.?(\d+)\.?$', t0)
