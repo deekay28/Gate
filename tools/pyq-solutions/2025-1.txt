@@ -1,0 +1,459 @@
+## 1 | ga | Verbal Aptitude: articles
+H: "a" goes before a consonant SOUND, "an" before a vowel SOUND.
+H: "university" starts with a "yoo" sound; in "honorable" the h is silent.
+S: 1. "younger" starts with a consonant sound → **a** younger brother.
+2. "university" is pronounced "yoo-niversity" (consonant y-sound) → **a** university.
+3. "honorable" is pronounced "onorable" (silent h, vowel sound) → **an** honorable man.
+Sequence: a; a; an → **(A)**.
+
+## 2 | ga | Verbal Aptitude: vocabulary
+H: The sentence says the decision ignored the long term for short-term gains.
+H: Myopia literally means short-sightedness.
+S: "Myopic" = lacking foresight, focused only on the near term. The context ("sacrificed long-term stability … short-term gains") confirms it. Visionary/progressive/innovative mean the opposite. Answer: **shortsighted (B)**.
+
+## 3 | ga | Quantitative Aptitude: averages
+H: Correcting one entry changes the total by 42 − 24.
+H: Increase in total = increase in average × number of students.
+S: Let the class have $n$ students.
+Total increases by $42 - 24 = 18$, and the average increases by $31.4 - 30.8 = 0.6$.
+So $0.6\,n = 18 \Rightarrow n = 30$ → **(C)**.
+
+## 4 | ga | Analytical Aptitude: blood relations
+H: Draw the family tree: R is at the top, Q is R's child, and S and T are Q's daughters.
+H: Is the gender of Q known? Does R have another son?
+S: R is the mother of Q, and S, T are daughters of Q → R is the grandmother of S: (1) true.
+P is the brother of Q → P is the uncle of Q's children S and T: (2) true.
+(3) R has son P, but Q's gender is unknown, so "only one son" cannot be concluded. (4) Q has two daughters (S and T), so false.
+Answer **(A)** — both (1) and (2) are true.
+
+## 5 | ga | Spatial Aptitude: directions
+H: Place every building on a grid with North up.
+H: The Physics Lab is in the top-left block; the Chemistry Lab is in the bottom-right block.
+S: From the map: top-left block = Library, Physics Lab; top-right = Canteen, Hospital; bottom-left = Hostels, Classrooms; bottom-right = Chemistry Lab.
+(A) The Library is WEST of the Canteen (same row), not north-west. ✗
+(B) The Hospital is NORTH of the Chemistry Lab. ✗
+(C) The Chemistry Lab is below and to the right of the Physics Lab → **south-east**. ✓
+(D) The Classrooms (bottom-left) and Canteen (top-right) are diagonally opposite. ✗
+Answer **(C)**.
+
+## 6 | ga | Verbal Aptitude: reading comprehension
+H: Use ONLY what the passage states.
+H: Look for the phrase "the infant of the sword".
+S: The passage says: "the pocket-knife, for instance the type of all human tools, the infant of the sword" → (C) is stated directly.
+(A) "reflected" means thought about, not a mirror. (B) He planned a book of poems about pocket items, not about epics. (D) It says the age of epics is past, not that they are inconvenient.
+Answer **(C)**.
+
+## 7 | ga | Quantitative Aptitude: geometry
+H: If the distance between ST and QR is h, the distance from P to QR is 2h, so P to ST is h.
+H: Triangles PST and PQR are similar; areas scale as the square of the ratio of heights.
+S: Let the distance between the parallel lines be $h$. Then the distance from P to QR is $2h$, so the height of $\triangle PST$ from P is $h$.
+Since $ST \parallel QR$, $\triangle PST \sim \triangle PQR$ with ratio $h : 2h = 1:2$.
+Area ratio $= (1/2)^2 = 1/4$, so $[PST] = \tfrac14[PQR]$ and $[SQRT] = \tfrac34[PQR]$.
+$\dfrac{[PST]}{[SQRT]} = \dfrac{1/4}{3/4} = \dfrac13$ → **(A)**.
+
+## 8 | ga | Quantitative Aptitude: probability
+H: This is a binomial distribution with n = 3, p = 1/6.
+H: Choose which roll is the 6, and the other two are not 6.
+S: $P = \binom31\left(\tfrac16\right)\left(\tfrac56\right)^2 = 3\cdot\tfrac{1}{6}\cdot\tfrac{25}{36} = \tfrac{75}{216}$ → **(A)**.
+
+## 9 | ga | Spatial Aptitude: paper folding
+H: The paper is folded twice along diagonals, so 4 layers are cut at once; every cut appears 4 times.
+H: Unfold step by step: each unfold mirrors the cuts across the fold line.
+S: After the two diagonal folds the triangle (IV) has 4 layers. Unfolding fold (III) reflects the cuts across the second diagonal; unfolding fold (II) reflects them across the first diagonal.
+Each cut therefore appears 4 times, symmetric about both diagonals: the triangular notches on the folded edge become notches at the middle of all four sides, the square hole goes to two opposite corners, and the L-shaped cut goes to the other two opposite corners.
+Only pattern **(A)** has this double-diagonal symmetry with the right shapes in the right positions.
+
+## 10 | ga | Quantitative Aptitude: combinations with repetition
+H: Order does not matter and flavours can repeat: this is a multiset count.
+H: Number of multisets of size r from n types = C(n + r − 1, r).
+S: $\binom{4+3-1}{3} = \binom{6}{3} = 20$ → **(B)**.
+(Check by cases: all 3 same: 4; two same + one different: 4·3 = 12; all different: C(4,3) = 4; total 20.)
+
+## 11 | coa | I/O interface: interrupts
+H: An interrupt is serviced only at an instruction boundary.
+H: The return address must be saved BEFORE the PC is overwritten.
+S: 1. The processor first **finishes the current instruction** (iii), because interrupts are checked at the end of the instruction cycle.
+2. It **saves the PC** (i) so it can return.
+3. It **loads the PC with the ISR address** (ii).
+Order (iii), (i), (ii) → **(A)**.
+
+## 12 | cd | Runtime environments: symbol table
+H: Which compiler phases use the symbol table?
+H: Semantic analysis, intermediate code generation and code generation all look up names.
+S: The symbol table is created and filled during lexical/syntax analysis, can be a BST or hash table, and tracks scope — so (A), (B), (D) are true.
+It is still needed **after parsing**: type checking, code generation (addresses, offsets) and debugging info all use it. So (C) is **FALSE** → **(C)**.
+
+## 13 | cd | Data-flow analysis: liveness
+H: Liveness tells you whether a variable's value will be used later.
+H: Which optimisation decides when a register can be reused?
+S: Live-variable analysis finds the points where a variable is no longer needed. **Register allocation** uses it: two variables that are never live at the same time can share a register, and dead values need not be kept. Strength reduction and constant folding do not need liveness. → **(B)**.
+
+## 14 | os | Memory management: paging
+H: The page-table size depends on the LOGICAL address space.
+H: Entries = 2^(logical bits) / page size.
+S: Page size $= 2048 = 2^{11}$ B, so the offset is 11 bits.
+Logical pages $= 2^{32}/2^{11} = 2^{21}$, so a single-level page table has at most $2^{21}$ entries → **(A)**.
+(The 20-bit physical address only fixes the number of frames, $2^9$.)
+
+## 15 | db | Transactions: cascading rollback
+H: Any transaction that read a value written by T1 must roll back when T1 aborts.
+H: Check who reads Y after W1(Y).
+S: Schedule: $R_1(X),\ W_1(Y),\ R_2(X),\ R_2(Y),\ R_3(Y),\ \text{ABORT}(T_1)$.
+- $T_2$ reads $Y$ after $W_1(Y)$ with no other write in between → dirty read of $T_1$'s value.
+- $T_3$ also reads that same $Y$ → dirty read.
+Reading X is harmless (T1 only read X). So **both T2 and T3** must be rolled back (cascading rollback) → **(C)**.
+
+## 16 | cn | Layering: OSI
+H: Network = routing; Data link = frames.
+H: The transport layer gives end-to-end (host-to-host / process-to-process) delivery.
+S: Network layer → packet routing (I); Transport layer → host-to-host communication (III); Data link layer → framing and error handling (II). → **(B)**.
+
+## 17 | em | Functions
+H: f∘g onto means every c ∈ C is f(g(a)) for some a.
+H: Try a small counterexample where f is many-to-one.
+S: Take $A=\{1,2\}$, $B=\{x,y,z\}$, $C=\{c\}$, $g(1)=g(2)=x$, $f$ maps everything to $c$.
+Then $f$ and $f\circ g$ are onto, but $g$ is neither one-to-one (1, 2 → x) nor onto (y, z are missed).
+So nothing is forced on g → **(D)**.
+(Fact: f∘g onto ⇒ f onto, but it says nothing about g.)
+
+## 18 | algo | Minimum spanning trees
+H: T is a subgraph of G, so every path in T is also a path in G.
+H: A shortest path in G can use edges that are not in T.
+S: Every u–v path in $T$ exists in $G$, so the shortest distance in G cannot be larger: $d_1(u,v) \le d_2(u,v)$.
+Equality need not hold (e.g. a triangle with weights 1, 1, 1.5: the MST drops the 1.5 edge, so the tree distance is 2 > 1.5). → **(B)**.
+
+## 19 | toc | Context-free grammars
+H: A generates aⁿ (n ≥ 1) and B generates bⁿ (n ≥ 1).
+H: Expand the two S-productions separately.
+S: $A \to a \mid aA$ gives $a^n,\ n\ge1$; $B \to b \mid bB$ gives $b^n,\ n\ge1$.
+$S \to aaB$ gives $a^2 b^n\ (n\ge1)$; $S \to Abb$ gives $a^n b^2\ (n\ge1)$.
+$L(G) = \{a^2b^n\} \cup \{a^nb^2\}$ → **(A)**.
+
+## 20 | algo | Recurrences
+H: Divide both sides by 2ⁿ.
+H: Let U(n) = T(n)/2ⁿ; then U(n) = U(n−1) + n.
+S: $T(n) = 2T(n-1) + n2^n$. Dividing by $2^n$: $\frac{T(n)}{2^n} = \frac{T(n-1)}{2^{n-1}} + n$.
+So $U(n) = U(n-1) + n$, $U(0) = 1$ ⇒ $U(n) = 1 + \frac{n(n+1)}{2} = \Theta(n^2)$.
+$T(n) = 2^n U(n) = \Theta(n^2 2^n)$ → **(A)**.
+
+## 21 | db | Indexing: B+ trees
+H: 23 goes into the rightmost leaf [20, 21, 22], which is already full (max 3 keys).
+H: A leaf split pushes a key up; is the root full too?
+S: 1. 23 > 19, so it goes to leaf [20 21 22], which overflows → the leaf **splits** (e.g. [20 21] and [22 23]) and 22 is copied up.
+2. The root [6 12 19] already holds 3 keys; adding 22 overflows it → the root splits and a **new root** is created.
+3. The height grows by 1 and the node count grows (5 → 8).
+So (B) and (D) are correct; (A) and (C) are false → **B, D**.
+
+## 22 | cn | TCP connection establishment
+H: Handshake: SYN → SYN+ACK → ACK.
+H: Which packets carry SYN?
+S: P1 (client → server): SYN = 1, ACK = 0.
+P2 (server → client): SYN = 1, ACK = 1.
+P3 (client → server): SYN = 0, ACK = 1.
+True: (B) and (D) → **B, D**.
+
+## 23 | em | Systems of linear equations
+H: The coefficient determinant is 1 − k².
+H: Check k = 1 and k = −1 separately.
+S: $\det\begin{bmatrix}1&k\\k&1\end{bmatrix} = 1 - k^2$. For $k \ne \pm1$ there is a unique solution (infinitely many such k, so (C) is false).
+- $k = 1$: $x + y = 1$ and $x + y = -1$ → inconsistent → **no solution**.
+- $k = -1$: $x - y = 1$ and $-x + y = -1$ (same equation) → **infinitely many**.
+Exactly one k gives no solution (A) and exactly one gives infinitely many (D) → **A, D**.
+
+## 24 | dl | Boolean algebra: majority function
+H: X is the majority function maj(a, b, c).
+H: Use small counterexamples for false statements, and the cases a = b / a ≠ b for true ones.
+S: (A) Take $a=b=1,\ c=d=e=0$: LHS $= X(1,1,0) = 1$, RHS $= X(X(1,1,0),0,0) = X(1,0,0) = 0$. ✗
+(B) If $a=b$, both sides equal $a$. If $a\ne b$, LHS $= X(a,b,c)$ (the third input decides) = RHS. ✓
+(C) Take $a=b=1,c=0$: LHS $= 1$, RHS $= a \land c = 0$. ✗
+(D) $X(a,c,c) = c$, so RHS $= X(a, X(a,b,c), c)$. If $a=c$, both sides equal $a$; if $a \ne c$, the middle input $X(a,b,c)$ decides, which equals the LHS. ✓
+→ **B, D**.
+
+## 25 | dl | Number representation: sign extension
+H: To widen a 2's complement number, copy the sign bit into the new positions.
+H: −6 is negative, so the new bits are all 1s.
+S: Sign extension of $1010$: 8 bits → $1111\,1010$; 16 bits → $1111\,1111\,1111\,1010$.
+(A) and (C) pad with 0s inside, which changes the value (e.g. $1000\,1010 = -118$). → **B, D**.
+
+## 26 | pds | Binary search trees
+H: Consider a completely skewed BST.
+H: Recall the BST ordering property and the heap property.
+S: (A) A skewed BST (keys inserted in sorted order) is a chain: the longest root-to-node path has $n-1$ edges, and it can never be longer. ✓
+(B) Inorder = left, root, right gives sorted order for every BST. ✓
+(C) Worst-case search is $O(n)$ (skewed tree), not $O(\log n)$. ✗
+(D) In a BST the left child is smaller than the root, which breaks the min-heap property. ✗
+→ **A, B**.
+
+## 27 | coa | ALU, data-path and control unit
+H: Each ALU input has a multiplexer choosing a register OR an immediate value.
+H: List all four mux combinations.
+S: Mux_A selects RA or immediate; Mux_B selects RB or immediate. Possible ALU input pairs:
+(RA, RB) → two registers ✓ (A); (RA, imm) or (imm, RB) → register + immediate ✓ (B); (imm, imm) → two immediates ✓ (C).
+(D) says "only" register + immediate, which is false. → **A, B, C**.
+
+## 28 | toc | Finite automata: NFA to DFA
+H: Subset construction turns an n-state NFA into a DFA with at most 2ⁿ states.
+H: A smaller equivalent NFA or DFA may also exist.
+S: (A) The given NFA need not be minimal → true. (B) Some languages have a DFA smaller than a given NFA → true. (C) Subset construction gives ≤ $2^n$ states → true. (D) "Every DFA has > $2^n$ states" contradicts (C) → **FALSE**.
+Answer **D**.
+
+## 29 | os | Processes: I/O and the ready queue
+H: Count the I/O operations: one scanf and the printf inside the loop.
+H: After each I/O completes the process goes back to the ready queue.
+S: I/O calls: `scanf` once + `printf` 20 times (loop i = 0..19) = 21 I/O requests.
+Each I/O moves the process running → I/O queue, and on completion back to the **ready queue**.
+Entries into the ready queue (not counting the initial one) = **21**.
+
+## 30 | em | Combinatorics: counting strings
+H: Count the complement: strings with NO two equal adjacent symbols.
+H: The first symbol has 3 choices; every later symbol must differ from the previous one.
+S: Total ternary strings of length 5: $3^5 = 243$.
+Strings with no two equal consecutive symbols: $3\cdot2^4 = 48$.
+Strings with at least one "aa", "bb" or "cc": $243 - 48 = \mathbf{195}$.
+
+## 31 | em | Calculus: continuity and differentiability
+H: Differentiable at x = 1 means it is continuous there AND the left/right derivatives match.
+H: Left derivative = a; right derivative = 3x² + 2x at x = 1.
+S: Continuity at $x=1$: $a + b = 1 + 1 + 1 = 3$.
+Derivatives: left $= a$, right $= 3(1)^2 + 2(1) = 5 \Rightarrow a = 5$.
+So $b = 3 - 5 = \mathbf{-2}$.
+
+## 32 | em | Probability: Bayes theorem
+H: P(two heads | fake) = 1, P(two heads | regular) = 1/4.
+H: The prior P(fake) is 1/5.
+S: $P(F \mid HH) = \dfrac{\frac15\cdot 1}{\frac15\cdot1 + \frac45\cdot\frac14} = \dfrac{0.2}{0.2 + 0.2} = \mathbf{0.5}$.
+
+## 33 | algo | Sorting: bubble sort swaps
+H: This is bubble sort; each swap removes exactly one inversion.
+H: An array in descending order has every pair inverted.
+S: Number of swaps = number of inversions $= \binom{30}{2} = \frac{30\cdot29}{2} = \mathbf{435}$.
+
+## 34 | pds | Programming in C: pointers
+H: z points to a.
+H: foo writes x into *p, i.e. into whatever p points to.
+S: `z = &a`, then `foo(z, b)` does `*z = 25`, so `a` becomes 25. Output: **25**.
+
+## 35 | pds | Binary heaps
+H: A heap is a complete binary tree.
+H: The height of a complete binary tree with n nodes is ⌊log₂ n⌋.
+S: Levels 0..4 hold $1+2+4+8+16 = 31$ nodes; the 32nd key starts level 5.
+Height $= \lfloor \log_2 32 \rfloor = \mathbf{5}$.
+
+## 36 | coa | Cache memory: tag storage
+H: Split the 20-bit address into tag | line index | block offset.
+H: Lines = 16 KB / 16 B.
+S: Offset $= \log_2 16 = 4$ bits. Lines $= 2^{14}/2^4 = 2^{10}$, so index = 10 bits.
+Tag $= 20 - 10 - 4 = 6$ bits per line.
+Total tag storage $= 6 \times 2^{10}$ bits → **(A)**.
+
+## 37 | coa | Machine instructions: encoding
+H: The instruction needs an opcode field and a register field; the rest is the immediate.
+H: 50 instruction types need ⌈log₂ 50⌉ bits; 64 registers need 6 bits.
+S: Opcode: $\lceil\log_2 50\rceil = 6$ bits. Register R1: $\log_2 64 = 6$ bits.
+Immediate $= 32 - 6 - 6 = \mathbf{20}$ bits → **(B)**.
+
+## 38 | os | CPU scheduling: multiprocessor priority
+H: At t = 0 each processor picks its own top-priority process.
+H: Track when each processor becomes free and who is still waiting.
+S: t = 0: M1 takes P1 (its top priority, 20 ms) and M2 takes P2 (its top priority, 16 ms).
+t = 16: M2 is free; P3 and P4 are waiting; M2 prefers P3 → P3 runs 16–41.
+t = 20: M1 is free; only P4 is waiting → P4 runs 20–30.
+Waiting times: P1 = 0, P2 = 0, P3 = 16, P4 = 20. Average $= 36/4 = \mathbf{9.00}$ → **(A)**.
+
+## 39 | db | Relational model: tuple calculus
+H: The result variable p must range over players.
+H: The team tuple t must be JOINED to p via tid.
+S: We need players p for which there exists a team t with the same tid and tname = 'MI'.
+(A) says exactly this. (B) and (D) make p range over teams (teams have no pname). (C) has no join condition, so it returns all players whenever some team is named MI.
+→ **(A)**.
+
+## 40 | cn | IP addressing: longest prefix match
+H: Check each table entry: does the destination fall in that subnet?
+H: Among the matches, choose the longest prefix.
+S: Destination 145.36.109.70:
+- 145.36.0.0/16 → matches (first 16 bits 145.36) → E1
+- 145.36.128.0/17 → the 3rd octet must be 128–255; 109 → no
+- 145.36.64.0/18 → the 3rd octet must be 64–127; 109 → **yes**
+- 145.36.255.0/24 → no
+Longest matching prefix is /18 → interface **E3 (A)**.
+
+## 41 | em | Eigenvalues and eigenvectors
+H: Compute A²: it turns out to be a multiple of I.
+H: A¹³ = (A²)⁶ · A.
+S: $A^2 = \begin{bmatrix}2&0\\0&2\end{bmatrix} = 2I$, so $A^{13} = (2I)^6 A = 64A$.
+The eigenvalues of A satisfy $\lambda^2 - 2 = 0$ (trace 0, det −2), i.e. $\lambda = \pm\sqrt2$.
+Eigenvalues of $A^{13}$: $\pm 64\sqrt2$ → **(D)**.
+
+## 42 | dl | Minimization: K-map
+H: Write the minterms in binary b₃b₂b₁b₀: 0000, 0010, 0100, 1000, 1010, 1011, 1100.
+H: Look for two quads (b₁'b₀' and b₂'b₀') and one leftover pair.
+S: Quad $\{0,4,8,12\}$: $b_1 = b_0 = 0$ → $\bar b_1\bar b_0$.
+Quad $\{0,2,8,10\}$: $b_2 = b_0 = 0$ → $\bar b_2\bar b_0$.
+Minterm 11 (1011) is not covered; pair it with 10 (1010) → $b_3\bar b_2 b_1$.
+$F = \bar b_1\bar b_0 + \bar b_2\bar b_0 + b_1\bar b_2 b_3$ → **(A)**.
+
+## 43 | algo | Graph traversals: BFS tree height
+H: The height of a BFS tree rooted at r equals the eccentricity of r (its farthest distance).
+H: The diameter is 30. How small can an eccentricity be? Use the triangle inequality.
+S: If the BFS root r had eccentricity $e$, then for any u, v: $d(u,v) \le d(u,r) + d(r,v) \le 2e$.
+Since some pair has $d = 30$, $2e \ge 30 \Rightarrow e \ge 15$. It can be anything from 15 to 30 depending on the root.
+So the height is **at least 15** → **(C)**.
+
+## 44 | toc | Regular languages
+H: In L₂, take |α| = 1: the string just has to start and end with 'a'.
+H: In L₁ the border α can be long (e.g. "ab…ab"); intersect with a b⁺ a b⁺.
+S: **L₂**: any $a^k\beta a^k$ starts and ends with a; conversely any string $a\,x\,a$ with $|x|\ge1$ is in $L_2$ (take α = a). So $L_2 = a(a+b)^+a$ — **regular**.
+**L₁**: intersect with the regular set $ab^+ab^+$. A string $ab^iab^j$ is in $L_1$ only with border $\alpha = ab^j$, which needs $i > j$. So $L_1 \cap ab^+ab^+ = \{ab^iab^j \mid i > j \ge 1\}$, which is not regular (pumping lemma). Hence $L_1$ is **not regular**.
+→ **(C)**.
+
+## 45 | toc | Context-free languages
+H: Rewrite L₁: c-count = m + n with n ≥ 1 means "more c's than a's".
+H: L₂ can be generated by nesting: each a matches a c, each b matches a c.
+S: $L_1 = \{a^mb^mc^k \mid k > m \ge 1\}$ needs #a = #b AND #c > #a — two dependent comparisons, so it is **not context-free** (pumping lemma on $a^pb^pc^{p+1}$).
+$L_2$: $S \to aSc \mid aTc$, $T \to bTc \mid bc$ generates $a^mb^nc^{m+n}$ → **CFL**.
+→ **(C)**.
+
+## 46 | cd | Parsing: FIRST and FOLLOW
+H: ε can be in FIRST sets but never in FOLLOW sets.
+H: The end marker $ is placed in FOLLOW of the start symbol.
+S: (A) $A \to \epsilon$ puts ε in FIRST(A). ✓
+(B) $ is never part of FIRST. ✗
+(C) FOLLOW sets never contain ε. ✗
+(D) $ ∈ FOLLOW(S) by rule 1 of the FOLLOW computation. ✓
+→ **A, D**.
+
+## 47 | db | Normal forms and decomposition
+H: name is a key of team.
+H: A decomposition is lossless if the common attribute is a key of one side.
+S: name → city, owner, so name is the key and every FD has a superkey on the left → team is already in **BCNF** (so (A) and (D) are false).
+t1(name, city) and t2(name, owner) are 2-attribute relations with key name → BCNF ✓ (B).
+Common attribute name is a key of both → **lossless join** ✓ (C).
+→ **B, C**.
+
+## 48 | em | First-order logic
+H: "Exactly one" = there exists a y AND no other z.
+H: Check each option for "at least one" and "at most one".
+S: (A) Only says someone is a mother of x and someone is not — wrong.
+(B) There is a mother y of x, and every $z \ne y$ is not a mother of x → exactly one ✓.
+(C) Satisfied trivially with $z = y$ and does not assert existence — wrong.
+(D) There is a mother y, and no $z \ne y$ is a mother → exactly one ✓.
+→ **B, D**.
+
+## 49 | em | Groups and monoids
+H: Check closure, associativity, identity and inverses for pointwise addition on functions to {0,1,2,…}.
+H: Is there an inverse of f(n) = 1 inside the set?
+S: Closure ✓ (sums of non-negative integers), associative ✓, commutative ✓ (f₁(n) + f₂(n) = f₂(n) + f₁(n)), identity = zero function ✓.
+Inverses: f(n) = 1 would need g(n) = −1, which is not in A → **no inverses**, so it is not a group.
+Hence it is an **Abelian (commutative) monoid** → **B**.
+
+## 50 | toc | Finite automata
+H: Trace the DFA on strings like "bab", "abab", "baba".
+H: The accepting state is reached only right after reading b, a, b in sequence.
+S: States: $q_0$ (loop a) –b→ $q_1$ (loop b) –a→ $q_2$ –b→ $q_3$ (accepting). From $q_2$, a goes back to $q_0$; from $q_3$, a → $q_2$ and b → $q_1$.
+This is the standard "last three symbols are bab" DFA: "bab" accepted, "baba" rejected (so not just "contains bab"), "babab" accepted (overlap handled).
+(A) "bb" has even b's but is rejected; (D) "bab" contains no aba yet is accepted, while "b" is also without aba but rejected.
+→ **C** (strings ending with bab).
+
+## 51 | os | File systems: linked allocation
+H: Each 64 KB block holds only 64K − 4 bytes of file data.
+H: Count the blocks needed, then wasted = blocks × data per block − file size.
+S: Data per block $= 65536 - 4 = 65532$ B. File $= 2^{20} = 1048576$ B.
+Blocks $= \lceil 1048576/65532 \rceil = 17$ (16 blocks hold only 1048512 B).
+Space for data $= 17 \times 65532 = 1114044$. Wasted $= 1114044 - 1048576 = \mathbf{65468}$ bytes.
+
+## 52 | cd | Intermediate code: basic blocks
+H: Leaders: the first statement, every jump target, and every statement right after a jump.
+H: Targets: 1003, 1002, 1013. Statements after jumps: 1010, 1012.
+S: Leaders = {1001, 1002, 1003, 1010, 1012, 1013}.
+Blocks: [1001] [1002] [1003–1009] [1010–1011] [1012] [1013–1017] → **6**.
+
+## 53 | coa | Memory hierarchy: AMAT
+H: The access times already include the penalties of the levels above.
+H: AMAT = h₁t₁ + (1−h₁)[h₂t₂ + (1−h₂)t_m].
+S: $T = 0.95(10) + 0.05[0.85(20) + 0.15(200)] = 9.5 + 0.05(17 + 30) = 9.5 + 2.35 = \mathbf{11.85}$ ns.
+
+## 54 | os | Virtual memory: page replacement
+H: On a fault, look only at the next 4 references (including the current one) and evict the frame page used farthest in that window (or not used at all).
+H: The first three references fill the frames.
+S: References: 1 3 2 4 2 3 1 2 4 3 1 4, 3 frames.
+1, 3, 2 → 3 faults. Frames {1,3,2}.
+4 (fault 4): window 4,2,3,1 → 1 is used last → evict 1 → {4,3,2}.
+2 hit, 3 hit.
+1 (fault 5): window 1,2,4,3 → 3 is used last → evict 3 → {4,1,2}.
+2 hit, 4 hit.
+3 (fault 6): window 3,1,4 → 2 is not used → evict 2 → {4,1,3}.
+1 hit, 4 hit. Total **6** faults.
+
+## 55 | db | SQL: nested query
+H: Find Mark's cid, then his team(s), then their members.
+H: Then take the minimum age among those players.
+S: coach: Mark → cid 102. team with cid 102 → tid 10 (MI). members with tid 10 → pid 1, 3.
+Ages: Jasprit 31, Ishan 26 → MIN = **26**.
+
+## 56 | em | Probability: independent events
+H: Error-free means none of the 5 bits flips.
+H: The bits are independent, so multiply.
+S: $(1 - 0.01)^5 = 0.99^5 \approx \mathbf{0.951}$.
+
+## 57 | cn | IPv4 fragmentation
+H: Fragment payloads (except the last) must be multiples of 8 bytes; the IP header is 20 B.
+H: Router-1: max payload 4976; Router-2: max payload 2976. Fragments are not reassembled at routers.
+S: Router-1 (MTU 5000): payload ≤ 4980 → 4976 (multiple of 8). $15000 = 4976+4976+4976+72$ → 4 fragments.
+Router-2 (MTU 3000): payload ≤ 2980 → 2976. Each 4976-byte fragment → 2976 + 2000 → 2 fragments (3 × 2 = 6); the 72-byte one passes as is (1).
+Fragments delivered $= 6 + 1 = \mathbf{7}$.
+
+## 58 | em | Continuous random variables
+H: Find C from the condition that the total probability is 1.
+H: ∫x² dx = x³/3.
+S: $C\int_1^4 x^2dx = C\frac{64-1}{3} = 21C = 1 \Rightarrow C = \frac{1}{21}$.
+$P(2\le x\le3) = \frac{1}{21}\cdot\frac{27-8}{3} = \frac{19}{63} \approx \mathbf{0.302}$.
+
+## 59 | dl | Sequential circuits: state minimization
+H: First group states by output pairs (f for X=0, X=1).
+H: Then split groups whose next states fall into different groups; repeat until stable.
+S: Outputs: A, B, C, E → 00; D, H → 10; F → 11; G → 01.
+P₁ = {A,B,C,E}, {D,H}, {F}, {G}.
+Next states: A → (F, B), C → (F, E), B → (D, C), E → (D, C), D → (G, A), H → (G, A).
+A, C go to F on X=0 while B, E go to the {D,H} group → split: P₂ = {A,C}, {B,E}, {D,H}, {F}, {G}.
+Re-check: A/C → (F, {B,E}) ✓; B/E → (D, {A,C}) ✓; D/H → (G, A) ✓. Stable.
+Minimum states = **5**.
+
+## 60 | dl | Sequential circuits: Johnson counter
+H: Trace the wiring: Q0 → D1 → Q1 → D2 → Q2 → D3, and the feedback to D0 comes from Q3-bar.
+H: A shift register with inverted feedback is a twisted-ring (Johnson) counter: 2n states.
+S: This is a 4-bit **Johnson counter**: each clock shifts right and $D_0 = \overline{Q_3}$.
+From 0000: 0000 → 1000 → 1100 → 1110 → 1111 → 0111 → 0011 → 0001 → 0000: 8 distinct states. (For n = 4, the other 8 states also form a cycle of length 8.)
+The circuit goes through **8** distinct states including the initial one (7 others before it returns) — the key accepts **7 to 8**.
+
+## 61 | pds | Recursion
+H: foo adds 1 whenever two adjacent elements differ, plus 1 at the end.
+H: That counts the number of runs of equal values.
+S: Array 0 | 1 | 2 2 2 | 0 0 | 1 1 → 4 changes between neighbours, + 1 for the final element.
+Result $= 4 + 1 = \mathbf{5}$.
+
+## 62 | pds | Linked lists
+H: ptr1 always looks at the NEXT node; the head node of L1 is never removed.
+H: L2 = {1, 11, 6, 9, 15, 12, 4}. Remove every non-head L1 node whose value is in L2.
+S: L1: 1 → 7 → 12 → 3 → 9 → 5 → 11 → 15 → 8.
+Next = 7 (not in L2) → advance. Next = 12 (in L2) → remove. Next = 3 → advance. Next = 9 → remove. Next = 5 → advance. Next = 11 → remove. Next = 15 → remove. Next = 8 → advance. End.
+Remaining: 1 → 7 → 3 → 5 → 8 → **5** nodes.
+
+## 63 | pds | Programming in C: loops
+H: The first loop makes t the place value of the leading digit (10000).
+H: Digits are read left to right and turn alternates 0, 1, 0, 1, …; only digits with turn = 1 are kept.
+S: For 14362, t = 10000. Digits in order: 1 (turn 0, skip), 4 (turn 1, keep → 4), 3 (skip), 6 (keep → 46), 2 (skip).
+Printed: **46**.
+
+## 64 | algo | Minimum spanning trees
+H: An edge is in EVERY MST iff it is strictly lighter than the heaviest edge on every other path between its ends.
+H: Find the B–C path (avoiding BC) whose largest edge is as small as possible.
+S: Edges: AB = 7, AD = 6, DC = 8, BC = x, diagonals of weight 1 and 3.
+Paths from B to C without BC: B–A–C (max 7), B–D–C (max 8), B–D–A–C (max 6), B–A–D–C (max 8). The best bottleneck is **6**.
+BC is in every MST iff $x < 6$. Largest integer: **5**. (At x = 6 there is a tie, so some MST avoids BC.)
+
+## 65 | algo | Hashing: double hashing
+H: Insert keys one by one and record the occupied slots.
+H: For 24: h₁ = 2, h₂ = 1 + (24 mod 7) = 4.
+S: 63 → 63 mod 11 = 8. 50 → 6. 25 → 3. 79 → 2. 67 → 1. Occupied: {1, 2, 3, 6, 8}.
+24: $h_1 = 2$ (occupied), $h_2 = 1 + 3 = 4$.
+i = 1: (2 + 4) mod 11 = 6 (occupied). i = 2: (2 + 8) mod 11 = **10** (free) → slot **10**.

@@ -1,0 +1,428 @@
+## 1 | ga | Verbal Aptitude: vocabulary
+H: The word must be something that "never wavered" — a firm determination.
+H: Ambivalence = mixed feelings; revolve is a verb about rotation.
+S: "Despite his initial hesitation, … never wavered" needs a noun meaning firm determination → **resolve (C)**. Ambivalence contradicts "never wavered", satisfaction does not fit "to contribute", and revolve is not a suitable noun.
+
+## 2 | ga | Verbal Aptitude: analogy
+H: The relation is "animal : its home".
+H: Kennel → dog, lair → wild beast, hive → bee.
+S: A bird lives in a nest, a bee lives in a **hive** → **(C)**.
+
+## 3 | ga | Quantitative Aptitude: exponentials
+H: Rewrite as P e^{2x} = Q for every real x.
+H: The left side changes with x unless P = 0.
+S: $Pe^x = Qe^{-x} \Rightarrow Pe^{2x} = Q$ for all $x$. The left side is constant only if $P = 0$, which then forces $Q = 0$.
+→ $P = Q = 0$ **(A)**.
+
+## 4 | ga | Spatial Aptitude: cube folding
+H: In a row of four squares, the 1st and 3rd are opposite, and so are the 2nd and 4th.
+H: In the row (blank, △, blank, ▲), △ is opposite ▲; ● (above △) is opposite ○ (below △).
+S: Opposite pairs: △–▲, ●–○, blank–blank.
+(A) △ front, ● top, blank right — all adjacent pairs are allowed, and the orientation matches the net (● is above △) ✓.
+(B) △ and ▲ are adjacent — impossible (they are opposite). ✗
+(C) Two blank faces adjacent — impossible (they are opposite). ✗
+(D) ▲ adjacent to △ — impossible. ✗
+→ **(A)**.
+
+## 5 | ga | Quantitative Aptitude: primes
+H: Test small primes like 2 and 3.
+H: A prime has exactly two divisors.
+S: (A) 2 + 3 = 5 is prime ✗. (C) 2 + 2 + 1 = 5 prime but 3 + 5 + 1 = 9 is not ✗. (D) 3·5 + 1 = 16 ✗.
+(B) $p_1p_2$ is divisible by $p_1$, $p_2$ and 1 — at least 3 divisors → never prime ✓ → **(B)**.
+
+## 6 | ga | Analytical Aptitude: logical inference
+H: "Even if I had known…" is a counterfactual: it talks about a situation that did not happen.
+H: Which fact must hold for a counterfactual about knowing?
+S: The past-perfect counterfactual "Even if I had known" implies that Ramya **did not** know. Nothing is said about friendship or injuries. → **(B)**.
+
+## 7 | ga | Analytical Aptitude: coding-decoding
+H: Write IMAGE backwards and compare with FHBNJ.
+H: Reverse the word, then shift each letter by +1.
+S: IMAGE reversed = EGAMI → +1 each → FHBNJ ✓. FIELD reversed = DLEIF → +1 → EMFJG ✓.
+BEACH reversed = HCAEB → +1 → **IDBFC (B)**.
+
+## 8 | ga | Quantitative Aptitude: data interpretation
+H: Test addition and multiplication on the X and Y columns separately.
+H: 20 + (−4) = 16; 20 × (−4) = −80.
+S: X: 20 → 16 → 26 → 41 is $X(i-1) + I(i)$ (−4, +10, +15).
+Y: 20 → −80 → −800 → −12000 is $Y(i-1)\times I(i)$ (×−4, ×10, ×15).
+→ **(A)**.
+
+## 9 | ga | Quantitative Aptitude: geometry
+H: Join L to S. Triangle PLS has base PL and its height equals the rectangle's width (S lies on MN).
+H: The same triangle PLS has base PS = 2 and height 2 in the square.
+S: Since S lies on side MN, $[\triangle PLS] = \tfrac12 \cdot PL \cdot LM = \tfrac12[PLMN]$.
+In the square, $\triangle PLS$ has base PS = 2 and height = side = 2, so $[\triangle PLS] = 2$.
+Hence $[PLMN] = 2 \times 2 = 4$ cm² → **(D)**.
+
+## 10 | ga | Analytical Aptitude: connectivity
+H: 5 zones need at least 4 bridges (a spanning tree).
+H: Work out which two zones each river segment separates.
+S: From the figure: P: Z1|Z2, R: Z2|Z3, Q: Z1|Z3, S: Z1|Z5, T: Z3|Z5, V: Z3|Z4, U: Z4|Z5.
+(A) 3 bridges cannot connect 5 zones. (B) Z4 stays isolated. (D) uses 5 bridges, not the least.
+(C) Q (Z1–Z3), R (Z2–Z3), T (Z3–Z5), V (Z3–Z4) connects all 5 zones with 4 bridges → **(C)**.
+
+## 11 | em | Matrices: powers
+H: Square the matrix first.
+H: A² = 5I, so A⁸ = (A²)⁴.
+S: $A^2 = \begin{pmatrix}1+4 & 2-2\\ 2-2 & 4+1\end{pmatrix} = 5I$. So $A^8 = (5I)^4 = 625I$ → **(C)**.
+
+## 12 | em | Calculus: integration by parts
+H: ∫ t ln t dt = (t²/2) ln t − t²/4.
+H: Evaluate from 1 to x and set it equal to 1/4.
+S: $\int_1^x t\ln t\,dt = \frac{x^2}{2}\ln x - \frac{x^2}{4} + \frac14 = \frac14$
+$\Rightarrow x^2\left(\frac{\ln x}{2} - \frac14\right) = 0 \Rightarrow \ln x = \frac12 \Rightarrow x = \sqrt e$ → **(A)**.
+
+## 13 | pds | Trees: full binary trees
+H: In a full binary tree, leaves = internal nodes + 1.
+H: n = internal + leaves.
+S: Let $i$ = nodes with two children. Leaves $= i + 1$, so $n = 2i + 1 \Rightarrow i = \frac{n-1}{2}$ → **(B)**.
+
+## 14 | em | Matrices: determinants
+H: L² = L⁻¹ means L³ = I.
+H: Reduce L⁸ using L³ = I.
+S: $L^2 = L^{-1} \Rightarrow L^3 = I$. Then $M = L^8 = L^6 L^2 = L^2 = N$.
+$M - N = 0$ (the zero matrix), so $\det(M - N) = \mathbf{0}$ → **(A)**.
+
+## 15 | em | First-order logic: induction
+H: Which option is the principle of mathematical induction over the naturals?
+H: Going downward from P(1000) only reaches numbers ≤ 1000.
+S: (A) is exactly induction: the base case P(0) plus the step P(x) ⇒ P(x+1) give P for all naturals ✓.
+(B) Downward steps from 0 give nothing new. (C) Gives P only for 0..1000. (D) Gives P only for x ≥ 1000.
+→ **(A)**.
+
+## 16 | cn | IP support protocols, TCP
+H: What does ARP map, and in which direction?
+H: Recall piggybacking in TCP.
+S: (i) ARP maps an IP address → MAC (link-layer) address: TRUE.
+(ii) TCP routinely **piggybacks** an ACK on a data segment going the other way, so (ii) is FALSE.
+→ **(B)**.
+
+## 17 | cn | Routing algorithms
+H: Distance vector exchanges distance estimates with neighbours.
+H: Link state floods the full topology and each router computes shortest paths locally.
+S: Distance vector uses the distributed **Bellman–Ford** algorithm; link state uses **Dijkstra** on the full map.
+(i)–(a), (ii)–(b) → **(A)**.
+
+## 18 | cn | IP support protocols
+H: The IPv4 protocol field names the protocol carried DIRECTLY inside IP.
+H: Which of these runs on top of UDP instead?
+S: ICMP (1), IGMP (2) and OSPF (89) are carried directly in IP datagrams.
+**RIP** runs over UDP (port 520), so the protocol field would show UDP (17), not RIP → **(D)**.
+
+## 19 | pds | Programming in C: strings
+H: The copy runs while *t is non-zero, so the NUL terminator is NOT copied.
+H: Write down the indices of "@#Hello World!" (14 characters).
+S: `a` = `@ # H e l l o _ W o r l d !` (indices 0–13), then '\0' at 14.
+stringcopy shifts "Hello World!" (12 characters, from index 2) into indices 0–11 and stops without copying '\0'.
+Indices 12, 13 still hold 'd', '!' and index 14 is '\0'. Output: **Hello World!d!** → **(D)**.
+
+## 20 | algo | Searching: lower bounds
+H: You do not need the maximum — any element that is not the maximum.
+H: Compare just two elements.
+S: Compare any two elements; the smaller one cannot be the largest of the list. **1** comparison → **(A)**.
+
+## 21 | cd | Intermediate code generation: backpatching
+H: Backpatching leaves jump targets blank and fills them in later.
+H: That is exactly what is needed when jump targets are unknown during a single pass.
+S: Backpatching (lists like truelist/falselist/nextlist) lets one pass generate code for both **Boolean expressions** (short-circuit jumps) and **flow-of-control statements** (if, while). Both are correct → **(C)**.
+
+## 22 | cd | Syntax-directed translation: S- and L-attributed
+H: S-attributed = only synthesized attributes. L-attributed = inherited attributes may depend only on the parent and LEFT siblings.
+H: Check each rule's assignments one by one.
+S: **Rule 1** ($R \to AB$): $A.i = B.i$ — A takes a value from its RIGHT sibling → not L-attributed; $B.i$ is inherited → not S-attributed. Neither.
+**Rule 2** ($P \to CD$): $D.i = C.i + 2$ — inherited from the left sibling, allowed in L; P.i is synthesized. L-attributed but not S-attributed.
+**Rule 3** ($Q \to EF$): only synthesized → S-attributed (hence also L-attributed).
+→ **(C)**.
+
+## 23 | cn | IPv4 fragmentation
+H: The IP payload = UDP header (8) + data (7488) = 7496 bytes.
+H: Max payload per fragment = 1500 − 20 = 1480 (a multiple of 8).
+S: $7496 = 5 \times 1480 + 96$ → 5 full fragments + 1 last fragment = **6** fragments.
+Last fragment size $= 96 + 20$ (IP header) $= 116$ bytes → **(D)**.
+
+## 24 | toc | Pushdown automata
+H: DPDAs accept exactly the deterministic CFLs.
+H: Every DFA is a DPDA that ignores its stack.
+S: Every regular language is accepted by a DFA, which is a DPDA that never uses its stack ✓. Not every CFL (e.g. even-length palindromes) is deterministic, and decidable languages go far beyond PDAs → **(A)**.
+
+## 25 | toc | Decidability
+H: Which CFG questions are undecidable? Equivalence, disjointness, L(G) = Σ*.
+H: Emptiness is answered by checking whether the start symbol derives any terminal string.
+S: (A) CFG equivalence — undecidable. (B) Emptiness of the intersection of two CFLs — undecidable (reduction from PCP). (C) $L(G) = L(R)$ — undecidable (it includes $L(G) = \Sigma^*$).
+(D) **Emptiness** of a CFG is decidable (mark generating variables) → **(D)**.
+
+## 26 | os | CPU scheduling: SRTF
+H: Re-check the shortest remaining time at every arrival (t = 1, 2, 8).
+H: Gantt chart: P1 0–2, P3 2–8, P1 8–16, P4 16–25, P2 25–38.
+S: t = 0: P1 starts. t = 1: P2 (13) > P1 remaining (9) → P1 continues. t = 2: P3 (6) < P1 remaining (8) → P3 runs 2–8.
+t = 8: remaining P1 = 8, P4 = 9, P2 = 13 → P1 8–16, then P4 16–25, then P2 25–38.
+Turnaround = completion − arrival: P1 16, P2 37, P3 6, P4 17. Average $= 76/4 = \mathbf{19}$ → **(D)**.
+
+## 27 | db | Transactions: ACID properties
+H: Both transactions read the same old balance and each overwrote the other's update: a lost update.
+H: Which properties stop concurrent transactions from interfering, and keep the totals correct?
+S: The interleaving (both read 11000 before either writes) breaks **Isolation**. The final state (B credited 20000, A debited only 10000) breaks the invariant that money is conserved → **Consistency** violated.
+Each transaction ran completely and its results persisted, so atomicity and durability are not certainly violated → **B, C**.
+
+## 28 | coa | Machine instructions: ISA
+H: The ISA is what the programmer or compiler sees: instructions, registers, addressing modes.
+H: Cache size, cache levels and clock rate are implementation (microarchitecture) details.
+S: Only the **number of registers** is part of the ISA, since instructions name registers. Cache organisation and clock frequency can change without changing the ISA → **D**.
+
+## 29 | algo | Graph traversals: BFS vs DFS
+H: In an undirected DFS every non-tree edge connects a vertex to an ancestor.
+H: BFS levels of adjacent vertices differ by at most 1.
+S: (A) False: DFS trees can contain long detours, so they are not shortest-path trees.
+(B) True: non-tree edges in an undirected DFS are back (equivalently forward) edges — there are no cross edges.
+(C) True: if $(u,v)$ is an edge, then $|d(u) - d(v)| \le 1$ in BFS.
+(D) True: both traversals, restarted from unvisited vertices, find the components.
+→ **B, C, D**.
+
+## 30 | toc | Closure properties
+H: CFLs are closed under union but NOT under complement or intersection.
+H: Recursive and regular languages are closed under union, intersection and complement.
+S: (b) "not closed under complementation" can only match (i) CFLs. (ii) and (iii) can each take (a) or (c).
+(A) gives (ii)–(b) ✗. (D) gives (iii)–(b) ✗.
+(B) (i)–(b), (ii)–(a), (iii)–(c) ✓ and (C) (i)–(b), (ii)–(c), (iii)–(a) ✓ → **B, C**.
+
+## 31 | dl | Boolean algebra: circuit analysis
+H: Read the three gate outputs: a NAND of X and Y, an inverted X, and an AND of X with Y'.
+H: Simplify the OR of the three terms.
+S: $F = \overline{XY} + \bar X + X\bar Y = (\bar X + \bar Y) + \bar X + X\bar Y = \bar X + \bar Y$ (since $X\bar Y \subseteq \bar Y$).
+(A) $\overline{XY} = \bar X + \bar Y$ ✓. (B) $\bar X + \bar Y + X\bar Y = \bar X + \bar Y$ ✓. (C) the same expression ✓. (D) $X + \bar Y$ differs (X = 1, Y = 1 gives 1, but F = 0) ✗.
+→ **A, B, C**.
+
+## 32 | coa | Computer arithmetic: Booth's algorithm
+H: Append Q₋₁ = 0 and scan the bit pairs (Qᵢ, Qᵢ₋₁) from the LSB.
+H: The pair 10 means subtract, 01 means add, and 00/11 do nothing. Count the transitions.
+S: Q = 1010 0100 1010 1010, with Q₋₁ = 0. Reading from the LSB, the bits are 0,1,0,1,0,1,0,1,0,0,1,0,0,1,0,1.
+Pairs (Qᵢ, Qᵢ₋₁): i = 1..8 alternate (8 operations), i = 9 (0,0) nothing, i = 10 (1,0) sub, i = 11 (0,1) add, i = 12 (0,0) nothing, i = 13 sub, i = 14 add, i = 15 sub.
+Total = 8 + 2 + 3 = **13** additions/subtractions.
+
+## 33 | pds | Programming in C: loops
+H: Repeated subtraction of the smaller value from the larger is Euclid's algorithm.
+H: The loop stops when x = y = gcd.
+S: (126, 105) → (21, 105) → (21, 84) → (21, 63) → (21, 42) → (21, 21). Prints gcd(126, 105) = **21**.
+
+## 34 | dl | Sequential circuits: ripple counter
+H: Each flip-flop halves the frequency.
+H: The last of 4 flip-flops runs at f/16.
+S: Output frequency of the last flip-flop $= 1/64\,\mu s = 15.625$ kHz.
+Clock frequency $= 16 \times 15.625 = \mathbf{250}$ kHz.
+
+## 35 | pds | Binary search trees
+H: Insert the keys one by one and follow the comparisons.
+H: 19 goes right of 10, right of 15, left of 30, left of 20.
+S: 10 is the root; −4 L; 15 R; 30 → right of 15; 20 → left of 30; 5 → right of −4; 60 → right of 30; 19 → 10 → 15 → 30 → 20 → left of 20.
+Path 19 → 20 → 30 → 15 → 10 has **4** edges.
+
+## 36 | cn | Flow control: stop-and-wait
+H: Utilisation = Tₜ / (Tₜ + 2Tₚ).
+H: Tₜ = 3000 / 2000 = 1.5 s.
+S: $T_t = 1.5$ s, $T_p = 0.1$ s. $U = \frac{1.5}{1.5 + 0.2} = 0.8824 = \mathbf{88.23\%}$ → **(A)**.
+
+## 37 | algo | MSTs and shortest paths
+H: Every spanning tree has exactly V − 1 edges.
+H: Paths with different numbers of edges are affected differently by +α per edge.
+S: Each spanning tree's weight rises by exactly $(V-1)\alpha$, so the ranking of trees is unchanged → every MST stays an MST.
+A path with k edges rises by $k\alpha$: e.g. a 3-edge path of total 3 beats a 1-edge path of weight 4, but after adding α = 1 they cost 6 vs 5. So SPs can change → **(C)**.
+
+## 38 | pds | Data structures: meld
+H: A list with head and tail pointers can be joined by relinking.
+H: Two heaps can be merged by concatenating and running build-heap; two BSTs via inorder lists.
+S: P: link the tail of one list to the head of the other: Θ(1).
+Q: copy both arrays into one (Θ(n)) and run bottom-up build-heap (Θ(n)) → Θ(n).
+R: the inorder traversals give two sorted lists (Θ(n)); merge them (Θ(n)) and build a balanced BST from the sorted list (Θ(n)) → Θ(n). In the worst case (overlapping key ranges) you cannot do better than looking at all nodes.
+→ **(A)**.
+
+## 39 | coa | Cache memory: direct mapping
+H: Address bits = tag + index + offset; the block is 1 byte, so offset = 0.
+H: Cache size = number of lines × block size.
+S: Address $= 4 + 12 + 0 = 16$ bits → main memory $= 2^{16}$ B $= 64$ KB.
+Cache $= 2^{12}$ lines × 1 B $= 4$ KB → **(A)**.
+
+## 40 | cd | Parsing: SLR vs LALR
+H: FOLLOW(A) = {a, c}, since A appears before a (S → Aa) and before c (S → bAc).
+H: Look at the state reached after reading 'd' from the start, which contains S → d·c and A → d·.
+S: The state after "d" from the start: $\{S \to d\cdot c,\ A \to d\cdot\}$.
+SLR reduces $A \to d$ on FOLLOW(A) = {a, c}; on input c it also shifts (S → d·c) → **shift-reduce conflict**, so G is not SLR(1).
+LALR/LR(1) lookahead for $A \to d\cdot$ in this state is only {a} (from S → Aa), so there is no conflict. Similarly, after "bd" the lookaheads are {c} for A → d· vs shift a. No state merging creates a conflict → **LALR(1)**.
+→ **(C)**.
+
+## 41 | algo | Searching: bitonic array
+H: First find the peak with binary search (compare A[mid] with A[mid+1]).
+H: Then binary search the increasing half and the decreasing half.
+S: Peak finding: Θ(log n). Two binary searches: 2 · Θ(log n). Total Θ(log n), and Ω(log n) is needed even for a sorted array → **(D)**.
+
+## 42 | em | Partial orders and lattices
+H: f ≼ g is a pointwise comparison of 0/1 vectors (subset order).
+H: Check reflexive, antisymmetric, transitive; meet = pointwise min, join = pointwise max.
+S: Reflexive ✓, antisymmetric (f ≤ g and g ≤ f gives f = g) ✓, transitive ✓ → **partial order**.
+For any f, g: $\min(f,g)$ and $\max(f,g)$ (pointwise) are the glb and lub → **lattice** (in fact a Boolean lattice, isomorphic to subsets of {1..n}).
+Not symmetric (0 ≼ 1 but not 1 ≼ 0), so not an equivalence relation → **B, C**.
+
+## 43 | dl | Minimization: K-map
+H: The rows (wx) and columns (yz) are in Gray order 00, 01, 11, 10.
+H: The four corners form one group; the centre 2×2 block forms another.
+S: Corners (x = 0, z = 0) → $\bar x\bar z$; centre (x = 1, z = 1) → $xz$. So $F = \bar x\bar z + xz$ → (D) ✓.
+(A): $\bar w\bar x\bar y\bar z + w\bar x\bar y\bar z + \bar w\bar x y\bar z + w\bar x y\bar z$ are exactly the 4 corner cells $= \bar x\bar z$; plus $xz$ → same F ✓.
+(B) and (C) contain cells such as $w\bar x yz$ / $w\bar x\bar y z$ that are 0 in the map ✗.
+→ **A, D**.
+
+## 44 | em | LU decomposition
+H: PX = Q ⇒ L(UX) = Q: forward substitution, then back substitution.
+H: det P = det L · det U = 1 · Π uᵢᵢ.
+S: (A) Let $Y = UX$: solve $LY = Q$, then $UX = Y$ ✓.
+(B) $\det P = \det L\det U \ne 0$ ⇒ both determinants are non-zero ⇒ both invertible ✓.
+(C) $\det L = 1$, so $\det P = u_{11}u_{22}u_{33} = 0$ ⇒ some $u_{ii} = 0$ ✓.
+(D) L is lower and U is upper triangular; they are symmetric only if diagonal, which is not true in general (P symmetric gives $U = DL^T$, not symmetric L and U) ✗.
+→ **A, B, C**.
+
+## 45 | pds | Stacks: min-stack
+H: When the minimum is popped, can you find the new minimum in O(1)?
+H: Store, with each record, the minimum of everything at or below it.
+S: (A) Each record stores a pointer to the min of itself and the records below. MIN reads the top's pointer: O(1); push computes min(new, top.min): O(1); pop is unchanged ✓.
+(B) A single pointer breaks when the min record is popped — finding the new min takes O(n) ✗.
+(C) Keeping a sorted array makes push/pop O(n) ✗.
+(D) A heap makes push/pop O(log n) ✗.
+→ **A**.
+
+## 46 | db | Normal forms
+H: Find the candidate keys: attributes never on any RHS must be in every key.
+H: 3NF violation: X → A where X is not a superkey and A is non-prime.
+S: **R1**: A and D never appear on a RHS; $AD^+ = ADEBC$ → the only key is AD. $D \to E$: D is not a superkey and E is non-prime → **not 3NF**.
+**R2**: C never appears on a RHS; $C^+ = CABD$ → the only key is C. $A \to D$: A is not a superkey, D is non-prime → **not 3NF** (transitive dependency).
+→ **C, D**.
+
+## 47 | os | Virtual memory: page replacement
+H: Look at the replacement on reference 4: frames {1, 2, 3} → page 2 was evicted.
+H: Test each policy at each * step (count frequencies over the whole history).
+S: Ref 4 evicts **2**. LRU would evict 1 (least recently used) ✗.
+Optimal: future refs 5 4 1 6 4 5 1 3 2 → next uses 1@7, 3@12, 2@13 → evict 2 ✓. Ref 5 evicts 3 (next use 12, vs 4@6, 1@7) ✓. Ref 6 evicts 1 (vs 4@9, 5@10, 1@11 — 1 is farthest) ✓. Later refs evict pages never used again ✓. Optimal fits.
+LFU at ref 6: counts 1:2, 4:2, 5:1 → LFU would evict 5, but 1 was evicted ✗.
+MFU at ref 3 (12th ref): counts 6:1, 1:3, 5:2 → MFU would evict 1, but 5 was evicted ✗.
+→ **D**.
+
+## 48 | os | Deadlock: resource allocation graph
+H: With single-instance resources, a cycle means deadlock.
+H: Trace P1 → R2 → P2 → R3 → P3 → R1 → P1 and P2 → R4 → P4 → R2 → P2.
+S: Edges: P1 waits for R2 (held by P2), P2 waits for R3 (P3) and R4 (P4), P3 waits for R1 (P1), P4 waits for R2 (P2).
+Cycle 1: P1 → P2 → P3 → P1. Cycle 2: P2 → P4 → P2.
+Abort P1 or P3: cycle 2 remains ✗. Abort **P2**: both cycles are broken ✓. Abort **P1 and P4**: breaks cycle 1 (P1) and cycle 2 (P4) ✓.
+→ **C, D**.
+
+## 49 | dl | Floating point: IEEE 754
+H: Decode sign | 8-bit exponent (bias 127) | mantissa from the hex.
+H: 0xC1100000 → 1 10000010 0010…
+S: X = 0xC1100000: sign 1, exp 130 → $2^3$, mantissa 1.001₂ = 1.125 → $X = -9$.
+Y = 0x40C00000: exp 129 → $2^2$, mantissa 1.1₂ = 1.5 → $Y = 6$.
+Z = 0x41400000: exp 130 → $2^3$, mantissa 1.5 → $Z = 12$.
+(A) $4(-9+6) + 12 = 0$ ✓. (B) $12 - 12 = 0$ ✓. (C) $-36 + 36 = 0$ ✓. (D) $-9 + 6 + 12 = 9$ ✗.
+→ **A, B, C**.
+
+## 50 | dl | Boolean algebra
+H: (B) and (C) are the consensus theorem.
+H: For (D), apply De Morgan to the complemented product: it becomes a sum of complemented factors.
+S: (A) LHS minterms {011, 100, 000, 101, 111}; the RHS includes 001 ($\bar A\bar B$ with C = 1) and misses 101 → ✗.
+(B) Consensus: $AB + \bar AC + BC = AB + \bar AC$ ✓.
+(C) $(A+C)(\bar A+B) = AB + \bar AC + BC = AB + \bar AC$ ✓.
+(D) $\overline{XYZW} = \bar X + \bar Y + \bar Z + \bar W$: $\bar AB D + \bar C\bar D + A\bar C\bar D + \bar A\bar B D = \bar AD + \bar C\bar D$ ✓.
+→ **B, C, D**.
+
+## 51 | cd | Parsing: LL(1) and ambiguity
+H: In both grammars, two S-alternatives start with "if" → FIRST/FIRST conflict.
+H: G₁ is the dangling-else grammar. In G₂, M's else-part is S, which may be an unmatched if.
+S: **LL(1)**: G₁ has $S \to$ if… | if… (same FIRST); G₂ has $S \to$ if E then S | M with FIRST(M) ∋ if → neither is LL(1) → (C) ✓.
+**Ambiguity**: G₁ — "if b then if b then a else a" has two parse trees (dangling else).
+G₂ — "if b then if b then c else if b then c else c" has two parses: the last "else c" can close the outer M, or it can belong to the innermost "if b then c" (inside the else-part S). So G₂ is ambiguous too → (D) ✓.
+→ **C, D**.
+
+## 52 | toc | Regular languages
+H: Intersecting with {a,b}* removes every string containing c.
+H: Counting modulo constants is regular; comparing two counts exactly is not.
+S: (A) $a^*b^*$ — regular ✓.
+(B) Without c we need $m - n = 0$, so the set is $\{a^nb^n\}$ — not regular ✗.
+(C) A product DFA with 7 × 9 states tracks #a mod 7 and #b mod 9 — regular ✓.
+(D) Requires #a = #b — not regular (pump $a^{p}b^{p}$ with p ≡ 2 mod 7) ✗.
+→ **A, C**.
+
+## 53 | db | Transactions: conflict serializability
+H: Draw the precedence graph: Tᵢ → Tⱼ for each conflicting pair with Tᵢ's operation first.
+H: The schedule is serializable iff there is no cycle.
+S: (A) R1(X) before W2(X): T1 → T2; W2(X) before the second R1(X): T2 → T1 → cycle ✗.
+(B) W2(X) → R1(X): T2 → T1; W2(Y) → W1(Y): T2 → T1; W2(X) → W1(X): T2 → T1. All edges point the same way → serializable (as T2, T1) ✓.
+(C) R1(X) → W2(X): T1 → T2; W2(X) → R1(X): T2 → T1 → cycle ✗.
+(D) W2(X) → R1(X): T2 → T1; W1(Y) → W2(Y): T1 → T2 → cycle ✗.
+→ **B**.
+
+## 54 | db | SQL: nested queries
+H: SIZEOF is not an SQL function.
+H: NATURAL JOIN joins on the common attribute rollno.
+S: (A) EXISTS with a correlated subquery ✓. (B) Invalid SQL (no SIZEOF) ✗. (C) A correlated COUNT(*) > 0 is equivalent to (A) ✓. (D) Students ⋈ Enrolled on rollno, filtered by courseno = 1470 ✓.
+→ **A, C, D**.
+
+## 55 | coa | Memory hierarchy: AMAT
+H: Here the miss penalties are the extra costs for going to the next level.
+H: AMAT = t₁ + m₁(t₂ + m₂ · t_mem).
+S: $T = 1 + 0.1\,(10 + 0.2 \times 100) = 1 + 0.1 \times 30 = \mathbf{4.0}$ ns.
+
+## 56 | coa | Pipelining
+H: Clock = slowest stage + latch = 250 + 10.
+H: Time for n instructions = (k + n − 1) × clock.
+S: Clock $= 260$ ns. Time $= (5 + 1000 - 1) \times 260 = 1004 \times 260 = 261040$ ns $= \mathbf{261.04}\ \mu s$.
+
+## 57 | db | Indexing: B+ tree insertion
+H: Leaf C (20 22 25 26) is full, so inserting 23 splits it and copies the smallest key of the new leaf up into B.
+H: B (7 19 33 44) is also full, so it splits and pushes its middle key up into A.
+S: Leaf split: (20*, 22*) and (23*, 25*, 26*), and 23 is copied up. B becomes 7, 19, 23, 33, 44 → overflow → split: (7, 19) | 23 goes up to A | (33, 44).
+The leaf (23*, 25*, 26*) holds keys in [23, 33), so it is the first child of the node (33, 44).
+Smallest key in the parent of the leaf with 25* = **33**. (Splitting the leaf as (20, 22, 23) | (25, 26) gives the same parent (33, 44).)
+
+## 58 | os | Memory management: multilevel paging
+H: The page offset is log₂ 4096 = 12 bits.
+H: One inner page table fits in one page: 4096 / 8 = 512 entries → 9 bits.
+S: $32 = b + 9 + 12 \Rightarrow b = \mathbf{11}$.
+
+## 59 | algo | Graph traversals: tree diameter
+H: The double BFS finds the diameter of a tree.
+H: Find the longest path between two leaves in the figure.
+S: In a tree, a farthest vertex u from any start is an end of a longest path; the BFS from u then finds the diameter. In the figure the longest path runs from the bottom-left leaf through the two central branch vertices to the right-most leaf and has **6** edges, so the output is 6.
+
+## 60 | toc | Finite automata: minimum DFA
+H: The state only needs prod(x) mod 7, which is never 0 for symbols 1–4.
+H: The residues {1..6} form a group under multiplication mod 7 (3 generates it).
+S: States = current product mod 7 ∈ {1, 2, 3, 4, 5, 6}; all are reachable (3 has order 6 mod 7) and there is no dead state.
+Distinguishable: from residue r, a string with product $r^{-1}\cdot2$ is accepted only from r. Accepting state = 2.
+Minimum DFA: **6** states.
+
+## 61 | coa | Performance: CPI and clock
+H: Total cycles = Σ CPI × count.
+H: Cycle time = execution time / total cycles.
+S: Cycles $= (2 \times 2.25 + 5 \times 1.20 + 4 \times 1.65 + 3 \times 1.30) \times 10^8 = (4.5 + 6 + 6.6 + 3.9)\times10^8 = 21 \times 10^8$.
+Cycle time $= 6.3 / (2.1 \times 10^9) = 3 \times 10^{-9}$ s $= \mathbf{3.0}$ ns.
+
+## 62 | pds | Programming in C: pointers and arrays
+H: arr = {30, 50, 10, 0, 0}; ptr starts at arr[1].
+H: (*ptr)++ changes arr[1] itself.
+S: ptr → arr[1]; a = 50; arr[1] becomes 51; ptr → arr[2] = 10.
+Output $= 50 + 10 + 51 = \mathbf{111}$.
+
+## 63 | pds | Programming in C: functions
+H: f(n) = g(2n) = 2n + 10, then g adds another 10.
+H: The loop runs for n = 1, 2.
+S: n = 1: f(1) = g(2) = 12, g(12) = 22. n = 2: f(2) = g(4) = 14, g(14) = 24.
+sum $= 22 + 24 = \mathbf{46}$.
+
+## 64 | em | Probability: counting cases
+H: The multiset {α, β} must equal {α², β²}: either α = α², β = β², or α = β², β = α².
+H: In case 2, α = α⁴, so α ∈ {0, 1, ω, ω²}.
+S: Case 1: α, β ∈ {0, 1} → polynomials with roots {0,0}, {0,1}, {1,1}.
+Case 2: α = β², β = α² ⇒ α⁴ = α ⇒ α ∈ {0, 1, ω, ω²}; this adds only {ω, ω²} (cube roots of unity).
+Distinct square-invariant polynomials: 4, of which 2 have equal roots ({0,0}, {1,1}).
+Probability $= 2/4 = \mathbf{0.5}$.
+
+## 65 | em | Continuous random variables: expectation
+H: Let the cut be U ~ Uniform(0,1). If U > 0.4, 0.4 lies in (0, U); otherwise it lies in (U, 1).
+H: E = ∫₀^0.4 (1 − u) du + ∫_0.4^1 u du.
+S: $E = \int_0^{0.4}(1-u)\,du + \int_{0.4}^1 u\,du = (0.4 - 0.08) + (0.5 - 0.08) = 0.32 + 0.42 = \mathbf{0.74}$.
