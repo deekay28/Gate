@@ -8,6 +8,8 @@ Inputs (in the workspace dir passed as argv[1]):
       ## <qno> | <subject id> | <topic>
       H: hint (1+ lines starting with H:)
       S: solution (continues until the next ##)
+      K: <MCQ|MSQ|NAT> <key> <marks>  only for papers without an official key (worked-out answer)
+  Paper names: <year>-<set> for CS, da-<year>-<set> for DA.
 """
 import json, os, re, shutil, sys
 W = sys.argv[1]; ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -23,27 +25,32 @@ def parse_sol(path):
             cur = blocks[int(m.group(1))] = dict(subject=m.group(2), topic=m.group(3).strip(), hints=[], sol=[], mode=None); continue
         if cur is None: continue
         if line.startswith('H: '): cur['hints'].append(line[3:]); cur['mode'] = 'H'
+        elif line.startswith('K: '):
+            t, k, mk = line[3:].split(); cur['k'] = dict(type=t, key=k.replace('_', ' '), marks=int(mk)); cur['mode'] = None
         elif line.startswith('S: '): cur['sol'].append(line[3:]); cur['mode'] = 'S'
         elif cur['mode'] == 'S': cur['sol'].append(line)
         elif cur['mode'] == 'H' and line.strip(): cur['hints'][-1] += ' ' + line.strip()
     return blocks
 for f in sorted(os.listdir(f'{W}/sol')):
-    paper = f[:-4]; year, sset = map(int, paper.split('-'))
+    paper = f[:-4]; da = paper.startswith('da-'); year, sset = map(int, paper.replace('da-', '').split('-'))
     sol = parse_sol(f'{W}/sol/{f}')
     qs = {q['n']: q for q in json.load(open(f'{W}/q-{paper}.json'))}
     dst = f'{ROOT}/www/pyq/{paper}'; os.makedirs(dst, exist_ok=True)
     for n, s in sorted(sol.items()):
-        k = keys[paper][str(n)]; q = qs[n]
+        official = paper in keys and str(n) in keys[paper]
+        k = keys[paper][str(n)] if official else s['k']; q = qs[n]
         t = k['type']; key = k['key'].replace(' ', '')
-        if t == 'MCQ': ans = key
+        if key == 'MTA': ans = 'MTA'
+        elif t == 'MCQ': ans = key
         elif t == 'MSQ': ans = key.split(';')
         else: lo, hi = key.split('to'); ans = [float(lo), float(hi)]
         for im in q['imgs']: shutil.copy(f'{W}/img/{paper}/{im}', f'{dst}/{im}')
         text = re.sub(r'[ \t]+', ' ', q['text']).replace('$', '＄')  # PDF text has no maths markup: keep a literal dollar sign out of KaTeX
-        out.append(dict(id=f'pyq-cs-{year}-s{sset}-q{n:02d}', papers=['CS', 'DA'] if s['subject'] == 'ga' and False else ['CS'],
+        out.append(dict(id=f'pyq-{"da" if da else "cs"}-{year}-s{sset}-q{n:02d}', papers=['DA' if da else 'CS'],
                         subject=s['subject'], topic=s['topic'], type=t, marks=k['marks'], source='pyq', year=year, set=sset, qno=n,
                         q=text, imgs=[f'pyq/{paper}/{im}' for im in q['imgs']], **({'options': ['A', 'B', 'C', 'D']} if t != 'NAT' else {}),
-                        answer=ans, hints=s['hints'], sol='\n'.join(s['sol']).strip()))
+                        answer=ans, hints=s['hints'], sol='\n'.join(s['sol']).strip(),
+                        **({'label': q['label']} if q.get('label') else {}), **({} if official else {'keySource': 'worked'})))
     print(paper, len(sol), 'questions')
 with open(f'{ROOT}/www/data/questions-pyq.js', 'w', encoding='utf8') as fh:
     fh.write('/* Previous-year GATE CS questions with official answer keys. Question images are crops of the official papers.\n'

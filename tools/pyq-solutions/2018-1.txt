@@ -1,0 +1,347 @@
+## 1 | ga | Verbal Aptitude: homophones
+H: they're = they are; their = belonging to them; there = a place.
+H: "____ bringing ____ books from ____."
+S: **They're** (they are) bringing **their** (possessive) books from **there** (place) → **(B)**.
+
+## 2 | ga | Verbal Aptitude: contrast
+H: "…but typically ORGANIZED ones are more successful."
+H: You need the opposite of organized.
+S: The contrast with "organized" asks for an aimless, wandering investigation → **meandering (A)**.
+
+## 3 | ga | Quantitative Aptitude: mensuration
+H: Square area d → side √d, diagonal √(2d).
+H: The diagonal is the circle's diameter.
+S: Radius $= \frac{\sqrt{2d}}{2}$, area $= \pi\cdot\frac{2d}{4} = \frac{\pi d}{2}$ → **(D)**.
+
+## 4 | ga | Quantitative Aptitude: LCM
+H: The number is LCM(20, 42, 76)·k + 7.
+H: Factorise: 20 = 2²·5, 42 = 2·3·7, 76 = 2²·19.
+S: LCM $= 2^2\cdot3\cdot5\cdot7\cdot19 = 7980$; smallest number $= 7980 + 7 = \mathbf{7987}$ → **(C)**.
+
+## 5 | ga | Quantitative Aptitude: number series
+H: Divide each term by the previous one.
+H: ×6, ×5, ×4, ×3, ×2, …
+S: Multipliers 6, 5, 4, 3, 2, then ×1 → 1440, then ×0 → 0 ✓ → **1440 (B)**.
+
+## 6 | ga | Quantitative Aptitude: arithmetic
+H: (8/9)·750 = 2000/3 and (2/3)·1000 = 2000/3.
+H: Both groups give the same amount per eligible person.
+S: Total $= \frac{2000}{3}(m + w) = \frac{2000}{3}\times300 = \mathbf{2{,}00{,}000}$ → **(B)**.
+
+## 7 | ga | Quantitative Aptitude: exponents
+H: p^{−x} = 1/q ⇒ pˣ = q; similarly q^y = r, r^z = p.
+H: Chain the powers: p^{xyz}.
+S: $p^{xyz} = (p^x)^{yz} = q^{yz} = r^z = p \Rightarrow xyz = 1$ → **(C)**.
+
+## 8 | ga | Quantitative Aptitude: percentages
+H: Take 100 invited guests: 60 men, 40 women.
+H: 80 attended, including all 40 women.
+S: Men attending $= 80 - 40 = 40$ → men : women $= 40 : 40 = 1 : 1$ → **(B)**.
+
+## 9 | ga | Spatial Aptitude: angles in a figure
+H: Use the angle sum of quadrilateral ABCD and exterior angles of triangles EDC and BFC.
+H: ∠DCE = ∠BCF (vertically opposite) = 180° − ∠BCD.
+S: Exterior angles: $\angle ADC = \angle DEC + \angle DCE$ and $\angle ABC = \angle BFC + \angle BCF$.
+So $\angle DEC + \angle BFC = \angle ADC + \angle ABC - 2(180^\circ - \angle BCD)$.
+Quadrilateral: $\angle ADC + \angle ABC = 360^\circ - \angle BAD - \angle BCD$.
+⇒ $\angle DEC + \angle BFC = \angle BCD - \angle BAD$ → **(A)**.
+
+## 10 | ga | Quantitative Aptitude: binomial mode
+H: P(green) = 4/6 = 2/3, 7 rolls.
+H: The most likely count is ⌊(n+1)p⌋.
+S: $\lfloor 8\times\frac23\rfloor = 5$ greens. Check: $P(5)/P(4) = \frac{3}{5}\cdot2 = 1.2 > 1$ and $P(6)/P(5) = \frac{2}{6}\cdot2 < 1$ → five green, two red → **(C)**.
+
+## 11 | em | Generating functions
+H: Σ xⁿ = 1/(1−x) and Σ n xⁿ = x/(1−x)².
+H: aₙ = 2n + 3.
+S: $\sum(2n+3)x^n = \frac{2x}{(1-x)^2} + \frac{3}{1-x} = \frac{2x + 3(1-x)}{(1-x)^2} = \frac{3 - x}{(1-x)^2}$ → **(D)**.
+
+## 12 | pds | C: structs and pointer casts
+H: The struct holds three chars x = '1', y = '0', z = 'a' + 2 = 'c'.
+H: (char*)q + 1 points to y; + 2 points to z.
+S: %c prints the characters themselves: **0, c** → **(A)**.
+
+## 13 | pds | Queues with singly linked lists
+H: Insertion at the head is O(1).
+H: Deleting the tail needs the node before it — no back pointers.
+S: Enqueue at head: θ(1). Dequeue at tail: walk from head to find the new tail: θ(n) → **(B)**.
+
+## 14 | dl | XOR and XNOR identities
+H: P ⊕ P̄ = 1 and P ⊙ P̄ = 0.
+H: 1 ⊕ Q = Q̄; 0 ⊙ Q̄ = (0 ⊕ Q̄)' = Q.
+S: (A), (B), (C) are standard identities. (D): LHS $= 1\oplus Q = \bar Q$, RHS $= 0\odot\bar Q = Q$ → not equal → **(D)**.
+
+## 15 | coa | RISC design
+H: RISC: load/store, simple fixed-size instructions, fast hardwired control.
+H: All three listed features are typical.
+S: Register-to-register operations, fixed-length format and hardwired control are all RISC features → **(D)**.
+
+## 16 | toc | NFA to DFA
+H: The subset construction gives at most 2ⁿ states.
+H: Minimisation can only reduce this.
+S: $k \le 2^n$ always; the other bounds can fail (e.g. the minimal DFA can have only 1 state) → **(D)**.
+
+## 17 | toc | Recursively enumerable languages
+H: Run two recognisers in parallel and accept if both accept.
+H: RE is not closed under complement.
+S: (B) ✓ intersection. (A) ✗ (complement of HALT is not RE). (C) ✗ (HALT is RE but not recursive). (D) ✗ (there are countably many TMs) → **(B)**.
+
+## 18 | cd | Compiler phases
+H: Type checking is part of semantic analysis.
+H: Semantic analysis works on the parse tree.
+S: Type checking happens AFTER parsing, so (B) is FALSE. The rest are true → **(B)**.
+
+## 19 | coa | Interrupt handling sequence
+H: The current instruction always completes first.
+H: Save state → jump to ISR → run → restore.
+S: Q (finish instruction) → P (push status) → T (load ISR address) → R (run ISR) → S (pop status) → **QPTRS (A)**.
+
+## 20 | os | Demand paging: effective access time
+H: X = (1 − p)M + pD.
+H: Solve for p.
+S: $X = M + p(D - M) \Rightarrow p = \frac{X - M}{D - M}$ → **(B)**.
+
+## 21 | db | ER model: cardinality
+H: Many-to-one from E1 to E2: each E1 entity relates to at most one E2 entity.
+H: Total participation of E1: at least one.
+S: Each E1 entity is associated with exactly one E2 entity. E2 entities have several E1 partners (|E1| > |E2|) → **(A)**.
+
+## 22 | db | SQL joins
+H: A full outer join keeps all matched rows plus unmatched rows of both sides.
+H: Inner ⊆ left ⊆ full and inner ⊆ right ⊆ full.
+S: The full outer join (Query 4) contains the outputs of the other three → **(D)**.
+
+## 23 | cn | Header field sizes
+H: Port numbers are 16 bits; MAC addresses are 48 bits.
+H: IPv6 Next Header is 8 bits; the TCP sequence number is 32 bits.
+S: P–IV (16), Q–I (48), R–II (8), S–III (32) → **(C)**.
+
+## 24 | cn | TCP slow start
+H: cwnd increases by 1 MSS per ACK.
+H: A window's worth of ACKs arrives per RTT.
+S: +1 MSS per ACK ⇒ cwnd doubles every RTT. Only (iv) is true → **(C)**.
+
+## 25 | em | Probability: geometric trials
+H: P(tie) = 6/36 = 1/6.
+H: Win on the 3rd trial = tie, tie, no tie.
+S: $\left(\frac16\right)^2\cdot\frac56 = \frac{5}{216} \approx \mathbf{0.023}$.
+
+## 26 | em | Calculus: integration by substitution
+H: Let u = x², du = 2x dx.
+H: ∫ x cos(x²) dx = sin(x²)/2.
+S: $\int_0^{\pi/4} x\cos(x^2)\,dx = \frac{\sin(\pi^2/16)}{2}$. With π = 3.14: $\pi^2/16 = 0.6162$ rad, $\sin = 0.578$ → **≈ 0.289**.
+
+## 27 | em | Eigenvalues of a rank-one matrix
+H: A = uvᵀ has rank 1.
+H: A u = u (vᵀu), so vᵀu is an eigenvalue.
+S: Non-zero eigenvalue $= v^Tu = 1\cdot1 + 1\cdot2 = 3$; the other eigenvalue is 0 → largest = **3**.
+
+## 28 | em | Graph colouring
+H: Look for a triangle: a, b, c are mutually adjacent.
+H: Then try to colour with 3 colours.
+S: Edges: a–b, a–c, a–e, b–c, b–d, b–f, c–d, c–e, d–f, e–f. The triangle a, b, c forces χ ≥ 3.
+3-colouring: c = 1, a = 2, b = 3, e = 3 (neighbours a, c), d = 2 (neighbours b, c), f = 1 (neighbours b, d, e) ✓ → χ = **3**.
+
+## 29 | em | Group theory: Lagrange
+H: The order of a subgroup divides the group order.
+H: The largest proper divisor of 84 is 42.
+S: A proper subgroup has order dividing 84 and less than 84 → at most 42, achieved e.g. in $\mathbb Z_{84}$ (the even residues) → **42**.
+
+## 30 | algo | Rebuilding a tree from traversals
+H: The last postorder element is the root (1).
+H: Split the inorder around the root and recurse.
+S: Root 1: left inorder 8,6,9,4,7,2,5 and right 3. Left root (last in its postorder) = 2: left 8,6,9,4,7, right 5. Next root 4: left 8,6,9 (root 6 with children 8, 9), right 7.
+Longest path 1 → 2 → 4 → 6 → 8 → height **4**.
+
+## 31 | pds | Recursion: counting calls
+H: b goes 81 → 27 → 9 → 3.
+H: The counter increments once per call.
+S: Calls with b = 81, 27, 9, 3 (stops at 3) → counter = **4**.
+
+## 32 | dl | Sequential circuits: state diagram
+H: State (Q₁, Q₂); next state = (in, Q₁).
+H: A self-loop needs (in, Q₁) = (Q₁, Q₂).
+S: Self-loop ⇔ Q₁ = Q₂ and in = Q₁: states 00 (in = 0) and 11 (in = 1) → **2**.
+
+## 33 | coa | DRAM refresh
+H: All chips refresh in parallel; each must refresh 2¹⁴ rows per 2 ms.
+H: Refresh time per period = 2¹⁴ × 50 ns.
+S: $2^{14}\times50$ ns $= 0.8192$ ms of every 2 ms. Available $= 1 - \frac{0.8192}{2} = 59.04\%$ → **59**.
+
+## 34 | os | Deadlock-free resource count
+H: Worst case: every process holds K − 1 and wants one more.
+H: Need 3(K − 1) + 1 ≤ 4.
+S: $3(K-1) + 1 \le 4 \Rightarrow K \le 2$ → **2**.
+
+## 35 | cn | TCP sequence-number wraparound
+H: The sequence space is 2³² bytes.
+H: At 1 Gbps = 1.25 × 10⁸ bytes/s.
+S: $\frac{2^{32}}{1.25\times10^8} = 34.36$ s → **34**.
+
+## 36 | em | Eigenvectors and diagonalisability
+H: A 2×2 matrix with only one eigenvector direction is defective.
+H: Two distinct eigenvalues would give two independent eigenvectors.
+S: Only one independent eigenvector ⇒ the eigenvalue is repeated (II) and P is not diagonalisable (III). Invertibility depends on whether that eigenvalue is 0 — not determined → **II and III (D)**.
+
+## 37 | em | Countable sets
+H: N → {0,1} functions ↔ subsets of N (uncountable).
+H: {0,1} → N functions ↔ pairs of naturals.
+S: P (rationals) countable; Q ≅ N × N countable; R uncountable (Cantor); S (finite subsets) countable → **P, Q, S (D)**.
+
+## 38 | em | First-order logic: ∃*∀* sentences
+H: Fix witnesses s, t, u from the 7-element model.
+H: With no function symbols, restricting to a subset keeps every universal statement true.
+S: Take the substructure on the (at most 3) witnesses. ψ is quantifier-free and the ∀ part holds for all elements of the big model, hence for those in the subset. So φ has a model of size ≤ 3 → **(A)**.
+
+## 39 | pds | C: pass by value vs pointer to pointer
+H: fun1 swaps its own copies of the pointers.
+H: fun2 swaps through the addresses of str1, str2.
+S: After fun1: "Hi Bye" (no change). After fun2: "Bye Hi" → **Hi Bye Bye Hi (A)**.
+
+## 40 | algo | DFS and BFS trees
+H: In an undirected DFS, every non-tree edge joins an ancestor and a descendant.
+H: BFS edges can join vertices on the same level.
+S: (I) ✓ no cross edges in undirected DFS. (II) ✗ — e.g. a triangle: two children of the root at the same depth are adjacent (|i − j| = 0) → **I only (A)**.
+
+## 41 | algo | Matrix-chain multiplication
+H: F4 is 16×1: a tiny inner dimension 1 is valuable.
+H: Compute the DP; the optimum is ((F1(F2(F3F4)))F5).
+S: Optimal cost: $F_3F_4$: 3·16·1 = 48; $F_2(\cdot)$: 25·3·1 = 75; $F_1(\cdot)$: 2·25·1 = 50; $(\cdot)F_5$: 2·1·1000 = 2000 → total 2173.
+Only $F_3F_4$ is an explicitly computed pair → **(C)**.
+
+## 42 | algo | Loops: logarithms
+H: The first loop computes j = log₂ n = 40.
+H: The second loop counts halvings of 40 until j ≤ 1.
+S: j: 40 → 20 → 10 → 5 → 2 → 1, so sum increments 5 times → **5 (B)**.
+
+## 43 | dl | Fixed-point representation
+H: 3 fractional bits → multiples of 1/8 = 0.125; 5 integer bits → up to 31.875.
+H: Check each number.
+S: 31.5 ✓, 0.875 = 7/8 ✓, 12.1 ✗ (0.1 is not a multiple of 1/8), 3.001 ✗ → **only (iii) and (iv) (C)**.
+
+## 44 | coa | Cache tag length
+H: Block = 2^{M+W} bytes; lines = 2^{N−M−W}; sets = lines / K.
+H: Tag = P − set bits − offset bits.
+S: Set bits $= N - M - W - \log_2K$, offset $= M + W$.
+Tag $= P - (N - M - W - \log_2K) - (M + W) = P - N + \log_2K$ → **(B)**.
+
+## 45 | toc | Context-free languages
+H: One stack can check one linear balance or two nested/sequential pairs.
+H: Three-way equalities and products are beyond a PDA.
+S: I (m + p = n + q) ✓ counter. II (m = n, p = q): two separate pairs ✓. III (m = n = p) ✗. IV (mn = p + q) ✗ → **I and II (B)**.
+
+## 46 | toc | Decidability
+H: Rice's theorem covers "is L(M) regular?".
+H: An NFA's language is regular, and regular ⊆ DCFL.
+S: I undecidable (membership for type-0 grammars). II undecidable (Rice). III undecidable (equivalence of grammars, even CFGs). IV decidable (always YES) → **(D)**.
+
+## 47 | cd | Lexical analysis: longest match
+H: At each position try all three patterns and take the longest match.
+H: T3 = c?(b|a)*c can swallow "bbaa" and then c.
+S: From "bbaacabc": T1 → "bba" (3), T2 → "bb" (2), T3 → "bbaac" (5) → T3.
+Rest "abc": T1 → "a" (1), T2 → "ab" (2), T3 → "abc" (3) → T3.
+Output **T3 T3 (D)**.
+
+## 48 | cd | Precedence and associativity from a parse tree
+H: Operators lower in the tree bind tighter.
+H: Look at how b＄c＄d and e#f are grouped.
+S: ＄ nodes sit below # nodes → ＄ has higher precedence. (b＄c)＄d → ＄ is left-associative. a#((…)#(e#f)) nests to the right → # is right-associative → **(A)**.
+
+## 49 | os | Banker's algorithm
+H: Need = Max − Allocation.
+H: Available = (3, 3, 0); find a safe order.
+S: Need: P0 (3,3,0), P1 (1,0,2), P2 (0,3,0), P3 (3,4,1).
+P0 runs → avail (4,3,1); P2 → (5,3,4); P1 → (6,4,6); P3 → done. Safe sequence P0, P2, P1, P3 → **safe (A)**.
+
+## 50 | os | Producer–consumer with semaphores
+H: Here "full" counts free slots (initially N) and "empty" counts filled slots (initially 0).
+H: The producer waits for a free slot and signals a filled one.
+S: Producer: wait(full), …, signal(empty). Consumer: wait(empty), …, signal(full) → P = full, Q = empty, R = empty, S = full → **(C)**.
+
+## 51 | db | Joins with foreign keys
+H: Every r.B matches some s.B (foreign key, no nulls), so r LOJ s = r ⋈ s.
+H: Which option keeps r-tuples with B ≥ 5?
+S: (A), (B), (D) all give exactly the r ⋈ s tuples with B < 5.
+(C) r LOJ σ_{B<5}(s) also keeps r-tuples with B ≥ 5, padded with nulls → NOT equivalent → **(C)**.
+
+## 52 | db | 3NF vs BCNF
+H: 3NF allows X → A when A is prime; BCNF needs X to be a superkey.
+H: Check Schema II: email → rollno.
+S: II: keys {rollno, courseid} and {email, courseid}. email → rollno: email is not a superkey (BCNF ✗) but rollno is prime (3NF ✓).
+I is not even 1NF (set-valued), III has a transitive dependency, IV a partial dependency → **(B)**.
+
+## 53 | em | Graph of permutations
+H: Each vertex has one neighbour per adjacent pair: 99.
+H: Adjacent swaps generate all permutations (bubble sort).
+S: y = 99; the graph is connected, so z = 1 → $99 + 10 = \mathbf{109}$.
+
+## 54 | em | Bayes' theorem
+H: P(H_D) = Σ P(H_D | G-state) · P(G-state).
+H: Then P(H_G | H_D) = P(H_D | H_G) P(H_G) / P(H_D).
+S: $P(H_D) = 0.2(0.40) + 0.5(0.10) + 0.3(0.01) = 0.133$.
+$P(H_G|H_D) = \frac{0.08}{0.133} = \mathbf{0.60}$.
+
+## 55 | algo | Recursion: counting prints
+H: For a fixed y, x halves from 1024 to 1: 10 prints.
+H: y goes from 1024 down to 2, then stops.
+S: For each y = 1024, …, 2 (1023 values), 10 stars → $1023\times10 = \mathbf{10230}$.
+
+## 56 | algo | Counting heaps
+H: The root is 1; the two subtrees have 3 nodes each.
+H: Choose which 3 of the remaining 6 values go left.
+S: $\binom63 = 20$; each 3-node subtree has 2 valid heaps (smallest at its root, the other two in either order).
+$20\times2\times2 = \mathbf{80}$.
+
+## 57 | algo | Counting MSTs
+H: Weights 1 and 3 at the top vertex are always taken; the left vertex has two weight-4 options.
+H: Choose x to create a tie for the right vertex.
+S: The left vertex connects with either of its two weight-4 edges (2 ways). The right vertex connects with weight 5 or x; setting x = 5 makes both optimal (2 ways).
+Maximum number of MSTs = $2\times2 = \mathbf{4}$.
+
+## 58 | algo | Greedy vs optimal knapsack
+H: Ratios: item 4 = 12, item 1 = 6, item 3 = 5, item 2 = 4.
+H: Greedy by ratio vs best subset within 11 kg.
+S: Greedy: item 4 (2 kg) → item 1 (10 kg) doesn't fit → item 3 (6 kg total) → item 2 doesn't fit → 24 + 20 = 44.
+Optimal: item 1 alone = 60 (others: 4 + 2 = 52, 3 + 2 = 48).
+$60 - 44 = \mathbf{16}$.
+
+## 59 | dl | Essential prime implicants
+H: Use don't cares to make the groups larger.
+H: Find the minterms that only one prime implicant covers.
+S: Q̄S̄ (0, 2, 8, 10) is the only prime covering 0 → essential. P̄QS (5, 7) is the only one covering 5 → essential. PQ̄ (8, 9, 10, 11) is the only one covering 9 → essential.
+All minterms are then covered → **3**.
+
+## 60 | coa | Pipelines with multi-cycle stages
+H: PO is the bottleneck; instructions pass through it one after another.
+H: Add the cycles before PO for the first instruction and WB after the last.
+S: PO cycles $= 40\times3 + 35\times2 + 25\times1 = 215$.
+Total $= 3$ (IF, ID, OF of the first) $+ 215 + 1$ (WB of the last) $= \mathbf{219}$.
+
+## 61 | coa | Expanding opcodes
+H: 16 integer registers → 4 bits; 64 FP registers → 6 bits.
+H: Spend the opcode space type by type.
+S: Type-1: 12 operand bits → 4-bit opcodes, 16 − 4 = 12 spare. Type-2 (12 bits): uses 8 → 4 spare.
+Type-3: 10 operand bits → 6-bit opcodes: 4 × 4 = 16, uses 14 → 2 spare.
+Type-4: 6 operand bits → 10-bit opcodes: 2 × 2⁴ = **32**.
+
+## 62 | toc | Powers of a language
+H: The automaton accepts ε and the odd-length strings of 0s.
+H: Concatenating two odd lengths gives any even length ≥ 2.
+S: L = {ε} ∪ 0(00)*. L² = L·L includes all odd and all even lengths → 0*. L³ = 0* = L² while L ≠ L².
+Smallest k with $L^k = L^{k+1}$ is **2**.
+
+## 63 | os | Disk scheduling: SSTF with power
+H: Start at cylinder 80, moving up; always go to the nearest request.
+H: Count the distance travelled and the direction reversals.
+S: 80 → 86 (6) → 72 (14, reverse) → 116 (44, reverse) → 134 (18) → 20 (114, reverse) → 16 (4).
+Distance = 200 cylinders → 2 × 20 = 40 mW; 3 reversals × 15 = 45 mW → total **85** mW.
+
+## 64 | cn | IP fragmentation offsets
+H: Data = 4500 − 20 = 4480 bytes (the TCP header is data for IP).
+H: Per fragment: 600 − 20 = 580 → round down to a multiple of 8 = 576.
+S: Offsets in 8-byte units: 0, 576/8 = 72, 1152/8 = **144** for the third fragment.
+
+## 65 | cn | Carrier sensing and propagation
+H: Q senses for 5 time units, from t = 0 to 5.
+H: Q avoids collision only if P's signal reaches Q within that window.
+S: P's signal arrives at Q at $d/10$. Need $d/10 \le 5$ ⇒ $d \le \mathbf{50}$ m.

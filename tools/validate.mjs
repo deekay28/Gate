@@ -17,7 +17,8 @@ for (const q of GM.questions) {
   if (!q.q) e('missing question text');
   if (!q.sol) e('missing solution');
   if (!Array.isArray(q.hints) || q.hints.length < 1) e('needs at least one hint');
-  if (q.type === 'MCQ') { if (q.options?.length !== 4 || !L.includes(q.answer)) e('MCQ needs 4 options and answer A-D'); }
+  if (q.answer === 'MTA') { if (q.type !== 'NAT' && q.options?.length !== 4) e('MTA MCQ needs 4 options'); }
+  else if (q.type === 'MCQ') { if (q.options?.length !== 4 || !L.includes(q.answer)) e('MCQ needs 4 options and answer A-D'); }
   else if (q.type === 'MSQ') { if (q.options?.length !== 4 || !Array.isArray(q.answer) || !q.answer.length || q.answer.some((a) => !L.includes(a))) e('MSQ needs 4 options and answer array'); }
   else if (q.type === 'NAT') { if (!Array.isArray(q.answer) || q.answer.length !== 2 || !(q.answer[0] <= q.answer[1])) e('NAT answer must be [low, high]'); }
   else e(`bad type ${q.type}`);
