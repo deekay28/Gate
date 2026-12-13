@@ -16,7 +16,7 @@
   });
   let S;
   try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { S = defaults(); }
-  const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { console.warn('could not save progress', e); } };
 
   /* ================= helpers ================= */
   const $ = (s, r = document) => r.querySelector(s);
@@ -35,6 +35,12 @@
   const fmtDur = (ms) => { const m = Math.round(ms / 60000); return m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${m % 60}m`; };
   const clock = (sec) => { sec = Math.max(0, Math.floor(sec)); const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); };
   const dayKey = (t) => { const d = new Date(t); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+  const ask = (msg, okText = 'OK') => new Promise((res) => {
+    const d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = `<div class="dlg" role="dialog" aria-modal="true"><p>${esc(msg)}</p><div class="row" style="justify-content:flex-end"><button class="btn" data-a="0">Cancel</button><button class="btn primary" data-a="1">${esc(okText)}</button></div></div>`;
+    d.addEventListener('click', (e) => { const a = e.target.dataset?.a; if (a != null || e.target === d) { d.remove(); res(a === '1'); } });
+    document.body.appendChild(d); d.querySelector('[data-a="1"]').focus();
+  });
   const toast = (msg) => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); };
   const icon = (name) => ({
     bulb: '<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.9V16h5v-.2c0-.8.4-1.5 1-1.9A6 6 0 0 0 12 3z"/></svg>',
@@ -333,7 +339,7 @@
       $('#clear').onclick = () => { delete T.resp[q.id]; save(); render(); };
       $('#mark').onclick = () => { T.resp[q.id] = draft; T.marked[q.id] = !T.marked[q.id]; goto(T.cur + 1); };
       $$('.palette button').forEach((b) => (b.onclick = () => goto(+b.dataset.i)));
-      $('#submit').onclick = () => { const n = qs.filter((x) => isCorrect(x, T.resp[x.id]) !== null).length; if (confirm(`Submit test? You have answered ${n} of ${qs.length}.`)) finish(); };
+      $('#submit').onclick = () => { const n = qs.filter((x) => isCorrect(x, T.resp[x.id]) !== null).length; ask(`Submit the test? You have answered ${n} of ${qs.length} questions.`, 'Submit').then((y) => y && finish()); };
 
       math();
     };
@@ -533,7 +539,7 @@
         <div class="row"><button class="btn" id="exp">Export backup</button><label class="btn">Import backup<input type="file" id="imp" accept="application/json" hidden></label><span class="spacer"></span><button class="btn danger" id="reset">Reset all</button></div></div>`;
     $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = 'gatementor-backup.json'; a.click(); };
     $('#imp').onchange = async (e) => { try { const d = JSON.parse(await e.target.files[0].text()); S = Object.assign(defaults(), d); save(); toast('Backup restored'); go(); } catch { toast('That file is not a valid backup'); } };
-    $('#reset').onclick = () => { if (confirm('Delete all your progress on this device?')) { S = defaults(); save(); go(); } };
+    $('#reset').onclick = async () => { if (await ask('Delete all your progress on this device? This cannot be undone.', 'Delete')) { S = defaults(); save(); go(); } };
   };
 
   /* ================= boot ================= */
