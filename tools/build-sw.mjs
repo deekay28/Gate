@@ -2,7 +2,7 @@
 import { readdirSync, statSync, writeFileSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 const files = [];
-const walk = (d) => { for (const f of readdirSync(d)) { const p = `${d}/${f}`; if (statSync(p).isDirectory()) walk(p); else if (f !== 'sw.js') files.push(p.slice(4)); } };
+const walk = (d) => { for (const f of readdirSync(d)) { const p = `${d}/${f}`; if (statSync(p).isDirectory()) walk(p); else if (f !== 'sw.js' && !p.startsWith('www/pyq/')) files.push(p.slice(4)); } };
 walk('www');
 files.sort();
 const hash = createHash('sha1'); for (const f of files) hash.update(readFileSync(`www/${f}`));
@@ -14,7 +14,11 @@ self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
-  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request)));
+  // precached app shell; question images (pyq/) are cached the first time they are viewed
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).then((res) => {
+    if (res.ok && new URL(e.request.url).pathname.includes('/pyq/')) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
+    return res;
+  })));
 });
 `);
 console.log(`sw.js written: ${files.length} files, cache ${version}`);
