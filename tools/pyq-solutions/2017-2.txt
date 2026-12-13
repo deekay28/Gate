@@ -1,0 +1,413 @@
+## 1 | ga | Verbal Aptitude: synonyms
+H: Three pairs mean nearly the same thing; find the pair of opposites.
+S: aversion/dislike, luminous/radiant and plunder/loot are synonyms. Yielding (giving way) and resistant are opposites → **(D)**.
+
+## 2 | ga | Verbal Aptitude: word order
+H: "enough" follows the adjective it modifies.
+S: The correct form is "bright enough to be seen" → **(B)**.
+
+## 3 | ga | Analytical Aptitude: arrangement
+H: Put the clues on a west → east line: Z is east of X and west of V; V is west of W; W is west of Y.
+S: The order from west to east is X, Z, V, W, Y. The middle building is **V** → **(A)**.
+
+## 4 | ga | Quantitative Aptitude: linear equations
+H: Let $m$ MCQs and $e$ essays: $m + e = 20$ and $3m + 11e = 100$.
+S: Substituting $m = 20 - e$: $60 + 8e = 100 \Rightarrow e = 5$, so $m$ = **15** → **(B)**.
+
+## 5 | ga | Quantitative Aptitude: probability
+H: Count same-colour pairs over all $\binom{10}{2} = 45$ pairs.
+S: Same-colour pairs: $\binom32 + \binom42 + \binom32 = 3 + 6 + 3 = 12$. Probability $= 12/45 = 4/15$ → **(D)**.
+
+## 6 | ga | Verbal Aptitude: tone
+H: Which word casts doubt on ideology being "more urgent"?
+S: "something **seemingly** more urgent" shows that the author does not really believe ideology matters more → **(B)**.
+
+## 7 | ga | Analytical Aptitude: mislabelled boxes
+H: Every label is wrong, so the box labelled "Apples and Oranges" holds only one kind.
+S: Take a fruit from the "Apples and Oranges" box. If it is an apple, that box is Apples. Then the box labelled "Oranges" cannot be Oranges (wrong label) or Apples (already found), so it is Mixed, and the "Apples" box is Oranges. A drawn orange works the same way → **(B)**.
+
+## 8 | ga | Quantitative Aptitude: number of digits
+H: $X \approx 4.7\times10^{29}$.
+S: $X^3 \approx 4.7^3\times10^{87} \approx 103.8\times10^{87} = 1.038\times10^{89}$. A number with leading power $10^{89}$ has **90 digits** → **(A)**.
+
+## 9 | ga | Quantitative Aptitude: roots of an equation
+H: Check $f(x) = e^x + 0.5x^2 - 2$ at −5, 0 and 5.
+H: $f'(x) = e^x + x$ vanishes only once (near $x = -0.57$), so $f$ has a single minimum.
+S: $f(-5) \approx 10.5 > 0$, $f(0) = -1 < 0$ and $f(5) > 0$. With a single minimum (which is negative), $f$ crosses zero exactly twice → **2 (C)**.
+
+## 10 | ga | Data Interpretation: contour maps
+H: Fast change in pressure = contour lines packed closely together.
+S: Around R, several contour lines (0.65, 0.7, …) crowd into a small area: the steepest pressure gradient → **R (C)**.
+
+## 11 | dl | Number Systems: hex to octal
+H: Go through binary: each hex digit is 4 bits, each octal digit is 3 bits.
+H: Regroup the 16 bits in threes starting from the right.
+S: BCA9 = 1011 1100 1010 1001.
+Regroup from the right: 1 | 011 | 110 | 010 | 101 | 001 = 1 3 6 2 5 1.
+So $X = (136251)_8$ → **(D)**.
+
+## 12 | pds | C Programming: storage and memory
+H: A static variable lives in the data section; `register` asks for a CPU register.
+H: `m = malloc(10); m = NULL;` loses the only pointer to the block.
+S: - (P) `static char var;` → data section → (ii)
+- (Q) the malloc'd block becomes unreachable → a memory leak → (iv)
+- (R) `char *ptr[10];` is an array of 10 pointers → a sequence of locations storing addresses → (i)
+- (S) `register int var1;` → request for a CPU register → (iii)
+
+**(A)**.
+
+## 13 | algo | Asymptotic Analysis: standard complexities
+H: Towers of Hanoi: $T(n) = 2T(n-1)+1$.
+H: Adding two $n\times n$ matrices touches each of the $n^2$ entries once.
+S: Hanoi $\Theta(2^n)$ (iii); binary search $\Theta(\log n)$ (iv); heap sort worst case $\Theta(n\log n)$ (ii); matrix addition $\Theta(n^2)$ (i) → **(C)**.
+
+## 14 | toc | Closure Properties: CFL and regular
+H: CFLs are closed under union and under intersection with a regular language.
+H: CFLs are NOT closed under complement or intersection.
+S: - I: union of CFLs is a CFL ✔.
+- II: complement is not guaranteed ✘.
+- III: $L_1 - R = L_1 \cap \overline{R}$, and $\overline{R}$ is regular, so it is a CFL ✔.
+- IV: intersection of two CFLs need not be a CFL (e.g. $a^nb^nc^m \cap a^mb^nc^n$) ✘.
+
+I and III only → **(B)**.
+
+## 15 | cd | Compiler Phases: inputs
+H: Each phase consumes the output of the previous phase.
+H: Lexer ← characters, parser ← tokens, semantic analyser ← syntax tree, code generator ← IR.
+S: (P) syntax tree → semantic analyzer (iii); (Q) character stream → lexical analyzer (iv); (R) intermediate representation → code generator (i); (S) token stream → syntax analyzer (ii) → **(C)**.
+
+## 16 | cd | Parsing: power of LR parsers
+H: Order of power: LR(0) < SLR < LALR < CLR.
+S: Canonical LR(1) is the most powerful. LALR is more powerful than SLR, so II and III are false. Only I → **(A)**.
+
+## 17 | os | Threads: shared state
+H: Each thread needs its own execution context.
+H: PC, registers and stack are per-thread.
+S: Threads of a process share code, data, heap and open files — the **address space**. Program counter, stack and registers are private to each thread. III only → **(B)**.
+
+## 18 | os | File Systems: allocation methods
+H: Contiguous allocation needs runs of free blocks → external fragmentation.
+H: Linked and indexed can use any free block.
+S: Linked and indexed allocation place each block anywhere, so there is no external fragmentation. Contiguous allocation suffers from it. II and III only → **(D)**.
+
+## 19 | cn | Routing: RIP and OSPF
+H: RIP is distance-vector and runs over UDP port 520.
+H: OSPF is link-state and runs directly over IP (protocol 89), not TCP.
+S: I ✔, II ✔, III ✘ (OSPF uses IP directly), IV ✔ → I, II and IV only → **(C)**.
+
+## 20 | em | Calculus: derivative and integral
+H: $f'(x) = R\frac{\pi}{2}\cos\frac{\pi x}{2}$.
+H: $\int_0^1 \sin\frac{\pi x}{2}\,dx = \frac{2}{\pi}$.
+S: $f'(\tfrac12) = R\frac{\pi}{2}\cdot\frac{\sqrt2}{2} = \sqrt2 \Rightarrow R = \frac{4}{\pi}$.
+$\int_0^1 f\,dx = \frac{2R}{\pi} + S$. Setting this equal to $\frac{2R}{\pi}$ gives $S = 0$.
+So $R = \frac4\pi,\ S = 0$ → **(C)**.
+
+## 21 | dl | Propositional Logic: translation
+H: "A only if B" means $A \to B$.
+H: "not pleasant" is $\neg r$; "raining and cold" is $p \wedge q$.
+S: "It is not raining and it is pleasant" = $\neg p \wedge r$.
+"It is not pleasant only if it is raining and cold" = $\neg r \to (p\wedge q)$.
+They are joined by "and": $(\neg p\wedge r)\wedge(\neg r\to(p\wedge q))$ → **(A)**.
+
+## 22 | coa | Floating Point: IEEE-754 single precision
+H: Split into sign (1) | exponent (8) | mantissa (23); bias 127.
+H: The exponent bits 01111100 = 124.
+S: Sign 0; exponent $124 - 127 = -3$; mantissa $1.1101101_2 = 1 + 0.5 + 0.25 + 0.0625 + 0.03125 + 0.0078125 = 1.8515625$.
+Value $= 1.8515625 \times 2^{-3} \approx 0.231$. Among the options the closest is $2.27\times10^{-1}$ → **(C)**.
+
+## 23 | pds | Queues: circular linked list
+H: Enqueue at REAR, dequeue at FRONT.
+H: Which link lets you reach the front again from the rear?
+S: In a circular singly linked queue the rear node's `next` points to the front node. Enqueue (link after rear) and dequeue (advance front, fix rear→next) are both $O(1)$. Front's `next` is the second node, not the rear. Only II → **(B)**.
+
+## 24 | pds | C Programming: pointers
+H: `ptr` points to the parameter `x`.
+H: `y` copies `*ptr` BEFORE `*ptr` is changed.
+S: x = 0; ptr = &x; y = *ptr = 0; *ptr = 1 makes x = 1. It prints **1,0** → **(C)**.
+
+## 25 | algo | Graph Traversal: BFS order
+H: Edges: M–N, M–R, M–Q, N–Q, N–O, O–Q, O–P, P–Q.
+H: In BFS, all neighbours of a vertex are enqueued together, before the next level.
+S: Check (D) POQNMR. P's neighbours are O and Q → P, O, Q. O adds N (its new neighbour); Q adds M (N already queued) → N, M. M adds R. The order POQNMR is valid ✔.
+(A) fails: after M, its neighbours N, Q, R must come next, but O appears before Q and R. (B) and (C) also break the level order. → **(D)**.
+
+## 26 | toc | Grammars: language of a CFG
+H: X generates $a^k$ with $k \ge 1$.
+H: Y generates $a^n b^n$ with $n \ge 0$.
+S: $XY$ gives $a^{k}a^{n}b^{n} = a^{k+n}b^n$ with $k\ge1,\ n\ge0$.
+Writing $m = k+n$: $m > n$ and $n \ge 0$. So $\{a^mb^n \mid m>n,\ n\ge0\}$ → **(C)**.
+
+## 27 | db | ER to Relational: merging a relationship
+H: R can be stored inside A's table only if each A-entity relates to at most ONE B-entity.
+H: Total participation means no A row would need a NULL in the merged columns.
+S: When R is many-to-one from A to B, each A tuple has a single B partner, so B's key goes into A as a foreign key. If A's participation is total, every A has a partner, so the merged table needs no NULLs. → **(C)**.
+
+## 28 | cn | Sockets: connected UDP
+H: `connect` on a UDP socket fixes a single default peer.
+H: Calling `connect` again may change (or dissolve) that association.
+S: I ✘: a connected UDP socket exchanges datagrams with only the one connected peer.
+II ✔: unlike TCP, `connect` can be called again on a UDP socket to set a new peer.
+II only → **(B)**.
+
+## 29 | db | Referential Integrity: cascading deletes
+H: Which T2 rows refer to P = 3? Look at S = 3.
+H: The T2 → T1 constraint is ON DELETE SET NULL, so it changes rows instead of deleting them.
+S: Deleting $\langle 3,8\rangle$ from T1 affects T2's row $(8,3)$, whose S becomes NULL. No T2 row is deleted, so the cascade from T2 back to T1 never fires. Additional T1 deletions = **0**.
+
+## 30 | cn | IPv4: record-route option
+H: The IPv4 header allows at most 40 bytes of options.
+H: The RR option uses 3 bytes for type, length and pointer; each address is 4 bytes.
+S: $\lfloor (40-3)/4 \rfloor = \lfloor 37/4\rfloor =$ **9** addresses.
+
+## 31 | dl | Lattices: lub and glb
+H: Check every pair of elements for a least upper bound and a greatest lower bound.
+H: Incomparable pairs: (b, d) and (c, d).
+S: The order is a < b < c < e and a < d < e.
+lub(b,d) = e, glb(b,d) = a; lub(c,d) = e, glb(c,d) = a. Comparable pairs trivially have both.
+It is already a lattice, so **0** pairs need to be added.
+
+## 32 | em | Linear Algebra: rank
+H: Add entry by entry first.
+H: Look for a row that is a combination of the other two.
+S: $P+Q = \begin{bmatrix}0&-1&-2\\8&9&10\\8&8&8\end{bmatrix}$.
+Row2 = Row3 − Row1, so the rows are dependent. Rows 1 and 3 are independent. Rank = **2**.
+
+## 33 | dl | Graph Theory: handshaking lemma
+H: The sum of the degrees equals twice the number of edges.
+H: Every degree is at least 3.
+S: $3n \le \sum \deg = 2\cdot25 = 50 \Rightarrow n \le 16.67$, so $n \le 16$.
+A 3-regular graph on 16 vertices has 24 edges; add one more edge and every degree is still ≥ 3. Maximum $n$ = **16**.
+
+## 34 | dl | Number Systems: unknown base
+H: The sum of the roots is the negated middle coefficient; the product is the constant.
+H: Read "13" and "36" in base $b$.
+S: The roots are 5 and 6, so the sum is 11 and the product is 30.
+$(13)_b = b + 3 = 11 \Rightarrow b = 8$, and $(36)_b = 3b + 6 = 30 \Rightarrow b = 8$. Both agree: $b$ = **8**.
+
+## 35 | toc | DFA Minimisation: counting states
+H: The DFA must count the first two symbols, then demand an 'a' in position 3.
+H: After that 'a', it needs at least 3 more symbols.
+S: States:
+- $q_0, q_1, q_2$ — read 0, 1, 2 symbols;
+- a dead state — 3rd symbol was b;
+- $p_0, p_1, p_2$ — read the 'a', then 0, 1, 2 more symbols;
+- $p_3$ — 3 or more symbols after the 'a' (accepting, loops on a, b).
+
+All of these are distinguishable: 3 + 1 + 4 = **8**.
+
+## 36 | em | Probability: conditional
+H: $P(P\cap Q) = P(P)\,P(Q\mid P)$.
+H: $P(P^c \mid Q^c) = \dfrac{1 - P(P\cup Q)}{1 - P(Q)}$.
+S: $P(P\cap Q) = \frac14\cdot\frac13 = \frac1{12}$; $P(Q) = \frac{1/12}{1/2} = \frac16$.
+$P(P\cup Q) = \frac14 + \frac16 - \frac1{12} = \frac13$.
+$P(P^c\mid Q^c) = \dfrac{2/3}{5/6} = \dfrac45$ → **(A)**.
+
+## 37 | dl | Boolean Algebra: identities
+H: Simplify each left side; $x\bar x = 0$ kills terms quickly.
+H: In (C), $w\bar x\cdot x\bar z = 0$.
+S: (C): $w\bar x(y + x\bar z) = w\bar x y$. So the left side is $(w\bar x y + \bar w\bar x)y = \bar x y(w + \bar w) = \bar x y$, not $x\bar y$ ✘.
+The others hold:
+- (A) $wx + wy + x + xy = x + wy$;
+- (B) by De Morgan, $\bar w + x + \bar y z + \bar w\bar x = \bar w + x + \bar y z$;
+- (D) multiplying out gives $wxy + wyz$.
+
+Incorrect one → **(C)**.
+
+## 38 | dl | K-Maps: minimal POS
+H: For POS, group the 0-cells (maxterms) with the don't-cares.
+H: The 0-cells are 4, 9, 12, 13, 14; the don't-cares are 5, 6, 11, 15.
+S: - $x=1, z=0$ covers cells 4, 6, 12, 14 → the factor $(\bar x + z)$. Cells 4, 12, 14 are zeros and 6 is a don't-care.
+- $w=1, z=1$ covers cells 9, 11, 13, 15 → the factor $(\bar w + \bar z)$. Cells 9, 13 are zeros; 11, 15 are don't-cares.
+
+Together they cover every zero: $f = (\bar w + \bar z)(\bar x + z)$ → **(A)**.
+
+## 39 | coa | Cache: two-level AMAT
+H: AMAT $= t_1 + m_1(t_2 + m_2\cdot t_{mem})$.
+H: Put $m_1 = 2m_2$ and solve the quadratic.
+S: $2 = 1 + 2m_2(8 + 18m_2) \Rightarrow 36m_2^2 + 16m_2 - 1 = 0$.
+$m_2 = \frac{-16 + \sqrt{256 + 144}}{72} = \frac{4}{72} \approx 0.056$, so $m_1 \approx 0.111$ → **(A)**.
+
+## 40 | algo | Recurrences: square-root recursion
+H: Substitute $n = 2^m$, so $\sqrt n = 2^{m/2}$.
+H: $S(m) = 2S(m/2) + 1$ is a master-theorem case.
+S: Let $S(m) = T(2^m)$. Then $S(m) = 2S(m/2) + 1 = \Theta(m)$.
+Since $m = \log n$, $T(n) = \Theta(\log n)$ → **(B)**.
+
+## 41 | em | Probability: generating functions
+H: $E[Y] = g_Y'(1)$.
+H: $(1-\beta+\beta z)^N$ is the generating function of Binomial$(N,\beta)$.
+S: $g'(z) = N\beta(1-\beta+\beta z)^{N-1}$, so $g'(1) = N\beta\cdot1 = N\beta$ → **(B)**.
+
+## 42 | cd | Grammars: removing left recursion
+H: $A \to A\alpha \mid \beta$ becomes $A \to \beta A'$, $A' \to \alpha A' \mid \epsilon$.
+H: Apply this to both E and T, and keep F unchanged.
+S: E → TX, X → −TX | ε. T → FY, Y → +FY | ε. F → (E) | id.
+That is option (C). (A) is still left-recursive; (B) leaves T left-recursive; (D) changes the language → **(C)**.
+
+## 43 | os | Deadlock: Banker's safety check
+H: Available = 9 − (3 + 1 + 3) = 2.
+H: Need: P1 4, P2 5, P3 2.
+S: P3 (needs 2) runs → available 5. P1 (needs 4) runs → available 8. P2 (needs 5) runs.
+The safe sequence ⟨P3, P1, P2⟩ exists, so the state is safe and not deadlocked → **(B)**.
+
+## 44 | cn | Error Correction: Hamming distance
+H: Find the distance between every pair of codewords (the weight of their XOR).
+H: A code with minimum distance $d$ corrects $\lfloor (d-1)/2\rfloor$ errors.
+S: Pairwise distances: 3, 3, 4 (from 00000); 01011⊕10101 = 11110 → 4; 01011⊕11110 = 10101 → 3; 10101⊕11110 = 01011 → 3.
+$p = 3$ and $q = \lfloor 2/2\rfloor = 1$ → **(A)**.
+
+## 45 | cn | Delays: transmission and propagation
+H: Transmission delay = size / bandwidth.
+H: Propagation delay = distance / speed.
+S: $p = \frac{50000\times8}{10^6}$ s = 0.4 s = 400 ms.
+$q = \frac{10^7}{2\times10^8}$ s = 0.05 s = 50 ms → **(D)**.
+
+## 46 | pds | BST: traversals
+H: In preorder the first key is the root; smaller keys form the left subtree.
+H: Rebuild the tree recursively, then read it left–right–root.
+S: The root is 12. Left subtree (preorder 8,6,2,7,9,10): 8 with left child 6 (children 2, 7) and right child 9 (right child 10). Right subtree (16,15,19,17,20): 16 with left child 15 and right child 19 (children 17, 20).
+Postorder: 2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12 → **(B)**.
+
+## 47 | pds | Loop Invariants: division by subtraction
+H: The invariant $x = y\cdot q + r$ must hold before the loop starts.
+H: The loop terminates only if each pass makes progress, i.e. $y > 0$.
+S: With $q = 0$ and $r = x$, the invariant $x = y\cdot0 + x$ holds initially. Each iteration keeps it ($r-y$ and $q+1$). $y > 0$ guarantees that r decreases, so the loop terminates. (A) and (D) don't establish the invariant; (B) doesn't fix $q$ → **(C)**.
+
+## 48 | algo | Asymptotic Analysis: harmonic loops
+H: For a fixed $i$, the inner loop runs about $n/i$ times.
+H: $\sum_{i=1}^{n} \frac{n}{i} = n H_n$.
+S: Total work $\approx n\left(1 + \frac12 + \dots + \frac1n\right) = \Theta(n\log n)$ → **(C)**.
+
+## 49 | toc | ε-NFA: extended transition function
+H: Take the ε-closure after every symbol, starting with the closure of $q_2$.
+H: $q_0 \xrightarrow{\epsilon} q_2$, $q_1 \xrightarrow{\epsilon} q_2$, $q_2 \xrightarrow{\epsilon} q_0$.
+S: Start: closure$(q_2) = \{q_0, q_2\}$.
+- On a: $\{q_1\}$ → closure $\{q_0, q_1, q_2\}$.
+- On b: $\{q_0, q_3\}$ → closure $\{q_0, q_2, q_3\}$.
+- On a: $\{q_1\}$ → closure $\{q_0, q_1, q_2\}$.
+
+→ **(C)**.
+
+## 50 | toc | Language Classes: classification
+H: $a^p$ with $p$ prime is not even context-free (pumping lemma).
+H: $a^nb^mc^{2m}$ needs only one stack comparison.
+S: - I ✘: $L_1$ is not context-free.
+- II ✘: $L_2$ is context-free (push for b, pop twice per c).
+- III ✔: $L_3$ needs two equalities, so it is not context-free, but it is decidable.
+- IV ✔: $a^nb^n$ is a DCFL.
+
+III and IV only → **(D)**.
+
+## 51 | toc | Decidability: standard problems
+H: Membership and emptiness for regular languages and CFGs are decidable.
+H: "Is $L(G) = \Sigma^*$?" for CFGs, and TM membership, are undecidable.
+S: - I: decidable (run the DFA).
+- II: decidable (check whether S derives any terminal string).
+- III: undecidable (universality of CFGs).
+- IV: undecidable (the halting problem in disguise).
+
+III and IV only → **(D)**.
+
+## 52 | dl | Sequential Circuits: T flip-flop design
+H: A T flip-flop toggles when $T = 1$, so $T = Q \oplus Q^+$.
+H: Build the T column for each bit, then simplify.
+S: - $T_1 = Q_1\oplus Q_1^+$: rows 00→0, 01→1, 10→0, 11→0, so $T_1 = \bar Q_1 Q_0$.
+- $T_0 = Q_0\oplus Q_0^+$: rows 00→1, 01→1, 10→1, 11→0, so $T_0 = \overline{Q_1Q_0} = \bar Q_1 + \bar Q_0$.
+
+→ **(B)**.
+
+## 53 | pds | C Programming: cocktail sort trace
+H: The forward loop pushes smaller values right; the backward loop pulls larger values left.
+H: The loop stops after a pass with no swaps: the array ends up sorted in descending order.
+S: Pass 1 forward: 3,5,1,4,6,2 → 5,3,4,6,2,1. Backward: → 6,5,3,4,2,1.
+Pass 2 forward swaps 3 and 4 → 6,5,4,3,2,1. Backward makes no swaps.
+Pass 3 makes no swaps, so the loop ends. The array is 6,5,4,3,2,1 and array[3] = **3**.
+
+## 54 | db | Serializability: counting conflict-serializable schedules
+H: T1 and T2 conflict only on Y: T1's Y ops are its last two, T2's Y ops are its first two.
+H: Count schedules equivalent to T1→T2, then those equivalent to T2→T1.
+S: **T1→T2:** w1(Y) must precede r2(Y), the first operation of T2. So all of T1 comes before all of T2: 1 schedule (serial).
+**T2→T1:** we need w2(Y) (T2's 2nd op) before r1(Y) (T1's 3rd op). Let $k$ = the number of T1 operations placed before w2(Y), with $k \in \{0,1,2\}$.
+- The prefix (b1 plus $k$ T1 ops, then w2Y) can be arranged in $k+1$ ways.
+- The suffix (the remaining $4-k$ T1 ops with b3, b4) can be arranged in $\binom{6-k}{2}$ ways.
+
+$k=0$: 1·15 = 15; $k=1$: 2·10 = 20; $k=2$: 3·6 = 18; total 53.
+Overall $53 + 1$ = **54**.
+
+## 55 | coa | Cache: hierarchical read time
+H: For each L1 cache: time = $t_{L1} + (1-h_{L1})\,[t_{L2} + (1-h_{L2})\,t_{mem}]$.
+H: Weight instruction fetches 0.6 and operand fetches 0.4.
+S: Miss path beyond L1: $8 + 0.1\times90 = 17$ ns.
+- I-fetch: $2 + 0.2\times17 = 5.4$ ns.
+- D-fetch: $2 + 0.1\times17 = 3.7$ ns.
+
+Average $= 0.6(5.4) + 0.4(3.7) = 3.24 + 1.48$ = **4.72** ns.
+
+## 56 | db | SQL: ALL and ANY with subqueries
+H: There are no rows for Spain, so `> ALL (empty set)` is TRUE for every row.
+H: `> ANY (Germany's goals)` means greater than the minimum German value.
+S: Germany's goals are {16, 14, 11, 10, 10}, with minimum 10. Count the players with goals > 10: Klose, Ronaldo, G Müller, Fontaine, Pelé, Klinsmann, Kocsis = **7**.
+
+## 57 | dl | Generating Functions: coefficients
+H: $\frac{1}{(1-z)^3} = \sum \binom{n+2}{2}z^n$.
+H: Multiplying by $(1+z)$ adds the coefficient shifted by one.
+S: $a_n = \binom{n+2}{2} + \binom{n+1}{2}$.
+$a_3 = 10 + 6 = 16$ and $a_0 = 1 + 0 = 1$, so $a_3 - a_0$ = **15**.
+
+## 58 | em | Probability: Poisson moments
+H: For a Poisson variable, mean = variance = λ.
+H: $E[X^2] = \text{Var} + (E[X])^2$.
+S: $E[X^2] = 5 + 25 = 30$.
+$E[(X+2)^2] = E[X^2] + 4E[X] + 4 = 30 + 20 + 4$ = **54**.
+
+## 59 | db | Indexing: B+ tree order
+H: A node with order $p$ has $p$ pointers and $p-1$ keys.
+H: It must fit in one 512-byte block.
+S: $2p + 8(p-1) \le 512 \Rightarrow 10p \le 520 \Rightarrow p \le 52$. Maximum order = **52**.
+
+## 60 | algo | Greedy: Huffman coding
+H: Repeatedly merge the two smallest probabilities.
+H: Expected bits per character = Σ probability × code length.
+S: Merges: T 0.08 + R 0.17 = 0.25; S 0.19 + P 0.22 = 0.41; 0.25 + Q 0.34 = 0.59; 0.41 + 0.59 = 1.
+Code lengths: P, S, Q have length 2; T, R have length 3.
+Average $= 2(0.22 + 0.19 + 0.34) + 3(0.08 + 0.17) = 1.5 + 0.75 = 2.25$ bits.
+For 100 characters: **225** bits.
+
+## 61 | os | CPU Scheduling: preemptive priority
+H: Draw a Gantt chart; a newly arrived process with higher priority (smaller number) preempts.
+H: Waiting time = completion − arrival − burst.
+S: Gantt chart: P1 0–2 | P4 2–5 | P2 5–33 | P4 33–40 | P1 40–49 | P3 49–51 | P5 51–67.
+
+| Process | Completion | Waiting |
+|---|---|---|
+| P1 | 49 | 49 − 0 − 11 = 38 |
+| P2 | 33 | 0 |
+| P3 | 51 | 51 − 12 − 2 = 37 |
+| P4 | 40 | 40 − 2 − 10 = 28 |
+| P5 | 67 | 67 − 9 − 16 = 42 |
+
+Total 145; average = 145/5 = **29** ms.
+
+## 62 | em | Linear Algebra: eigenvalues from the characteristic polynomial
+H: An eigenvalue is a root: substitute λ = 2 to find $a$.
+H: Then factor out $(\lambda - 2)$.
+S: $8 - 16 + 2a + 30 = 0 \Rightarrow a = -11$.
+$\lambda^3 - 4\lambda^2 - 11\lambda + 30 = (\lambda-2)(\lambda^2 - 2\lambda - 15) = (\lambda-2)(\lambda-5)(\lambda+3)$.
+The eigenvalues are 2, 5, −3; the largest absolute value is **5**.
+
+## 63 | coa | Cache Mapping: tag bits
+H: Address = tag | line index | block offset.
+H: 32-byte blocks → 5 offset bits; 512 lines → 9 index bits.
+S: Tag = 32 − 9 − 5 = **18** bits.
+
+## 64 | pds | C Programming: increment operators
+H: `++m` increments then uses the value; `m++` uses the value then increments.
+H: Track n, n1 and m line by line.
+S: n = ++m → m = 11, n = 11. n1 = m++ → n1 = 11, m = 12.
+n-- → n = 10. --n1 → n1 = 10. n -= n1 → n = **0**.
+
+## 65 | pds | C Programming: pointer arithmetic on strings
+H: `2[p]` is the same as `p[2]`; characters are their ASCII codes in arithmetic.
+H: p[2] = 'T' (84), p[6] = 'I' (73), p[-1] does not appear: the `-1` is just a subtraction.
+S: The expression is $c + 84 - 73 - 1 = c + 10$.
+"GATECSIT2017" has 12 characters; from index 10 the remainder is "17", so strlen = **2**.

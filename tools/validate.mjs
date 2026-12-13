@@ -14,7 +14,7 @@ for (const q of GM.questions) {
   if (![1, 2].includes(q.marks)) e('marks must be 1 or 2');
   if (!['practice', 'pyq'].includes(q.source)) e('source must be practice|pyq');
   if (q.source === 'pyq' && !(q.year >= 2000)) e('pyq needs year');
-  if (!q.q) e('missing question text');
+  if (!q.q && !(q.imgs && q.imgs.length)) e('missing question text');
   if (!q.sol) e('missing solution');
   if (!Array.isArray(q.hints) || q.hints.length < 1) e('needs at least one hint');
   if (q.answer === 'MTA') { if (q.type !== 'NAT' && q.options?.length !== 4) e('MTA MCQ needs 4 options'); }

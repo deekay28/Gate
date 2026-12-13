@@ -166,7 +166,7 @@
       <div class="qlist">${qs.map((q) => {
         const a = S.attempts[q.id];
         return `<a class="qitem" href="#/q/${q.id}"><span class="dot ${a ? (a.ok ? 'ok' : 'bad') : ''}"></span>
-          <span class="t"><span class="small muted">${esc(subjName(q.subject))} · ${esc(q.topic)}</span><br>${esc(plain(q.q))}</span>
+          <span class="t"><span class="small muted">${esc(subjName(q.subject))} · ${esc(q.topic)}</span><br>${esc(qPlain(q))}</span>
           <span class="chip">${q.type}</span><span class="chip">${q.marks}m</span>${q.source === 'pyq' ? `<span class="chip saffron">${q.year}·S${q.set || 1}·${q.label ? q.label.replace(' Q.', ' Q') : 'Q' + q.qno}</span>` : ''}</a>`;
       }).join('') || '<div class="empty">No questions match these filters.</div>'}</div>`;
     $$('select[data-f]').forEach((s) => s.addEventListener('change', () => {
@@ -222,9 +222,10 @@
     };
     render();
   };
+  const qPlain = (q) => q.q ? plain(q.q) : `${q.topic} — GATE ${q.year} ${q.label || 'Q' + q.qno} (shown as image)`;
   const qBody = (q) => q.imgs && q.imgs.length
     ? `<div class="qimgs" title="Tap to zoom">${q.imgs.map((src) => `<img src="${esc(src)}" alt="GATE ${q.year} set ${q.set} question ${q.qno}" loading="lazy">`).join('')}</div>
-       <details class="qalt"><summary>Show as text</summary><div class="qtext">${fmt(q.q)}</div></details>`
+       ${q.q ? `<details class="qalt"><summary>Show as text</summary><div class="qtext">${fmt(q.q)}</div></details>` : ''}`
     : `<div class="qtext">${fmt(q.q)}</div>`;
   view.addEventListener('click', (e) => { const box = e.target.closest('.qimgs'); if (box) box.classList.toggle('zoom'); });
   const toggleBookmark = (id) => { const i = S.bookmarks.indexOf(id); i >= 0 ? S.bookmarks.splice(i, 1) : S.bookmarks.push(id); save(); };
@@ -296,7 +297,7 @@
     if (kind === 'full') { qs = pickFull(); title = `Full mock (${S.paper})`; dur = Math.round((180 * 60 * qs.length) / 65); }
     else if (kind === 'quick') { qs = shuffle(allQ()).slice(0, 10); title = `Quick 10 (${S.paper})`; dur = 25 * 60; }
     else if (kind === 'subject') { qs = shuffle(allQ().filter((q) => q.subject === subject)).slice(0, 15); title = `${subjName(subject)} test`; dur = qs.length * 180; }
-    else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = Math.round((180 * 60 * qs.length) / 65); }
+    else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${set > 1 || allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = Math.round((180 * 60 * qs.length) / 65); }
     if (!qs || !qs.length) { toast('No questions available for this test yet.'); return; }
     S.activeTest = { paper: S.paper, title, qids: qs.map((q) => q.id), dur, startedAt: Date.now(), resp: {}, marked: {}, seen: { 0: true }, cur: 0 };
     save(); location.hash = '#/test';
@@ -395,7 +396,7 @@
       <div class="row" style="margin-bottom:10px"><h3 style="margin:0">Review answers</h3><span class="spacer"></span><a class="btn sm" href="#/tests">Back to tests</a></div>
       ${qs.map((q, n) => {
         const r = t.resp[q.id]; const ok = isCorrect(q, r); const s = scoreOf(q, r);
-        return `<details class="subject"><summary><span class="chip ${ok === null ? '' : ok ? 'ok' : 'bad'}">${ok === null ? '–' : ok ? '✓' : '✗'}</span><span class="name">Q${n + 1}. ${esc(plain(q.q).slice(0, 70))}…</span><span class="chip">${s > 0 ? '+' : ''}${Math.round(s * 100) / 100}</span></summary>
+        return `<details class="subject"><summary><span class="chip ${ok === null ? '' : ok ? 'ok' : 'bad'}">${ok === null ? '–' : ok ? '✓' : '✗'}</span><span class="name">Q${n + 1}. ${esc(qPlain(q).slice(0, 70))}…</span><span class="chip">${s > 0 ? '+' : ''}${Math.round(s * 100) / 100}</span></summary>
           <div class="body">${questionMeta(q)}${qBody(q)}${answerInput(q, r ?? '', true, true)}
           <p class="small">Your answer: <b>${esc(respText(q, r))}</b> · Correct: <b>${esc(answerText(q))}</b></p>
           ${q.hints.map((h, k) => `<div class="hintbox"><b>Hint ${k + 1}.</b> ${fmt(h)}</div>`).join('')}
@@ -414,7 +415,7 @@
       <p class="muted small">Official questions with the official answer key (where one was published), plus hints and step-by-step solutions. Each paper runs as a 3-hour timed test with GATE marking, or you can practise it question by question.</p>
       ${papersAdded.length ? `<div class="card" style="padding:6px 12px"><table class="simple"><tr><th>Paper</th><th>Qs</th><th></th></tr>
       ${papersAdded.map((k) => { const [y, st] = k.split('-').map(Number); const n = pyqs.filter((q) => q.year === y && (q.set || 1) === st).length;
-        const multi = papersAdded.some((o) => o !== k && o.startsWith(y + '-')); const worked = pyqs.some((q) => q.year === y && (q.set || 1) === st && q.keySource === 'worked');
+        const multi = st > 1 || papersAdded.some((o) => o !== k && o.startsWith(y + '-')); const worked = pyqs.some((q) => q.year === y && (q.set || 1) === st && q.keySource === 'worked');
         return `<tr><td><b>GATE ${y}</b>${multi ? ` · Set ${st}` : ''}${worked ? ' <span class="chip">worked answers</span>' : ''}</td><td>${n}</td><td style="white-space:nowrap"><button class="btn sm primary" data-y="${y}" data-s="${st}">Test</button> <a class="btn sm" href="#/practice?source=pyq&paperset=${k}">Practise</a></td></tr>`; }).join('')}
       </table></div>` : '<div class="card empty">No previous-year papers added yet.</div>'}
       ${missing.length ? `<p class="small muted">Coming next: ${missing.join(', ')}.</p>` : ''}`;
