@@ -1,0 +1,363 @@
+## 1 | ga | Verbal Aptitude: analogy and spelling
+H: walk → jog → sprint: the same action, increasing intensity.
+H: You need a word between "bothered" and "daunted"; watch the homophones.
+S: Bothered (mildly disturbed) → **fazed** (disconcerted) → daunted (intimidated). "Phased", "phrased" and "fused" are look-alikes with unrelated meanings → **(C)**.
+
+## 2 | ga | Quantitative Aptitude: permutations
+H: "All possible orders" of 4 distinct elements.
+H: Each wizard works independently, so each one tries every order.
+S: The number of orders of 4 elements is $4! = 24$, and each wizard tries all of them → **24 (A)**.
+
+## 3 | ga | Quantitative Aptitude: sets
+H: Students who like at least one = 10000 − 1500 = 8500.
+H: |C ∪ O| = |C| + |O| − |C ∩ O|, with |C| = |O|/4.
+S: $8500 = C + 4C - 500 \Rightarrow 5C = 9000 \Rightarrow C = \mathbf{1800}$ → **(A)**.
+
+## 4 | ga | Quantitative Aptitude: logarithms
+H: The right side is ln √(xy).
+H: AM = GM only when x = y.
+S: $\frac{x+y}{2} = \sqrt{xy} \Rightarrow (\sqrt x - \sqrt y)^2 = 0 \Rightarrow x = y$, so $\frac xy + \frac yx = 2$ → **(C)**.
+
+## 5 | ga | Quantitative Aptitude: number series
+H: Look at the differences between terms.
+H: 3, 5, … then the odd numbers continue.
+S: Differences 3, 5, 7, 9, 11: $14 + 7 = 21$, $21 + 9 = 30$ ✓, $30 + 11 = 41$ ✓ → **21 (B)**.
+
+## 6 | ga | Verbal Aptitude: sentence ordering
+H: The opening should set the scene: "Many millennia ago…".
+H: "This fortuitous geological event" refers back to the collision; "Thus" concludes.
+S: S (collision) → P (this event raised the rocks) → R (cooling of this massive edifice) → Q (thus, an active event) → **SPRQ (C)**.
+
+## 7 | ga | Quantitative Aptitude: profit and loss
+H: Same selling price S: cost prices are S/1.1 and S/0.9.
+H: Compare the total cost with 2S.
+S: Total cost $= S\left(\frac1{1.1} + \frac1{0.9}\right) = \frac{2S}{0.99} \approx 2.0202S$.
+Loss $= \frac{0.0202S}{2.0202S} = 1\%$ → **1% loss (C)**. (Equal % profit and loss at the same price always gives a loss of $x^2/100\,\%$.)
+
+## 8 | ga | Quantitative Aptitude: data interpretation
+H: Renewables = Hydro + Solar + Wind in each year.
+H: The percentage increase is relative to 2007.
+S: 2007: 30 + 5 + 5 = 40%. 2023: 35 + 20 + 10 = 65%.
+Increase $= \frac{65-40}{40} = 62.5\%$ → **(D)**.
+
+## 9 | ga | Spatial Aptitude: cutting a cube
+H: One cut along each of the three axes.
+H: Each through-cut doubles the number of pieces at most.
+S: Three mutually perpendicular cuts through the centre give $2\times2\times2 = 8$ equal cubes; 2 cuts give at most 4 pieces → **3 (A)**.
+
+## 10 | ga | Analytical Aptitude: grid puzzle
+H: The last row has no crosses; just count non-X neighbours of each last-row cell.
+H: Row 3 is: 3, X, 6, X.
+S: Bottom-left: (3,1) ✓, (3,2) X, right neighbour ✓ → 2.
+Second: (3,1) ✓, (3,2) X, (3,3) ✓, left ✓, right ✓ → 4.
+Third: (3,2) X, (3,3) ✓, (3,4) X, left ✓, right ✓ → 3.
+Last: (3,3) ✓, (3,4) X, left ✓ → 2.
+Sum $= 2 + 4 + 3 + 2 = \mathbf{11}$ → **(A)**.
+
+## 11 | coa | DMA: cycle stealing
+H: 1% of 4 × 10⁶ cycles per second are used for DMA.
+H: Each stolen cycle moves 8 bytes = 64 bits.
+S: DMA cycles/s $= 0.01 \times 4\times10^6 = 40{,}000$.
+Rate $= 40{,}000 \times 64 = 2{,}560{,}000$ bits/s = 25,60,000 → **(C)**.
+
+## 12 | em | Propositional logic
+H: "A cannot happen when B" means "if B then not A".
+H: B = q (scores > 50%), A = p (fail grade).
+S: If the student scores more than 50% (q), a fail grade cannot be given (¬p): $q \to \neg p$ → **(A)**.
+
+## 13 | pds | C: order of argument evaluation
+H: Arguments are evaluated right to left: h(20) first, then g(10).
+H: Then f itself calls g(x) and h(y) in order.
+S: Evaluating the arguments of f prints 20 (h(20)), then 10 (g(10)). Inside f: g(10) prints 10, h(20) prints 20.
+Output: **20101020** → **(A)**.
+
+## 14 | coa | IEEE 754
+H: Exponent 1111 1111 is reserved (∞ or NaN).
+H: The largest finite number has exponent 1111 1110 and mantissa all 1s.
+S: (C) has exponent 255 with non-zero mantissa → NaN, not a number.
+(B) $= (2 - 2^{-23})\times2^{254-127} \approx 3.4\times10^{38}$, the largest finite float. (A) ≈ 2 and (D) = 1 → **(B)**.
+
+## 15 | algo | Recurrences: linear homogeneous
+H: Characteristic equation r² − 5r + 6 = 0.
+H: Use T(0), T(1) to find the coefficients.
+S: Roots 2, 3: $T(n) = a2^n + b3^n$. $a + b = 1$, $2a + 3b = 2 \Rightarrow b = 0, a = 1$.
+$T(n) = 2^n$ → $\Theta(2^n)$ → **(A)**.
+
+## 16 | em | Calculus: integrals with symmetry
+H: Substitute x → 2 − x in I = ∫₀² f(x) dx.
+H: ∫₀² f(2 − x) dx = I.
+S: $I = \int_0^2 f(2-x)\,dx = \int_0^2 (1 - f(x))\,dx = 2 - I \Rightarrow I = 1$ → **(B)**.
+
+## 17 | em | Graph theory: adjacency matrix
+H: A⁻¹ = A means A² = I.
+H: (A²)ᵢᵢ = degree of vertex i.
+S: $(A^2)_{ii} = \deg(i) = 1$ for every vertex, and $(A^2)_{ij} = 0$ for i ≠ j holds automatically when every degree is 1.
+A graph where every vertex has degree exactly 1 is a **perfect matching** → **(B)**.
+
+## 18 | em | Probability: dice
+H: Favourable outcomes: the 6 dice show a permutation of 1…6.
+H: Total outcomes: 6⁶.
+S: $P = \frac{6!}{6^6} = \frac{720}{46656} = \frac{5}{324}$ → **(B)**.
+
+## 19 | db | Transactions: ACID
+H: "Its effect should persist" even after a crash.
+H: Which ACID letter means permanence?
+S: Committed changes survive failures → **durability (A)**.
+
+## 20 | db | ER model: weak entities
+H: A weak entity cannot exist without its owner.
+H: Must every owner have a weak entity?
+S: Every weak entity must be related to an owner → total participation of the **weak** entity set. Owners may have no weak entities → **(A)**.
+
+## 21 | cd | Compiler phases
+H: Each phase has a typical output or technique.
+H: Constant folding is an optimisation.
+S: Lexical analyser → tokens (2); syntax analyser → parse tree (3); intermediate code generator → abstract syntax tree / IR (1); optimiser → constant folding (4) → **(B)**.
+
+## 22 | toc | DFA to regular expression
+H: 1s toggle between the two states; 0s keep the state.
+H: The accepting state is reached after an odd number of 1s.
+S: L = strings with an odd number of 1s. $0^*1$ reaches the accepting state; from there, $(0 + 10^*1)^*$ returns to it (a 0 loop, or a 1 to the start, zeros, and a 1 back).
+→ $0^*1(0 + 10^*1)^*$ → **(A)**.
+
+## 23 | cn | Addressing: IP vs MAC
+H: IP addresses are end-to-end; MAC addresses are hop-by-hop.
+H: Switches are transparent and have no MAC address on the forwarding path.
+S: Destination IP = Y (B ✓). Destination MAC = the MAC of router R's interface (the next IP hop), not S's and not Y's → **B**.
+
+## 24 | os | Memory management unit
+H: The MMU is hardware; it translates and checks every access.
+H: Creating page tables is OS software work.
+S: (A) is done by the OS ✗. (B) translation ✓. (C) page-fault trap ✓. (D) protection-fault trap ✓ → **B, C, D**.
+
+## 25 | os | Context switches
+H: "Always" moves P out of running: P must wait for something.
+H: A timer interrupt might not end P's time slice; a disk interrupt might be for someone else.
+S: (A) A blocking disk read blocks P ✓. (B) A page fault needing a swap-in requires disk I/O → P blocks ✓.
+(C) P can resume after the ISR ✗. (D) The scheduler may continue P ✗ → **A, B**.
+
+## 26 | db | File organisation: scans
+H: A full scan reads every record once.
+H: An unclustered index points to records scattered over pages.
+S: Sorted and heap files are read page by page sequentially ✓. Scanning through an unclustered tree or hash index can cost one I/O per record ✗ → **A, B**.
+
+## 27 | db | Concurrency: two-phase locking
+H: Growing phase, then shrinking phase.
+H: 2PL does not prevent deadlocks.
+S: (A) ✓ 2PL guarantees conflict serializability. (B) ✗ releasing right after each operation breaks 2PL. (C) ✓ the definition. (D) ✓ e.g. T1 locks X and waits for Y while T2 locks Y and waits for X → **A, C, D**.
+
+## 28 | cn | IPv4 fragmentation
+H: In IPv4, routers may fragment.
+H: Reassembly happens at the final destination only.
+S: (A) ✗ (that is IPv6). (B) ✓. (C) ✓. (D) ✗ — fragments can take different routes → **B, C**.
+
+## 29 | cd | Attribute grammars and SDDs
+H: An L-attributed SDD is defined to be evaluable in one left-to-right depth-first pass.
+H: Bottom-up evaluation of L-attributed SDDs is guaranteed only for LL grammars.
+S: (A) true (definition). (B) FALSE — they can always be evaluated depth-first. (C) true. (D) FALSE — L-attributed SDDs on LL grammars can be done bottom-up, but not all those on LR(1) grammars → FALSE ones: **B, D**.
+
+## 30 | dl | Boolean algebra
+H: x + 1 = 1 (domination).
+H: x · x = x (idempotence).
+S: (A) true. (B) FALSE (x + 1 = 1). (C) FALSE (x · x = x, not 0). (D) true → **B, C**.
+
+## 31 | coa | Pipeline data dependencies
+H: RAW: a later instruction reads what an earlier one writes. WAR: a later write to what an earlier one read. WAW: two writes.
+H: Check each named pair carefully.
+S: I1 writes R3, I2 reads R3 → RAW ✓ (A).
+I1 and I3 both write R3 → WAW, not WAR ✗. I2 reads R3, I3 writes R3 → WAR, not RAW ✗. I3 writes R3, I4 reads it → RAW, not WAW ✗ → **A**.
+
+## 32 | cn | IP header processing
+H: Routers decrement TTL at every hop.
+H: Any header change requires a new checksum.
+S: TTL ✓ and header checksum ✓ change at every router. The source IP (except with NAT) and the protocol field don't → **C, D**.
+
+## 33 | pds | C: pointers and strings
+H: fX is strlen: it walks to '\0' and returns the distance.
+H: String literals and char arrays initialised with "abcd" are NUL-terminated.
+S: (A) ✓ returns 4. (B) ✓ c[] has 5 bytes including '\0'. (D) ✓ a pointer to a literal works. (C) ✗ it compiles fine → **A, B, D**.
+
+## 34 | em | Partial orders: linear extensions
+H: Constraints: 1 < 2, 3 < 2, 3 < 4.
+H: Case on which element comes first (1 or 3).
+S: 3 first: arrange 1, 2, 4 with 1 before 2 → 3 ways (124, 142, 412).
+1 first: 3 must be next (2 and 4 both need 3 before them) → 1 3 then 2, 4 in either order → 2 ways.
+Total **5**.
+
+## 35 | algo | Longest non-decreasing subsequence
+H: Elements you keep must already be in non-decreasing order.
+H: Distance = n − (length of the longest non-decreasing subsequence).
+S: The LNDS of [2, 5, 3, 1, 4, 2, 6] is 2, 3, 4, 6 (length 4).
+Distance $= 7 - 4 = \mathbf{3}$.
+
+## 36 | pds | C: pointer arithmetic
+H: Pointer difference counts elements, not bytes.
+H: *q − *p = 25.0 − 20.0.
+S: $q - p = 1$ element; $(int)(25.0 - 20.0) = 5$ → output "1,5" → **(B)**.
+
+## 37 | os | CPU scheduling: SRTF and SJF
+H: Draw Gantt charts; waiting time = completion − arrival − burst.
+H: SRTF preempts whenever a shorter remaining time arrives.
+S: **NP-SJF:** A 0–10, then C 10–13, B 13–19, D 19–26. Waits: A 0, C 6, B 11, D 13 → 30/4 = **7.5**.
+**SRTF:** A 0–2 (8 left), B 2–4 (4 left), C 4–7, B 7–11, D 11–18, A 18–28. Waits: A 18, B 3, C 0, D 5 → 26/4 = 6.5.
+NP-SJF = 7.5 matches only (B) and (C). Of those, SRTF = 6 in (B) is the closer value (C says 7). The official key is **(B)**; the exact SRTF value is 6.5.
+
+## 38 | cn | CIDR
+H: 10.12.2.0 – 10.12.3.255 is 512 addresses = 2⁹.
+H: 32 − 9 = 23, and the block must start on a multiple of 2 in the third octet.
+S: 2 = 0000 0010, 3 = 0000 0011: they differ only in the last bit of the third octet → prefix /23 starting at 10.12.2.0 → **(A)**.
+
+## 39 | algo | Binary search trees
+H: Inorder traversal of a BST lists the keys in sorted order.
+H: The shape depends on the insertion order.
+S: Sorting V gives the inorder sequence ✓. The root, preorder and postorder depend on the insertion order, which is unknown → **(A)**.
+
+## 40 | cd | LL(1) parsing table
+H: FIRST(AaAb) = {c, a}, FIRST(BbBa) = {d, b}.
+H: FOLLOW(A) = {a, b}, FOLLOW(B) = {b, a}.
+S: S row: column c gets S → AaAb (1); column d gets S → BbBa (2).
+A → ε goes under FOLLOW(A) = {a, b}, so cell (3) at A,b is A → ε. B → ε goes under FOLLOW(B) = {a, b}, so cell (4) at B,a is B → ε → **(A)**.
+
+## 41 | toc | NFA with ε-moves to regular expression
+H: Branch 1 → 2: the 2 ↔ 3 loop on 0s; 3 has an ε-move to 5.
+H: Branch 1 → 4: 4 ↔ 5 on 1s.
+S: Accepted at 2: $(00)^*$. Reaching 3 (odd number of 0s) then ε to 5 and looping 11s: $0(00)^*(11)^*$. Via 4: $1(11)^*$.
+Union $= (00)^* + 0(00)^*(11)^* + 1(11)^*$. Since $(00)^* + 0(00)^* = 0^*$ and $0(00)^* \subseteq 0(00)^*(11)^*$, this equals $0^* + (1 + 0(00)^*)(11)^*$ → **(B)**.
+
+## 42 | algo | Sliding window: at most two distinct values
+H: When X[i] equals the older value (second), a new run of equal values starts.
+H: When X[i] is new, the best window is the last run plus X[i].
+S: (P): X[i] differs from the previous element, so the run of equal values restarts: len1 = **1**.
+(Q): A third distinct value: the longest valid window ending here is the run of the previous value plus this element: len2 = **len1 + 1** → **(B)**.
+
+## 43 | cd | Intermediate code: triples
+H: Array read: =[] (x = y[i]); array write: []= (x[i] = y).
+H: Follow the order: p + r, s[i], uminus, multiply, u/w, add, store into x[i].
+S: (1) =[] s i (read s[i]); (2) uminus (1); (3) * (0) (2); (4) / u w; (5) + (3) (4); (6) []= x i; (7) = (6) (5) → **(A)**.
+
+## 44 | em | Expectation
+H: Because y ≤ 1, z = xy ≤ x always.
+H: Without independence, E[xy] can be above or below E[x]E[y].
+S: $xy \le x \Rightarrow \bar z \le \bar x$ (D ✓). (A) needs independence; (B) and (C) fail for positively and negatively correlated x, y respectively → **(D)**.
+
+## 45 | db | Relational algebra
+H: To find 3 different persons in the same city you need 3 copies of Person.
+H: Joining 3 copies needs 2 cross products.
+S: $\pi_{P1.city}(\sigma_{P1.city=P2.city=P3.city \wedge P1.pid<P2.pid<P3.pid}(P1 \times P2 \times P3))$ uses 2 cross products, and fewer cannot compare 3 tuples → **(B)**.
+
+## 46 | os | Semaphores
+H: T1 waits on s2 while holding s1; only T2 can signal s2.
+H: Try both orders.
+S: T1 first: prints 1, then wait(s2) blocks while it holds s1; T2 blocks on wait(s1) → deadlock (C ✓).
+T2 first: prints 1, signal(s2), signal(s1); T1 prints 2 and finishes (B ✓).
+(A) and (D) are impossible → **B, C**.
+
+## 47 | em | Matrices: row swaps
+H: A row swap multiplies the determinant by −1.
+H: Swapping rows moves the diagonal entries.
+S: (A) ✓ (row swap flips the sign). (B) ✓ (det ≠ 0 stays ≠ 0).
+(C) ✗: $\begin{bmatrix}1&2\\2&3\end{bmatrix}$ becomes $\begin{bmatrix}2&3\\1&2\end{bmatrix}$, which is not symmetric.
+(D) ✗: $\begin{bmatrix}1&1\\0&-1\end{bmatrix}$ (trace 0) becomes $\begin{bmatrix}0&-1\\1&1\end{bmatrix}$ (trace 1) → **A, B**.
+
+## 48 | pds | Stacks: possible output orders
+H: S2 holds at most 2 elements, so at most 2 can be "parked".
+H: To output 100 first, 3 elements must be parked.
+S: (A) ✗ outputting 100 first needs 3 spaces.
+(B) park 400, 300; output 200; bring back 300, output; bring 400, output; output 100 ✓.
+(C) output 400; park 300; output 200, 100; bring 300, output ✓.
+(D) park 400; output 300, 200; bring 400, output; output 100 ✓ → **B, C, D**.
+
+## 49 | dl | Number systems
+H: 224₅ = 2·25 + 2·5 + 4.
+H: Convert each option to decimal.
+S: $224_5 = 64$. 64₁₀ ✓; 100₈ = 64 ✓; 50₁₆ = 80 ✗; 121₇ = 49 + 14 + 1 = 64 ✓ → **A, B, D**.
+
+## 50 | dl | Combinational logic: minterms
+H: AND = intersection of minterms; OR = union; XOR = symmetric difference.
+H: f1·f2 = {3,5,7,11,13}; f3 + f4 = {0,1,2,4,6,11,13}.
+S: XOR removes the common 11 and 13: $Y = \sum(0,1,2,3,4,5,6,7)$ (C ✓), whose maxterms are 8–15 (D ✓) → **C, D**.
+
+## 51 | algo | Spanning trees: parity
+H: Swapping one tree edge for a non-tree edge on the cycle it forms gives another spanning tree.
+H: The two trees differ by w(e) − w(f), which must be even.
+S: For any cycle C and any two edges e, f on it, there is a spanning tree containing C − e; swapping gives a tree with weight changed by w(e) − w(f), which must be even → all edges on a cycle have the same parity (D ✓).
+(A), (B), (C) fail: e.g. an all-odd triangle and an all-even triangle joined by an even bridge — every spanning tree has 2 odd + 2 even + bridge = even → **D**.
+
+## 52 | toc | CFG: counting symbols
+H: Every derivation ends each S with c; each aSbS creates one extra S.
+H: Each rule adds at least one a.
+S: Each use of $S\to aSbS$ adds one b and one extra S, so $n_c = n_b + 1$ (C ✓, D ✗).
+$n_a \ge n_b$ (every b comes with an a) so $n_a > n_b - 1 = n_c - 2$ (B ✓).
+(A) ✗ for w = c: $n_a = n_b = 0$ → **B, C**.
+
+## 53 | os | Disk access time
+H: Each random sector costs seek + average rotational latency + transfer of one sector.
+H: 6000 RPM → 10 ms per rotation.
+S: Per sector $= 5 + 5 + \frac{10}{500} = 10.02$ ms. Total $= 3000\times10.02$ ms $= \mathbf{30.06}$ s.
+
+## 54 | cn | TCP congestion control
+H: On timeout: ssthresh = cwnd/2 = 6, cwnd = 1.
+H: Slow start doubles cwnd every RTT.
+S: RTT 1: 1 MSS; RTT 2: 2; RTT 3: **4** (still below ssthresh 6).
+
+## 55 | cn | CSMA/CD minimum frame size
+H: A frame must last at least one round trip: 2 × propagation time.
+H: Size = bandwidth × 2 × propagation delay.
+S: $T_p = 500/(2\times10^8) = 2.5\,\mu s$. Min frame $= 10^8 \times 5\times10^{-6} = \mathbf{500}$ bits.
+
+## 56 | db | Counting functional dependencies
+H: Each attribute goes into X, Y or neither: 3⁴ assignments.
+H: Remove those with X empty or Y empty (inclusion–exclusion).
+S: $3^4 - 2^4 - 2^4 + 1 = 81 - 32 + 1 = \mathbf{50}$.
+
+## 57 | coa | Instruction formats
+H: 16 registers → 4 bits each; 8 modes → 3 bits.
+H: The opcode gets the remaining bits.
+S: $32 - 16 - 4 - 4 - 3 = 5$ bits → $2^5 = \mathbf{32}$ opcodes.
+
+## 58 | coa | Pipeline speedup
+H: Pipelined CPI = 1 + stall cycles per instruction.
+H: The clock is the same, so speedup = CPI ratio.
+S: CPI $= 1 + 0.2\times2 + 0.2\times3 = 2$. Speedup $= 6/2 = \mathbf{3.0}$.
+
+## 59 | algo | Counting MSTs
+H: Take all weight-1 edges first (Kruskal): a–b, a–f, c–d, d–e.
+H: That leaves 3 components: {a, b, f}, {g}, {c, d, e}.
+S: The weight-2 edges are all incident on g: three to {a, b, f} (g–a, g–b, g–f) and three to {c, d, e} (g–c, g–d, g–e).
+An MST needs exactly one from each group → $3\times3 = \mathbf{9}$ MSTs (weight-3 edges are never needed).
+
+## 60 | em | Graph colouring
+H: Number the octagon's vertices 1…8 around the boundary.
+H: Check which parity pairs every edge joins.
+S: The sides join consecutive vertices; the horizontal, vertical and diagonal chords join 8–3, 7–4, 1–6, 2–5, 1–4, 2–7, 8–5 and 3–6. Every edge joins an odd vertex to an even vertex: the graph is $K_{4,4}$ (bipartite).
+Colour odd vertices red and even ones blue → χ = **2**.
+
+## 61 | coa | Instruction encoding
+H: 75 operations per type → 7 bits, plus 1 type bit → OPCODE = 8 bits.
+H: 50 registers → 6-bit register fields.
+S: Y = 8. R-type: $8 + X + 3\times6 = 32 \Rightarrow X = 6$. I-type: $8 + 2\times6 + Z = 32 \Rightarrow Z = 12$.
+$X + 2Y + Z = 6 + 16 + 12 = \mathbf{34}$.
+
+## 62 | toc | Regular languages: counting
+H: L₁ = strings with an odd number of a's.
+H: Count strings of length 1–4 with an odd number of a's.
+S: Length 1: 1; length 2: 2; length 3: C(3,1) + C(3,3) = 4; length 4: C(4,1) + C(4,3) = 8 (half of all strings of each length).
+Total $= 1 + 2 + 4 + 8 = \mathbf{15}$.
+
+## 63 | em | Groups: self-inverse elements
+H: An element is its own inverse iff 2g = 0 in every coordinate.
+H: Count solutions of 2x ≡ 0 in Z₂, Z₃, Z₄.
+S: Z₂: {0, 1} → 2; Z₃: {0} → 1; Z₄: {0, 2} → 2. Total $2\times1\times2 = \mathbf{4}$.
+
+## 64 | os | Two-level page tables
+H: Each inner page-table page holds 4096/4 = 1024 entries.
+H: The minimum packs the 2000 pages together; the maximum spreads them out.
+S: Min: ⌈2000/1024⌉ = 2 inner pages + 1 directory = X = 3.
+Max: each page in a different inner table, limited by the 1024 directory entries → 1024 + 1 = Y = 1025.
+$X + Y = \mathbf{1028}$.
+
+## 65 | cd | LR(0) items
+H: GOTO(I₀, S) contains S' → S• and S → S•S.
+H: The dot before S means you must add the closure of S.
+S: Kernel: S' → S•, S → S•S (2 items). Closure adds S → •SS, •Aa, •bAc, •Bc, •bBa (5), A → •d# and B → •@ (2).
+Total $2 + 5 + 2 = \mathbf{9}$.

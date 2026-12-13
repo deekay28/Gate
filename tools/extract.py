@@ -25,7 +25,7 @@ for key, base in papers.items():
         subprocess.run(['pdftoppm', '-r', str(DPI), '-gray', '-png', pdf, f'pages/{key}/p'], check=True)
     pngs = sorted(os.listdir(f'pages/{key}'))
     # per page: content top/bottom, stop markers, anchors
-    anchors = []; stops = {}
+    anchors = []; stops = {}; adj = []
     for pi, ws in enumerate(pages):
         ls = lines_of(ws)
         st = []
@@ -37,8 +37,17 @@ for key, base in papers.items():
             m = re.match(r'^Q\.(\d*)$', l[0]['t'])
             if m and 'Carry' not in txt and l[0]['x0'] < 110:
                 num = m.group(1) or (l[1]['t'] if len(l) > 1 and l[1]['t'].isdigit() else '')
-                if num: anchors.append((int(num), pi, y))
+                if num:
+                    # the Q label may sit beside the 2nd line of the question: pull the top up to a line just above
+                    ys = sorted({round(min(w['y0'] for w in l2), 1) for l2 in ls if l2[0]['x0'] > 90 and y - 60 < min(w['y0'] for w in l2) < y - 2}, reverse=True)
+                    top0 = y
+                    for yy in ys:
+                        if top0 - yy <= 16: top0 = yy
+                        else: break
+                    if top0 < y: adj.append((key, num, round(y - top0, 1)))
+                    anchors.append((int(num), pi, top0))
         stops[pi] = st
+    print('adjusted', adj)
     nums = [a[0] for a in anchors]
     assert nums == list(range(1, 66)), (key, nums)
     qs = []
