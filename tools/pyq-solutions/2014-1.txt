@@ -1,0 +1,328 @@
+## 1 | ga | Verbal Aptitude: phrase meaning
+H: "cope with" means to manage or survive in a situation.
+S: Life forms that *cope with* varied conditions **adapt to** them → **(B)**.
+
+## 2 | ga | Verbal Aptitude: sentence completion
+H: He objected to the prize, so he thought the performance was not special.
+S: "quite **mediocre**" fits the objection; the other words praise the performance → **(C)**.
+
+## 3 | ga | Verbal Aptitude: idiom
+H: "The buck stops here" — the person saying it takes the blame.
+S: The minister is accepting final responsibility → **(C)**.
+
+## 4 | ga | Quantitative Aptitude: algebraic identities
+H: $(z + 1/z)^2 = z^2 + 2 + 1/z^2$.
+S: $z^2 + 1/z^2 = 98 - 2$ = **96**.
+
+## 5 | ga | Quantitative Aptitude: roots
+H: $ax^2 + b|x| + c = 0$ is $ax^2 + bx + c = 0$ applied to $|x|$.
+H: Each positive root $r$ gives $x = \pm r$.
+S: The two positive roots $r_1, r_2$ give $x = \pm r_1, \pm r_2$: **4 real roots** → **(D)**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: Pick the statement that follows directly from the passage, with nothing extra added.
+S: The passage says the gap's low terrain lets the monsoon through, giving neighbouring regions different rainfall and temperatures. That is a significant impact on weather patterns → **(C)**.
+
+## 7 | ga | Verbal Aptitude: assumptions
+H: Confirming genetic roots leads to eradication only if those illnesses really are genetic.
+S: The argument assumes that certain psychiatric illnesses have a genetic basis → **(B)**.
+
+## 8 | ga | Quantitative Aptitude: discounts
+H: Round trip = 2 × Rs 100 = Rs 200 per tourist, so Rs 1000 for 5 tourists.
+H: Both discounts (10% + 5%) apply to the total fare.
+S: Total discount 15% of 1000 = 150, so the charge is Rs **850**.
+
+## 9 | ga | Data Interpretation: tables
+H: "Does not own a scooter" = everyone except the Scooter and Both rows.
+S: Scooter owners = 30 + 20 + 60 + 46 = 156. Not owning a scooter = 300 − 156 = 144 = **48**%.
+
+## 10 | ga | Spatial Aptitude: planes in a tetrahedron
+H: Each new plane contains the inner point and two of the four corners.
+S: A plane is fixed by the point plus an edge (a pair of corners): $\binom42$ = **6** planes.
+
+## 11 | dl | Predicate Logic: translation
+H: "Not all that glitters is gold" = it is not the case that every glittering thing is gold.
+S: $\neg\forall x\,(glitters(x)\to gold(x)) \equiv \exists x\,(glitters(x)\wedge\neg gold(x))$ → **(D)**.
+
+## 12 | em | Probability: expected value
+H: Break point $X \sim U(0,1)$; the shorter piece is $\min(X, 1-X)$.
+S: $E[\min(X,1-X)] = 2\int_0^{1/2} x\,dx = 2\cdot\frac18 = \frac14$ = **0.25**.
+
+## 13 | dl | Graph Theory: strongly connected components
+H: Reversing every edge keeps every directed cycle (just reversed).
+S: $G_2$ is the transpose of $G$: $u$ and $v$ are mutually reachable in $G_2$ exactly when they are in $G$. So it has the same SCCs → **(B)**.
+
+## 14 | em | Linear Algebra: systems of equations
+H: Solve three of the equations, then check the fourth.
+S: From $3x + 2y = 1$: $y = \frac{1-3x}{2}$. From $4x + 7z = 1$: $z = \frac{1-4x}{7}$.
+Substituting into $x + y + z = 3$: $14x + 7 - 21x + 2 - 8x = 42 \Rightarrow x = -\frac{11}{5}$, $y = \frac{19}{5}$, $z = \frac75$.
+Check: $x - 2y + 7z = \frac{-11 - 38 + 49}{5} = 0$ ✔. Exactly **1** solution.
+
+## 15 | em | Linear Algebra: symmetric matrices
+H: Eigenvectors of a real symmetric matrix for distinct eigenvalues are orthogonal.
+S: Their dot product is **0**.
+
+## 16 | em | Calculus: Rolle's theorem
+H: At $\theta = \pi/6$ and at $\theta = \pi/3$, two rows of the determinant are equal.
+H: Is $f$ constant on the interval?
+S: $f(\pi/6) = f(\pi/3) = 0$ (repeated rows) and $f$ is differentiable, so by Rolle's theorem some $\theta$ has $f'(\theta) = 0$ (I ✔).
+$f$ is not identically zero — expanding along the first row gives a non-trivial combination of $\sin\theta, \cos\theta, \tan\theta$. So $f'$ is non-zero somewhere (II ✔) → **(C)**.
+
+## 17 | dl | Boolean Algebra: minimisation
+H: Factor $\bar PQ$ out of the last two terms.
+H: $R + \bar R S = R + S$.
+S: $F = PQ + \bar PQ(R + \bar RS) = PQ + \bar PQ(R + S)$
+$= Q\,[P + \bar P(R+S)] = Q(P + R + S) = PQ + QR + QS$ → **(A)**.
+
+## 18 | dl | Number Systems: unknown radix
+H: Write each number in base $b$: $312 = 3b^2 + b + 2$, $20 = 2b$, $13.1 = b + 3 + 1/b$.
+S: $3b^2 + b + 2 = 2b(b + 3 + \tfrac1b) = 2b^2 + 6b + 2$, so $b^2 - 5b = 0$ and $b$ = **5**.
+
+## 19 | coa | Instruction Format: immediate field size
+H: 45 instructions need a 6-bit opcode; 64 registers need 6 bits per register field.
+S: Immediate bits = 32 − 6 − 6 − 6 = 14. The largest unsigned value is $2^{14} - 1$ = **16383**.
+
+## 20 | pds | C Programming: pointers and scanf
+H: `scanf("%d", pi)` stores the input in `i`, because `pi = &i`.
+S: The program prints `i + 5`, i.e. 5 more than the integer entered → **(D)**.
+
+## 21 | algo | Graph Traversal: DFS with an adjacency matrix
+H: Finding a vertex's neighbours means scanning its whole row.
+S: Every vertex scans a row of length $n$, so the total is $\Theta(n^2)$ → **(C)**.
+
+## 22 | pds | Binary Trees: subtree sizes
+H: One post-order traversal can compute every subtree's size.
+S: Count the nodes bottom-up, $O(n)$, and test each size against 4. So $a = 1, b = 0$ and $a + 10b$ = **1**.
+
+## 23 | algo | Graphs: topological sorting
+H: Edges: P→Q, P→R, S→R, S→Q, R→Q.
+H: P and S have no incoming edges; Q must come last.
+S: Both P and S must precede R, and R must precede Q. The valid orderings are PSRQ and SPRQ → **(C)**.
+
+## 24 | algo | Sorting: quicksort comparisons
+H: With the first element as pivot, already-sorted input is the worst case.
+S: [1 2 3 4 5]: each partition removes only the pivot, giving 4 + 3 + 2 + 1 = 10 comparisons.
+[4 1 5 3 2]: pivot 4 splits the rest into {1,3,2} and {5} — far fewer comparisons.
+So $t_1 > t_2$ → **(C)**.
+
+## 25 | toc | Regular Languages: identification
+H: Counting b's modulo 3 needs only finite memory.
+S: (A) $a^nb^n$ and (B) $a^{\text{prime}}$ are not regular, and (D) $ww$ is not even context-free. (C) A DFA tracks (number of b's) mod 3 and accepts when the remainder is 1 → regular → **(C)**.
+
+## 26 | toc | NFA: reachable states
+H: $q_0$ loops on 0,1; $q_0 \xrightarrow{1} q_1$; $q_1 \xrightarrow{0,1} q_2$; $q_2$ loops on 1 and moves to $q_3$ on 0,1.
+S: Start $\{q_0\}$. Read 0 → $\{q_0\}$; 0 → $\{q_0\}$; 1 → $\{q_0, q_1\}$; 1 → $\{q_0, q_1, q_2\}$.
+→ **(A)**.
+
+## 27 | cd | Code Optimisation: terminology
+H: Replacing `4*5` by `20` at compile time has a specific name.
+S: That is **constant folding**, not common-subexpression elimination. (A), (B) and (C) are true. The false statement → **(D)**.
+
+## 28 | ga | Software Engineering: process models
+H: Waterfall = rigid stages; evolutionary = incremental specifications.
+H: Component-based reuse forces requirement compromises; spiral is risk-driven.
+S: 1-d, 2-a, 3-b, 4-c → **(B)**.
+
+## 29 | os | Disk Scheduling: SSTF
+H: Always serve the pending request nearest to the current head position.
+S: Head at 100: serve 100 (0 away), then 105, then 110. From 110, 90 is 20 away and 135 is 25 away, so 90 is next.
+90 is served after **3** requests.
+
+## 30 | os | Threads: user-level and kernel-level
+H: Threads of the same process always share the code segment.
+S: (A) ✔ the kernel doesn't see user-level threads. (B) ✔ one blocking call blocks the whole process. (C) ✔ no kernel trap is needed. (D) ✘ kernel threads of a process do share the code segment → **(D)**.
+
+## 31 | db | Functional Dependencies: candidate key
+H: Compute attribute closures; E, F and H never appear on a right side.
+S: Any key must contain E, F, H. Closure of {E,F,H}:
+- EF → G and F → I, J give EFGHIJ;
+- EH → K, L gives K, L;
+- K → M and L → N give M, N.
+
+That is every attribute, so {E, F, H} is the key → **(B)**.
+
+## 32 | db | SQL: constraints
+H: Can a CHECK constraint look at another table (and cascade)?
+H: A foreign key must reference a key (or unique) attribute set.
+S: S1 ✘: foreign keys with referential actions can't be replaced by plain CHECK assertions in SQL.
+S2 ✘: `a` alone is not a key of R (the key is (a, b)), so `FOREIGN KEY (a) REFERENCES R` is invalid.
+Both false → **(D)**.
+
+## 33 | cn | Routing: link-state vs distance-vector
+H: Link state floods LSAs and runs Dijkstra; distance vector exchanges vectors with neighbours.
+H: Split horizon fixes only two-node loops.
+S: S1 ✔ link state is computationally heavier. S2 ✘ split horizon does not prevent all persistent loops (count-to-infinity can still occur). S3 ✔ link state converges faster → **(D)**.
+
+## 34 | cn | Security: hash functions
+H: A message digest is a cryptographic hash.
+S: SHA-1 and MD5 are hash functions; RSA and DES are encryption algorithms → **(C)**.
+
+## 35 | cn | Application Layer: web request sequence
+H: A name must be resolved before a connection can be made.
+S: DNS resolution (4) → TCP connection (2) → HTTP request (1) → HTTP response (3) → **(C)**.
+
+## 36 | cn | Token Ring: lost-token timeout
+H: In the worst case the token makes one full trip, with every station holding it for its maximum time.
+H: Ring propagation: 2 km at $2\times10^8$ m/s.
+S: Propagation time = 2000 / (2×10⁸) s = 10 μs. Holding time = 10 stations × 2 μs = 20 μs.
+Minimum wait ≈ 10 + 20 = **30** μs. The official range 28–30 also accepts excluding the monitor's own holding time.
+
+## 37 | cn | TCP: congestion control after a timeout
+H: A timeout sets the threshold to half the window (16 KB) and cwnd back to 1 MSS (2 KB).
+H: Slow start doubles cwnd each RTT up to the threshold, then cwnd grows by 1 MSS per RTT.
+S: Slow start 2 → 4 → 8 → 16 KB: 3 RTTs. Congestion avoidance 16 → 18 → … → 32 KB: 8 RTTs.
+Total 11 RTTs × 100 ms = **1100** ms (the official range is 1100–1300, depending on how the first RTT is counted).
+
+## 38 | cn | Sliding Window: sequence number bits
+H: Utilisation $= \dfrac{W\,T_t}{T_t + 2T_p}$.
+H: Selective repeat needs a sequence space of at least $2W$.
+S: $T_t = \frac{8\times1024}{1.5\times10^6}$ s ≈ 5.46 ms, and $2T_p = 100$ ms.
+$0.6 = \frac{W\cdot5.46}{105.46} \Rightarrow W \approx 11.6$, so $W = 12$.
+Sequence space $2W = 24$ needs $\lceil\log_2 24\rceil$ = **5** bits.
+
+## 39 | db | Serializability: precedence graph
+H: Draw an edge Ti → Tj for each conflicting pair (at least one write) where Ti's operation comes first.
+S: (D) r2 w2 r3 r1 w1: w2 < r3 gives T2→T3; w2 < r1, w1 gives T2→T1; r3 < w1 gives T3→T1. There is no cycle, so it is conflict serializable (T2, T3, T1).
+The others each contain a cycle (e.g. (A): r1 < w2 and r2 < w1 give T1 ⇄ T2) → **(D)**.
+
+## 40 | db | Normalisation: BCNF and minimal cover
+H: In a two-attribute table every non-trivial FD has a key on its left side.
+H: A cover must imply every original FD; check AB → E.
+S: S1 ✔: with two attributes the table is always in BCNF.
+S2 ✘: from {AB→C, D→E, E→C}, the closure is AB⁺ = {A, B, C}, so AB → E is lost.
+→ **(A)**.
+
+## 41 | os | Deadlock: Banker's algorithm requests
+H: Need = Max − Allocation: P0 (8,4,2), P1 (3,0,0), P2 (1,2,2). Available (3,2,2).
+H: Pretend to grant each request, then look for a safe sequence.
+S: **REQ1** (P0 gets 2 Z): available (3,2,0). P1 can finish → (6,4,0). Now P0 needs 8 X and P2 needs 2 Z; neither can run → unsafe, refuse.
+**REQ2** (P1 gets 2 X): available (1,2,2) and P1 now needs (1,0,0). P1 finishes → (6,4,2). P2 finishes → (8,5,3). P0 finishes → safe, grant.
+Only REQ2 → **(B)**.
+
+## 42 | os | CPU Scheduling: SRTF
+H: At every arrival, run the job with the least remaining time.
+H: Turnaround = completion − arrival.
+S: Gantt chart: A 0–3 | B 3–5 | A 5–8 | C 8–12 | E 12–15 | D 15–21.
+At t = 7, A has 1 ms left, beating D's 6 ms. At t = 10, C has 2 ms left, beating E's 3 ms.
+Turnaround: A 8, B 2, C 7, D 14, E 5. Total 36; average 36/5 = **7.2** ms.
+
+## 43 | os | Page Replacement: optimal
+H: On a fault, evict the page whose next use is farthest in the future (or never).
+S: 1, 2, 3 → 3 faults. 4: evict 3 (used last) → fault 4. 2, 1 hit. 5: evict 1 (never used again) → fault 5. 3: evict 5 → fault 6. 2, 4 hit. 6 → fault 7.
+Total **7** page faults.
+
+## 44 | cd | LR Parsing: conflicts in an item set
+H: A shift is possible only on the symbol right after the dot.
+H: The only reduce item is Q → R. ; it applies on the lookahead set of Q.
+S: The item $S \to L.>R$ shifts on '>', not '<'. $Q \to R.$ reduces only on symbols that can follow Q. With input '<' there is no shift, and only one possible reduce, so there is neither a shift-reduce nor a reduce-reduce conflict → **(D)**.
+
+## 45 | toc | Recursive and R.E. Languages: complements
+H: If both $L$ and $\bar L$ are r.e., run both machines in parallel: one of them must accept.
+S: Then $L$ would be recursive. So "both r.e. but not recursive" is impossible. The other three situations all occur → **(C)**.
+
+## 46 | toc | Regular Expressions: DFA equivalence
+H: The DFA accepts exactly the strings ending in 1 (state 2 = last symbol was 1).
+H: Test each expression on a string like 0101.
+S: I: $0^*1(1+00^*1)^*$ produces every string ending in 1 ✔. III: $(0+1)^*1$ ✔.
+II: $0^*1^*1 + 11^*0^*1$ misses 0101 (it starts with 0 but has a 0 after a 1) ✘.
+I and III only → **(B)**.
+
+## 47 | ga | Quantitative Aptitude: weighing puzzle
+H: If every coin weighed 10 g, the 1+2+4+8+16 = 31 coins would weigh 310 g.
+H: Each 11 g coin adds 1 g; write the extra weight in binary.
+S: Extra weight = 323 − 310 = 13 = 1 + 4 + 8, so bags 1, 3 and 4 hold the 11 g coins. Product = 1 × 3 × 4 = **12**.
+
+## 48 | toc | Complexity Classes: P vs NP
+H: Max-clique is NP-hard; a polynomial algorithm for it puts every NP problem in P.
+S: Then P = NP. Under the usual exam convention every non-trivial problem in P is then NP-complete, so P = NP = NPC. The official key is **(D)**.
+(Strictly, ∅ and Σ* can never be NP-complete, which is why (C) is sometimes argued. GATE's key accepts (D).)
+
+## 49 | algo | Divide and Conquer: min and max together
+H: Compare elements in pairs: the larger goes to the max-candidates, the smaller to the min-candidates.
+S: 50 pair comparisons, then 49 for the max and 49 for the min.
+Total $\lceil 3n/2\rceil - 2 = 150 - 2$ = **148**.
+
+## 50 | pds | Hashing: chaining
+H: Compute $k \bmod 9$ for every key.
+S: 5→5, 28→1, 19→1, 15→6, 20→2, 33→6, 12→3, 17→8, 10→1.
+Slot 1 holds 3 keys (the maximum). Slots 0, 4 and 7 are empty (minimum 0). Average = 9 keys / 9 slots = 1.
+So 3, 0 and 1 → **(A)**.
+
+## 51 | algo | Code Analysis: maximum subarray
+H: Z is the sum of E[i..j]; Y keeps the largest such sum.
+H: Y starts as the whole-array sum, which is itself one sub-array.
+S: The triple loop tries every sub-array E[i..j] and keeps the maximum sum. So it returns the maximum possible sum of elements in any sub-array → **(A)**.
+
+## 52 | algo | Loop Analysis: counting multiplications
+H: For fixed $i, j$ the k-loop runs $n - j$ times.
+H: Each $j$ is reached for $i = 1..j$, i.e. $j$ times.
+S: Total $= \sum_{j=1}^{n} j(n-j) = n\cdot\frac{n(n+1)}{2} - \frac{n(n+1)(2n+1)}{6} = \frac{(n-1)\,n\,(n+1)}{6}$.
+That is one-sixth of the product of three consecutive integers → **(C)**.
+
+## 53 | coa | Pipelining: speedup with stalls
+H: Ideal speedup = number of stages; stalls raise the average CPI.
+S: CPI = 1 + 0.25 × 2 = 1.5. Speedup = 6 / 1.5 = **4**.
+
+## 54 | coa | Cache: LRU miss ratio
+H: Between two accesses to the same block there are at most $k \le A$ other distinct blocks.
+H: With LRU and associativity ≥ k, a re-referenced block is still in the cache.
+S: Only the first access to each of the $n$ unique blocks misses (compulsory misses). Miss ratio = $n/N$ → **(A)**.
+
+## 55 | dl | Multiplexers: deriving a function
+H: With select lines $S_1 = P$, $S_0 = Q$, input $i$ is chosen when $PQ$ equals $i$ in binary.
+S: $F = \bar P\bar Q\cdot0 + \bar PQ\cdot1 + P\bar Q\cdot R + PQ\cdot\bar R = \bar PQ + P\bar QR + PQ\bar R$.
+Since $\bar PQ\bar R + PQ\bar R = Q\bar R$, we can replace $PQ\bar R$ by $Q\bar R$:
+$F = \bar PQ + Q\bar R + P\bar QR$ → **(A)**.
+
+## 56 | em | Calculus: differential equations
+H: Differentiate $f = x\sin x$ twice.
+S: $f' = \sin x + x\cos x$, $f'' = 2\cos x - x\sin x$.
+$f'' + f = 2\cos x$, so $2\cos x + t\cos x = 0$ and $t$ = **−2**.
+
+## 57 | em | Calculus: intermediate value theorem
+H: Look at $g(y) = f(y) - f(y+1)$ on $[0,1]$.
+S: $g(0) = f(0) - f(1) = -2$ and $g(1) = f(1) - f(2) = 2$. $g$ is continuous, so $g(y) = 0$ for some $y \in (0,1)$, i.e. $f(y) = f(y+1)$ → **(A)**.
+
+## 58 | em | Probability: dice sums
+H: 22 is just 2 below the maximum 24.
+H: Count the ways to take a total of 2 "pips" away from four dice showing 6.
+S: Deficits $d_1 + d_2 + d_3 + d_4 = 2$ with $d_i \ge 0$: $\binom{5}{3} = 10$ outcomes. So $X$ = **10**.
+
+## 59 | dl | Recurrences: counting sequences
+H: An n-pennant ends in either 1 or 2.
+H: $P(n) = P(n-1) + P(n-2)$ with $P(1) = 1$, $P(2) = 2$.
+S: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89 → $P(10)$ = **89**.
+
+## 60 | dl | Functions: counting
+H: $\{0,1\}^4$ has 16 elements, so $S$ has $2^{16}$ functions.
+H: N counts the functions from a $2^{16}$-element set into {0,1}.
+S: $|S| = 2^{16}$. A function from $S$ to $\{0,1\}$ picks 0 or 1 for each element, so $N = 2^{2^{16}}$.
+$\log_2 N = 2^{16}$ and $\log_2\log_2 N$ = **16**.
+
+## 61 | dl | Graph Theory: counting edges in a grid
+H: This is a 12 × 12 grid where each vertex joins its "king-move" neighbours.
+H: Count horizontal, vertical and diagonal edges separately.
+S: Horizontal: 12 rows × 11 = 132. Vertical: 132. Diagonals: 2 directions × 11 × 11 = 242.
+Total = 132 + 132 + 242 = **506**.
+
+## 62 | dl | Graph Theory: degree sequences
+H: Only four vertices have non-zero degree in (3,3,3,1,0,0).
+S: A degree-3 vertex must be adjacent to all three other non-isolated vertices. Then the fourth vertex is adjacent to all three degree-3 vertices, so it has degree 3, not 1. (3,3,3,1,0,0) is not graphic → **(C)**.
+
+## 63 | dl | Propositional Logic: truth tables
+H: "Exactly two true" means three cases: (p,q), (p,r) or (q,r) true.
+S: Check (B) $(\neg(p\leftrightarrow q)\wedge r)\vee(p\wedge q\wedge\neg r)$:
+- p, q true, r false → the second disjunct is true;
+- p, r true (q false) → $p\leftrightarrow q$ is false, so the first disjunct is true;
+- q, r true (p false) → likewise the first disjunct is true.
+
+True in every case → **(B)**.
+
+## 64 | db | SQL: nested queries
+H: A multi-column IN compares (dept-id, hire-date) pairs.
+H: GROUP BY inside a subquery with a join is perfectly legal.
+S: The subquery returns each department's latest hire date for location 1700, and the outer query picks the matching employees. It runs and gives the right answer → **(B)**.
+
+## 65 | coa | Performance: clock frequency
+H: Execution time $T = \dfrac{IC \times CPI}{f}$.
+S: $T_2 = 0.75T_1$ and $CPI_2 = 1.2\,CPI_1$, so $f_2 = \frac{1.2}{0.75}f_1 = 1.6 \times 1$ GHz = **1.6** GHz.

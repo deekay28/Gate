@@ -56,7 +56,7 @@ for r in runs:
 qs = []
 for i, (n, pi, y, label) in enumerate(numbered):
     end = numbered[i + 1] if i + 1 < len(numbered) else None
-    segs = []; p, top = pi, y - 11
+    segs = []; p = pi; above = [s[1] for s in stops[pi] if s[1] < y + 1]; top = max(y - 11, (max(above) + 2) if above else 0)
     while True:
         hard = [s[0] for s in stops[p] if s[0] > top + 6]
         bottom = min(hard) - 3 if hard else max(w['y1'] for w in pages[p][2]) + 4
@@ -79,11 +79,12 @@ for i, (n, pi, y, label) in enumerate(numbered):
         W = pages[p][0]
         xs = [w['x1'] for w in ws] or [W - 60]
         x0 = min([w['x0'] for w in ws] + [60]) - 4
-        box = (int(max(x0, 20) * S), int(t * S), int(min(max(xs) + 10, W - 20) * S), int(b * S))
+        box = (int(max(x0, 20) * S), int(t * S), int((W - 20 if os.environ.get('FULLW') else min(max(xs) + 10, W - 20)) * S), int(b * S))
         c = im.crop(box)
-        px = c.point(lambda v: 255 if v < 200 else 0).getbbox()
+        px = c.point(lambda v: 255 if v < int(os.environ.get('THR', '200')) else 0).getbbox()
+        if os.environ.get('FULLW') and px: px = (px[0], px[1], px[2], px[3])
         if not px: continue
-        c = c.crop((0, max(0, px[1] - 6), c.width, min(c.height, px[3] + 6)))
+        c = c.crop((0, max(0, px[1] - 6), min(c.width, px[2] + 8) if os.environ.get('FULLW') else c.width, min(c.height, px[3] + 6)))
         fn = f'img/{key}/q{n:02d}{"" if j == 0 else "-" + str(j)}.webp'
         c.save(fn, 'WEBP', quality=60); imgs.append(os.path.basename(fn))
     qs.append(dict(n=n, label=label, text='\n'.join(tl).strip(), imgs=imgs, pages=[s[0] + p0 for s in segs]))
