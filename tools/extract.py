@@ -1,6 +1,6 @@
 import re, json, sys, subprocess, os, html
 from PIL import Image
-papers = {'2023-1':'cs2023','2022-1':'cs2022','da-2024-1':'da2024','da-2025-1':'da2025','da-2026-1':'da2026','2024-1':'a73953f6-CS12024','2024-2':'32170fd7-CS224S6','2025-1':'8483a918-CS12025','2025-2':'b4d4fa1c-CS22025','2026-1':'4b363925-CS1','2026-2':'e3d096e1-CS2'}
+papers = {'2013-1':'cs2013','2023-1':'cs2023','2022-1':'cs2022','da-2024-1':'da2024','da-2025-1':'da2025','da-2026-1':'da2026','2024-1':'a73953f6-CS12024','2024-2':'32170fd7-CS224S6','2025-1':'8483a918-CS12025','2025-2':'b4d4fa1c-CS22025','2026-1':'4b363925-CS1','2026-2':'e3d096e1-CS2'}
 DPI = 150; S = DPI / 72
 def words(pdf):
     out = subprocess.run(['pdftotext', '-bbox', pdf, '-'], capture_output=True, text=True).stdout
@@ -32,7 +32,7 @@ for key, base in papers.items():
         for l in ls:
             txt = ' '.join(w['t'] for w in l)
             y = min(w['y0'] for w in l)
-            if re.search(r'(?i:carry (ONE|TWO) marks?)|(?i:^Q\.\s?\d+\s*[–-]\s*Q\.)|^General Aptitude|^END OF|^Computer Science|Organi[sz]ing Institute|^Page \d+ of \d+|^(CS|DA)\s+Page \d+ of|^(CS|DA)$', txt) or (y < 70):
+            if re.search(r'(?i:carry (ONE|TWO) marks?)|(?i:^Q\.\s?\d+\s*[–-]\s*Q\.)|^General Aptitude|^END OF|^Computer Science|Organi[sz]ing Institute|^Page \d+ of \d+|^(CS|DA)\s+Page \d+ of|^CS-[A-D]\s+\d+\s*/\s*\d+|^(CS|DA)$|^Common Data|^Statement for Linked|^Linked Answer Questions', txt) or (y < 70):
                 st.append((y, max(w['y1'] for w in l)))
             m = re.match(r'^Q\.(\d*)$', l[0]['t'])
             if m and not re.search(r'(?i)carry|^Q\.\s?\d+\s*[–-]', txt) and l[0]['x0'] < 110:
@@ -41,7 +41,7 @@ for key, base in papers.items():
                     # the Q label may sit beside the 2nd line of the question: pull the top up to a line just above
                     ys = sorted({round(min(w['y0'] for w in l2), 1) for l2 in ls if l2[0]['x0'] > 90 and y - 60 < min(w['y0'] for w in l2) < y - 2}, reverse=True)
                     top0 = y
-                    for yy in ys:
+                    for yy in ([] if os.environ.get("NOADJ") else ys):
                         if top0 - yy <= 16: top0 = yy
                         else: break
                     if top0 < y: adj.append((key, num, round(y - top0, 1)))

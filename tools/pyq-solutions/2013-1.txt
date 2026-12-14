@@ -1,0 +1,366 @@
+## 1 | ga | Verbal Aptitude: vocabulary
+H: Nadir is the opposite of zenith.
+S: The nadir is the lowest point (of a curve, of someone's fortunes). Zenith is the highest. So the closest meaning is **Lowest** → **(B)**.
+
+## 2 | ga | Verbal Aptitude: analogy
+H: Universalism vs particularism and diffuseness vs ? are pairs of opposites (Trompenaars' cultural dimensions).
+S: Universalism (general rules) is the opposite of particularism (case by case). In the same way, diffuseness (spread over everything) is the opposite of **specificity** → **(A)**.
+
+## 3 | ga | Quantitative Aptitude: arithmetic progression
+H: The sum is largest if we stop adding just before the terms turn negative.
+S: Terms: 44, 42, …, 2, 0. Adding 0 does not change the sum, and later terms are negative.
+$2 + 4 + \dots + 44 = 2(1 + 2 + \dots + 22) = 2 \cdot \frac{22 \cdot 23}{2} = 506$ → **(C)**.
+
+## 4 | ga | Verbal Aptitude: conditional sentences
+H: "Were you a bird" = "If you were a bird": an unreal present condition.
+S: Second conditional: If + past (were), … **would** + base verb. So "you **would fly** in the sky" → **(A)**.
+
+## 5 | ga | Verbal Aptitude: articles
+H: "European" begins with a "you" sound, a consonant sound.
+S: The article depends on the sound, not the letter. "European" starts with /j/ (a consonant sound), so it must be "**a** European". (C) "She is an European" is incorrect → **(C)**.
+
+## 6 | ga | Quantitative Aptitude: telescoping sums
+H: Rationalise: $\frac{1}{\sqrt{k}+\sqrt{k+1}} = \sqrt{k+1}-\sqrt{k}$.
+S: Each term becomes $\sqrt{k+1}-\sqrt{k}$. The sum from $k = 1$ to $80$ telescopes:
+$\sqrt{81} - \sqrt{1} = 9 - 1 = 8$ → **(B)**.
+
+## 7 | ga | Quantitative Aptitude: probability
+H: Count the 2-digit multiples of 7.
+S: There are 90 two-digit numbers (10–99). Multiples of 7 among them: 14, 21, …, 98, which is $98/7 - 14/7 + 1 = 14 - 2 + 1 = 13$.
+Not divisible by 7: $90 - 13 = 77$. Probability $= 77/90$ → **(D)**.
+
+## 8 | ga | Verbal Aptitude: inference from a passage
+H: What did the spider teach Bruce?
+S: The spider kept failing but did not give up, and that stopped Bruce from giving up on life. The passage supports "**no adversity justifies giving up hope**" → **(D)**.
+(A) and (C) are not what the passage shows, and honesty (B) is not mentioned.
+
+## 9 | ga | Quantitative Aptitude: average speed
+H: Average speed = total distance / total time. Take the journey as a convenient length.
+S: Let the journey be 120 km: 60 km by train, 30 km by bus, 30 km by cycle.
+Time $= 60/60 + 30/30 + 30/10 = 1 + 1 + 3 = 5$ h.
+Average speed $= 120/5 = 24$ km/h → **(C)**.
+
+## 10 | ga | Quantitative Aptitude: percentages
+H: Cost ∝ (wage per day) × (number of days). Wages go up by 1/5, the time goes down by 1/24.
+S: New cost $= 13200 \times \frac{6}{5} \times \frac{23}{24} = 13200 \times \frac{138}{120} = 13200 \times 1.15 = 15180$ → **(B)**.
+
+## 11 | dl | Discrete Maths: properties of binary operations
+H: Test $x ⊕ y = x^2 + y^2$ for both laws using small numbers.
+S: Commutative: $x^2 + y^2 = y^2 + x^2$ ✔.
+Associative? $(x⊕y)⊕z = (x^2+y^2)^2 + z^2$, but $x⊕(y⊕z) = x^2 + (y^2+z^2)^2$.
+With $x = 1, y = 0, z = 0$: the left side is 1, the right side is 1. With $x = 1, y = 1, z = 0$: $(2)^2 + 0 = 4$ vs $1 + 1 = 2$ ✘.
+So it is commutative but not associative → **(A)**.
+
+## 12 | em | Probability: Poisson distribution
+H: $P(X = k) = e^{-λ}λ^k/k!$ with λ = 3. "Fewer than 3" means k = 0, 1, 2.
+S: $P = e^{-3}\left(1 + 3 + \frac{9}{2}\right) = \frac{17}{2}e^{-3} = \frac{17}{2e^3}$ → **(C)**.
+
+## 13 | em | Linear Algebra: properties of determinants
+H: Use column and row operations (adding a multiple of one line to another keeps the determinant). Swapping two columns changes its sign.
+S: (A): columns are $1,\ x(x+1),\ x+1$. Do C3 − C1 → $x$, then C2 − C3 → $x^2$. That gives columns $1, x^2, x$: the original with columns 2 and 3 swapped, so (A) $= -\det$. **Not equal.**
+(B): C2 − C1 and C3 − C1 give back $1, x, x^2$. Equal.
+(C): R1 − R2 and R2 − R3 are row operations that keep the determinant. Equal.
+(D): R1 + R2 and R2 + R3 are also allowed row operations. Equal.
+So the answer is **(A)**.
+
+## 14 | dl | Number Representation: 2's complement range
+H: An n-bit 2's complement number ranges from $-2^{n-1}$ to $2^{n-1}-1$.
+S: With 8 bits the range is −128 to 127. The smallest is **−128** (bit pattern 1000 0000) → **(B)**.
+
+## 15 | dl | Combinational Circuits: encoders
+H: Several inputs can be 1 at once (the x's), and the output gives the index of the highest active one.
+S: If $D_3 = 1$ the output is 11 whatever the other inputs are. If $D_2 = 1$ (and $D_3 = 0$) it is 10, and so on. V shows whether any input is active.
+The output is the index of the highest-priority active input, so this is a **priority encoder** → **(A)**.
+
+## 16 | algo | Sorting: selection sort swaps
+H: Selection sort does at most one swap per pass.
+S: Each of the $n - 1$ passes finds the minimum and swaps it into place once. So the number of swaps is at most $n - 1 = O(n)$ → **(B)**.
+
+## 17 | pds | Binary Search Trees: insertion
+H: A BST is not necessarily balanced.
+S: In the worst case (keys inserted in sorted order) the BST becomes a chain of height $n$. Inserting then walks the whole chain, so the tight upper bound is $O(n)$ → **(C)**.
+
+## 18 | toc | Regular Languages: operations on languages
+H: $Φ^* = \{ε\}$, and concatenating anything with Φ gives Φ.
+S: $L_1 L_2^* = Φ \cdot a^* = Φ$.
+$L_1^* = Φ^* = \{ε\}$.
+So $L_1L_2^* ∪ L_1^* = Φ ∪ \{ε\} = \{ε\}$ → **(A)**.
+
+## 19 | cd | Parsing: bottom-up reductions
+H: With no ε- or unit productions, each reduction shrinks the sentential form by at least one symbol.
+S: Start with $n$ tokens and end with the single start symbol. The shortest RHS has length 2, so each reduce removes at least one symbol. The most reductions happen when each removes exactly one: $n - 1$ reduces → **(B)**.
+
+## 20 | os | CPU Scheduling: aging-based priority
+H: The process that has waited longest gets the highest priority and runs next.
+S: All processes start at priority 0. Every T units the running process's waiting time (and so priority) resets, while the others' priorities grow. The process that has waited the longest runs next. Processes therefore take turns, each running for one quantum T: this is **round robin** → **(B)**.
+
+## 21 | cn | Software/Web Technologies: matching
+H: Service-oriented computing works by publishing, finding and binding services.
+S: Service-oriented computing → publish-find-bind (3). Heterogeneous communicating systems → interoperability (1). Information representation → XML (4). Process description → BPMN (2).
+P-3, Q-1, R-4, S-2 → **(C)**.
+
+## 22 | cn | Transport Layer: TCP vs UDP
+H: Which services need reliability, and which need speed or small single requests?
+S: Real-time multimedia → **UDP** (low latency, loss is tolerable). File transfer (FTP) → **TCP**. DNS → **UDP** (short queries). Email (SMTP) → **TCP**.
+UDP, TCP, UDP, TCP → **(C)**.
+
+## 23 | cn | Network Security: digital signature + encryption
+H: Sign with the sender's private key. Encrypt so that only the receiver's private key can decrypt.
+S: X signs with **X's private key**, then encrypts ⟨M, σ⟩ with **Y's public key**.
+Y decrypts with **Y's private key**, then checks the signature with **X's public key** → **(D)**.
+
+## 24 | cn | Layering: hops through routers
+H: Count the network and data-link layer visits at S, at each router and at D.
+S: Network layer: S, R1, R2, D → 4 times.
+Data-link layer: S (1), R1 (in and out = 2), R2 (2), D (1) → 6 times → **(C)**.
+
+## 25 | db | Indexing: clustered index
+H: "Clustered" refers to the physical order of the records.
+S: An index is clustered when the data records are stored in the same order as the index's data entries (the search key). This is not about candidate or primary keys → **(C)**.
+
+## 26 | os | Deadlocks: resource ordering
+H: Deadlock cannot happen if every process takes its semaphores in one global order.
+S: (B) X: b, a, c; Y: b, c, d; Z: a, c, d. All three follow the global order **b < a < c < d**, so no cycle of waiting can form. Deadlock-free.
+The others can deadlock. For example, in (A) X holds a and waits for b, Y holds b and waits for c, and Z holds c and waits for a: a cycle.
+So → **(B)**.
+
+## 27 | toc | Decidability: closure properties
+H: Recursively enumerable languages are not closed under complement.
+S: 1. Every NTM has an equivalent DTM — true.
+2. Turing-recognisable languages are closed under union, but **not** under complement — **false**.
+3. Decidable languages are closed under intersection and complement — true.
+4. Turing-recognisable languages are closed under union and intersection — true.
+Only statement 2 is false → **(C)**.
+
+## 28 | algo | Complexity Classes: P and NP
+H: Cycle detection is a simple DFS. P ⊆ NP.
+S: 1. Cycle detection in an undirected graph takes $O(V + E)$ with DFS, so it is in P — true.
+2. P ⊆ NP, so it is also in NP — true.
+3. NP-complete problems are in NP, which means a nondeterministic poly-time algorithm exists — true.
+→ **(A)**.
+
+## 29 | algo | Graph Algorithms: Bellman-Ford complexity
+H: Bellman-Ford runs in $Θ(VE)$.
+S: A complete graph has $V = n$ and $E = Θ(n^2)$. So the time is $Θ(n \cdot n^2) = Θ(n^3)$ → **(C)**.
+
+## 30 | coa | Cache: set-associative mapping
+H: Block $j$ goes to set $j \bmod v$. Set $s$ occupies lines $sk$ to $sk + k - 1$.
+S: Set $s = j \bmod v$. The sets are laid out one after another with $k$ lines each, so set $s$ starts at line $s \cdot k$.
+The block can be in any of lines $(j \bmod v)k$ to $(j \bmod v)k + (k-1)$ → **(A)**.
+
+## 31 | dl | Boolean Algebra: XNOR forms
+H: $x ⊕ y' = x' ⊕ y = (x ⊕ y)'$, but complementing both inputs cancels out.
+S: (A) $xy + x'y'$ is XNOR.
+(B) $x ⊕ y'$ = XNOR.
+(C) $x' ⊕ y$ = XNOR.
+(D) $x' ⊕ y' = x ⊕ y$ = XOR, which is **not** XNOR → **(D)**.
+
+## 32 | em | Calculus: continuity
+H: Continuity at 3 needs the left limit, the right limit and $f(3)$ to be equal.
+S: (A) Left limit $(3+3)/3 = 2$. Right limit $3 - 1 = 2$. $f(3) = 2$. **Continuous.**
+(B) $\lim_{x→3} (8 - x) = 5 \neq f(3) = 4$.
+(C) Left side $= 6$, right side $\to -1$.
+(D) $1/(x^3 - 27)$ is undefined at 3 and blows up there.
+→ **(A)**.
+
+## 33 | em | Numerical Methods: trapezoidal rule
+H: $\int ≈ \frac{h}{2}[f_0 + f_n + 2(f_1 + \dots + f_{n-1})]$ with $h = 0.3$.
+S: Interior sum: $0.09 + 0.36 + 0.81 + 1.44 + 2.25 + 3.24 + 4.41 + 5.76 + 7.29 = 25.65$.
+$\int ≈ 0.15 \times [0 + 9 + 2(25.65)] = 0.15 \times 60.3 = 9.045$ → **(D)**.
+(The exact value of $\int_0^3 x^2\,dx$ is 9. The trapezoidal rule overestimates for a convex function.)
+
+## 34 | em | Probability: expected number of triangles
+H: Use linearity of expectation over every triple of vertices.
+S: There are $\binom{8}{3} = 56$ triples. A triple is a triangle only if all 3 edges are present: probability $(1/2)^3 = 1/8$.
+Expected number $= 56 \times \frac{1}{8} = 7$ → **(C)**.
+
+## 35 | dl | Graph Theory: handshaking lemma
+H: The sum of the degrees is $2|E|$.
+S: Q: every edge adds 2 to the degree sum, so the sum is even — true.
+P: an even total forces the number of odd-degree vertices to be even — true.
+Both → **(C)**.
+
+## 36 | dl | Graph Theory: line graphs
+H: Try small examples: a star $K_{1,3}$ and $K_4$.
+S: P: the line graph of $C_n$ is $C_n$ — true.
+Q: false. In $L(K_4)$ the edges $\{1,2\}$ and $\{3,4\}$ share no vertex, so they are not adjacent.
+R: false. The star $K_{1,5}$ is planar, but its line graph is $K_5$, which is not planar.
+S: false. The star $K_{1,3}$ is a tree, but its line graph is a triangle.
+Only P → **(A)**.
+
+## 37 | dl | Predicate Logic: translation
+H: "None of my friends are perfect" = "there is no x that is both my friend and perfect".
+S: That is $¬∃x\,(F(x) ∧ P(x))$, equivalently $∀x\,(F(x) → ¬P(x))$ → **(D)**.
+
+## 38 | coa | Control Unit: micro-operations
+H: The PC is saved to memory and replaced with a new address.
+S: MBR ← PC saves the return address. MAR ← X sets where to save it (for example the top of the stack). PC ← Y loads the address of the service routine. Memory ← MBR stores the old PC.
+Saving the PC and jumping to a fixed routine is how an **interrupt service** starts → **(D)**.
+
+## 39 | os | Disk: address calculation
+H: Count sectors. One cylinder = 16 surfaces × 64 sectors = 1024 sectors.
+S: File size $= 42797$ KB $= 42797 \times 2 = 85594$ sectors (512 B each).
+Start ⟨1200, 9, 40⟩ is offset $9 \times 64 + 40 = 616$ into cylinder 1200. That cylinder has $1024 - 616 = 408$ sectors left.
+Remaining $85594 - 408 = 85186 = 83 \times 1024 + 194$. So cylinders 1201–1283 are full and 194 sectors spill into cylinder **1284** → **(D)**.
+
+## 40 | algo | Sorting: heap sort in a time budget
+H: Sorting $m$ elements takes $Θ(m \log m)$. Set this equal to $\log n$.
+S: Need $m \log m = Θ(\log n)$. Try $m = \frac{\log n}{\log\log n}$:
+$m \log m ≈ \frac{\log n}{\log\log n}(\log\log n - \log\log\log n) = Θ(\log n)$ ✔.
+So $Θ\left(\frac{\log n}{\log\log n}\right)$ elements → **(C)**.
+
+## 41 | algo | Asymptotic Analysis: loop counting
+H: Count the iterations, then multiply by the value added each time.
+S: Outer loop: $i = n/2 … n$, about $n/2$ iterations. Inner loop: $j = 2, 4, …, ≤ n$, about $\log_2 n$ iterations.
+Each inner iteration adds $n/2$, so $k ≈ \frac{n}{2} \cdot \log n \cdot \frac{n}{2} = Θ(n^2 \log n)$ → **(B)**.
+
+## 42 | toc | Language Classes: regular vs CFL
+H: $L_1 = 0^*1^*0^*$ is regular. $L_2$ (with $p \neq r$) needs one stack to compare $p$ and $r$.
+S: (A) $L_2$ is context-free — true.
+(B) $L_1 ∩ L_2 = L_2$ (since $L_2 ⊆ L_1$) — CF, true.
+(C) $L_2$ is CFL, so decidable. Decidable languages are closed under complement, so its complement is recursive — true.
+(D) $L_1$ is regular, so its complement is **regular**. "Context-free but not regular" is **false** → **(D)**.
+
+## 43 | toc | Finite Automata: DFA analysis
+H: The bottom state is accepting and traps. The DFA accepts exactly the strings that contain a 0.
+S: Start —0→ accept-trap. Start —1→ middle. Middle —1→ itself, middle —0→ accept-trap. So $L(A)$ = strings with at least one 0 = $(11^*0 + 0)(0+1)^*$.
+1. Regular, so its complement is context-free — true.
+2. $(11^*0+0)(0+1)^*0^*1^* = (11^*0+0)(0+1)^*$ — true.
+3. The start state and the middle state behave the same (both non-accepting; 0 → trap, 1 → middle). They can be merged, so A is **not** minimal — false.
+4. "11" has length 2 but is rejected — false.
+False: 3 and 4 → **(D)**.
+
+## 44 | os | Synchronization: counting semaphore race
+H: S = 2 lets two processes be inside at once, so one update can overwrite another. Make the decrements get lost.
+S: W reads 0. Y reads 0, writes −2, leaves. Z enters, reads −2, writes −4, leaves. W writes 1 (wiping out both decrements), leaves. X reads 1, writes **2**.
+The value can't go higher: only two increments exist. Maximum → **(D)**.
+
+## 45 | db | Query Languages: SQL, RA, TRC, DRC equivalence
+H: Check that each query joins on rollno and filters course 107 and percent > 90.
+S: (I) SQL with DISTINCT — correct.
+(II) The natural join on rollno, then the selection, then the projection on sname. RA removes duplicates — correct.
+(III) Tuple calculus with the same conditions — correct.
+(IV) Domain calculus: $\langle S_N\rangle$ with $\langle S_R, S_N\rangle ∈$ Students, $\langle S_R, 107, R_P\rangle ∈$ Registration and $R_P > 90$ — correct.
+All four → **(A)**.
+
+## 46 | cn | Ethernet: minimum frame size and cable length
+H: For CSMA/CD, transmission time ≥ 2 × propagation time.
+S: $T_t = \frac{10000}{500 \times 10^6} = 20\ μs$. So $T_p \le 10\ μs$.
+Length $\le 2 \times 10^5\ \text{km/s} \times 10 \times 10^{-6}\ \text{s} = 2$ km → **(B)**.
+
+## 47 | cn | IPv4: fragmentation
+H: HLEN counts 4-byte words. The fragment offset counts 8-byte units. M = 0 means the last fragment.
+S: Header $= 10 \times 4 = 40$ bytes. Payload $= 400 - 40 = 360$ bytes.
+First byte $= 300 \times 8 = 2400$. Last byte $= 2400 + 360 - 1 = 2759$.
+M = 0 with a non-zero offset means it is the **last fragment** → **(C)**.
+
+## 48 | ga | Software Engineering: cohesion and coupling
+H: Count the edges inside each module (cohesion) and the edges between modules (coupling), before and after the move.
+S: In the figure, m accesses 2 attributes in M1 and 2 attributes in M2.
+Before the move: m's 2 links into M2 are cross-module links (coupling = 2), and its 2 links in M1 are internal.
+After moving m to M2: its 2 links to M2 become internal, and its 2 links back to M1 become cross-module links (coupling still 2).
+M1 loses 2 internal links and M2 gains 2, so the total (average) cohesion is unchanged too.
+So there is no change → **(A)** (official key).
+
+## 49 | os | Synchronization: producer-consumer with semaphores
+H: Y must not read a[i] before X writes it, and X must not run more than one step ahead.
+S: Option (C): ExitX = P(S); V(R). EntryY = V(S); P(R). Both semaphores start at 0.
+After writing a[i], X waits on S until Y has reached EntryY (Y does V(S)). X then signals R, and Y proceeds with P(R) to read a[i]. This is a rendezvous: Y reads a[i] only after it is written, and X never runs ahead.
+(A) deadlocks immediately (both P's first). In (B) and (D), X can run many steps ahead, and R or S can exceed 1 as binary semaphores, which loses signals.
+→ **(C)**.
+
+## 50 | cd | LR Parsing: merging LR(1) items into LALR
+H: The two sets have the same core (the same items without lookaheads), so LALR merges them.
+S: Merged set: X → c.X, c/d/＄; X → .cX, c/d/＄; X → .d, c/d/＄. There are no completed items, so there is no reduce and no S-R or R-R conflict. The goto on c from both sets reaches sets with the same core, and those merge too.
+1 (cannot merge) — false. 2 (S-R conflict) — false. 3 (R-R conflict) — false. 4 (goto leads to different sets) — false.
+All four are false → **(D)**.
+
+## 51 | toc | Decidability: undecidable problems
+H: CFG emptiness is decidable. CFG universality is not. Rice's theorem covers Turing machines.
+S: 1. $L(G) = Φ$? Decidable (check whether S generates any terminal string).
+2. $L(G) = Σ^*$? **Undecidable.**
+3. Is $L(M)$ regular? **Undecidable** (Rice's theorem).
+4. DFA vs NFA equivalence: convert the NFA to a DFA and compare — decidable.
+→ **(D)**.
+
+## 52 | pds | Recursion: call-by-reference
+H: x refers to p, so every "x = x + 1" changes p. The multiplications happen while unwinding, using the final p.
+S: c goes 4, 3, 2, 1, 0. Each call with c ≠ 0 increments p: 5 → 6 → 7 → 8 → 9, and the call with c = 0 returns 1.
+Unwinding multiplies by x, which is p = 9 at that point, four times: $9^4 = 6561$.
+GATE gave **marks to all** for this question, because the result depends on the language and the evaluation order (C has no reference parameters, and in C++ the order of evaluating `f(x,c) * x` is unspecified).
+
+## 53 | pds | Binary Search Trees: preorder to postorder
+H: In preorder the first element is the root. Smaller keys go left, larger keys go right.
+S: Root 30. Left subtree (20, 10, 15, 25, 23): root 20, left 10 (right child 15), right 25 (left child 23). Right subtree (39, 35, 42): root 39, children 35 and 42.
+Postorder: 15, 10, 23, 25, 20, 35, 42, 39, 30 → **(D)**.
+
+## 54 | algo | Amortized Analysis: queue operations
+H: Each element can be dequeued at most once after it is enqueued.
+S: Over $n$ operations at most $n$ elements are enqueued. All dequeues (including those inside MultiDequeue) remove at most $n$ elements in total. So the total cost is $Θ(n)$, whatever k is → **(A)**.
+
+## 55 | coa | Pipelining: branch penalty
+H: Cycle time = the slowest stage + buffer delay. The branch target is fetched only after the branch executes (EI).
+S: Cycle = 10 + 1 = 11 ns.
+I1–I4 enter in cycles 1–4. I4 finishes EI in cycle 4 + 3 = 7, so I9 is fetched in cycle 8.
+I9, I10, I11, I12 then follow, and I12 enters at cycle 11 and finishes WO at cycle 11 + 4 = 15.
+Time = 15 × 11 = **165 ns** → **(B)**.
+
+## 56 | coa | Memory Organization: decoders for chip selection
+H: Count the rows of chips, then build a decoder for that many rows out of 2×4 decoders.
+S: 16K × 16 from 1K × 8 chips: 16 rows (address) × 2 chips per row (width) = 32 chips.
+Choosing among 16 rows needs a 4-to-16 decoder. That takes one 2×4 decoder driving the enables of four 2×4 decoders: 1 + 4 = **5** → **(B)**.
+
+## 57 | dl | Predicate Logic: equivalences
+H: Push the negation inside: $¬∃x(∀yα ∧ ∀zβ) ≡ ∀x(∀yα → ∃z¬β)$.
+S: $¬∃x(∀yα ∧ ∀zβ) ≡ ∀x(¬∀yα ∨ ¬∀zβ) ≡ ∀x(∀yα → ∃z¬β) ≡ ∀x(∀zβ → ∃y¬α)$.
+These match (B) and (C). (A) and (D) are not equivalent.
+Because more than one option is not equivalent, GATE gave **marks to all** for this question.
+
+## 58 | cd | Register Allocation: spills with two registers
+H: Use code motion to shorten live ranges, then count how many values must be live at once.
+S: With code motion, compute x = c∗c and the test early, and compute d and e only where they are needed.
+Even so, some point needs three values live at once (for example a, c and d or e). With only 2 registers, at least one value must be stored to memory.
+The minimum is **1 spill** → **(B)**.
+
+## 59 | cd | Register Allocation: minimum registers
+H: Find the point where the most variables are live at once (with no reordering).
+S: After `d = c∗a; e = c+a;` the values a, c, d and e are all live: c is needed for x, a for the comparison and for y, and d and e in the else branch.
+So 4 values are live together and 4 registers are needed. Enough registers can be reused afterwards → **(B)**.
+
+## 60 | ga | Software Testing: exposing a flaw
+H: The bug: after A[i] is replaced by newc[j], it is compared again with oldc[j'] for later j'. It shows up when some newc[j] equals a later oldc[j'].
+S: (1) oldc = abc, newc = dab: newc[0] = d and newc[1] = a never equal a later oldc. No flaw shown.
+(2) cde → bcd: b is not in {d, e} and c ≠ e. No flaw.
+(3) bca → cda: newc[0] = c = oldc[1], so b → c → d. **Flaw shown.**
+(4) abc → bac: newc[0] = b = oldc[1], so a → b → a. **Flaw shown.**
+Only two test cases can capture it → **(B)**.
+
+## 61 | ga | Software Testing: exposing a flaw
+H: Run cases 3 and 4 on "abcde" and look for a character replaced twice.
+S: Case (3): 'b' → 'c' (j = 0) → 'd' (j = 1). Expected 'c'. **Exposed.**
+Case (4): 'a' → 'b' (j = 0) → 'a' (j = 1). Expected 'b'. **Exposed.**
+Cases 1 and 2 cannot expose the flaw (see the previous question).
+3 and 4 only → **(C)**.
+
+## 62 | os | Paging: multi-level page table
+H: Each table fits in one page. With 4-byte PTEs, each level indexes $p - 2$ bits, where page size $= 2^p$.
+S: VA = offset + 3 levels: $46 = p + 3(p - 2)$, so $4p = 52$ and $p = 13$.
+Page size $= 2^{13} = 8$ KB → **(C)**.
+
+## 63 | coa | Cache: page colouring for VIPT cache
+H: Index + block bits beyond the page offset decide how many "colours" are needed.
+S: Cache = 1 MB, 16-way, so one way = $2^{20}/16 = 64$ KB. Set index + block offset span 16 bits. The page offset is 13 bits (8 KB pages).
+$16 - 13 = 3$ bits of the index come from the virtual page number, so there are $2^3 = 8$ page colours → **(C)**.
+
+## 64 | db | Functional Dependencies: candidate keys
+H: D never appears on a right-hand side, so it is in every key. Then find which single attributes plus D reach everything.
+S: $A^+ = ABC FH EG$, i.e. everything except D. So AD is a key.
+B → CFH, F → EG, E → A, so $B^+$ ⊇ A and BD is a key.
+$E^+$ ⊇ A ⊇ everything, so ED is a key. $F^+$ ⊇ E, so FD is a key.
+C, G and H do not reach A, B, E or F, so they don't help.
+Keys: AD, BD, ED, FD = **4** → **(B)**.
+
+## 65 | db | Normalization: highest normal form
+H: Prime attributes: A, B, D, E, F. Non-prime: C, G, H. Look for a partial dependency.
+S: A → C: C is non-prime and depends on A, a proper part of the key AD. That is a partial dependency, so R is **not in 2NF**.
+Fields are atomic, so it is in 1NF → **(A)**.
