@@ -1,0 +1,273 @@
+## 1 | ga | Verbal Aptitude: analogy
+H: Courage and bravery are synonyms.
+S: A synonym of yearning is **longing** → **(A)**.
+
+## 2 | ga | Verbal Aptitude: tenses
+H: One past action was interrupted by another past event.
+S: An action in progress that was interrupted in the past takes the past perfect continuous: "We **had been playing** tennis … when it suddenly started to rain" → **(B)**.
+
+## 3 | ga | Data Interpretation: counting
+H: Count row by row the values that are ≤ 4.
+S: Row 1 (0, 1, 0, 2): 4. Row 2 (4, 7, 3, 3): 3. Row 3 (5, 5, 4, 4): 2. Row 4 (6, 7, 3, 2): 2. Total **11** → **(C)**.
+
+## 4 | ga | Analytical Aptitude: overlapping shapes
+H: A region's number is the sum of the numbers of the shapes it lies in (check: the region marked 4 is in the rectangle and the ellipse: 1 + 3).
+S: P is in all three shapes: 1 + 2 + 3 = 6. Q is in the triangle and the ellipse: 2 + 3 = 5. R is in the rectangle and the triangle: 1 + 2 = 3 → **(A)**.
+
+## 5 | ga | Quantitative Aptitude: percentage change
+H: Area is L × W; perimeter and diagonal are not proportional to W alone.
+S: Area becomes L × 1.1W, exactly 10% more. The perimeter $2(L + W)$ and the diagonal $\sqrt{L^2 + W^2}$ grow by less than 10%, and the shape need not become a square → **(C)**.
+
+## 6 | ga | Verbal Aptitude: phrasal verbs
+H: Match each statement to the phrasal verb that answers it: clear up, take up, bring up, look up.
+S: A messy house → "let me **clear it up**" (3). Unhappy with marks → "I will **take it up** with your teacher" (4). Avoiding politics → "I won't **bring it up**" (1). An unknown word → "you can **look it up**" (2). → P–3, Q–4, R–1, S–2 → **(B)**.
+
+## 7 | ga | Analytical Aptitude: monotonic functions
+H: On a strictly increasing or strictly decreasing part, different ages give different weights.
+S: If both brothers were under 50, the older one would weigh more; if both were over 50, the older one would weigh less. Equal weights need the two ages on opposite sides of the peak: $a_1 < 50 < a_2$ → **(B)**.
+
+## 8 | ga | Spatial Aptitude: areas
+H: Each triangle has two sides r and an apex angle of 360°/12 = 30°.
+S: Area of one triangle = $\tfrac12 r^2 \sin 30° = \tfrac{r^2}{4}$. A square of side r has area $r^2$, so it takes 4 triangles, and 12 triangles make 3 squares → **3; 4** → **(A)**.
+
+## 9 | ga | Quantitative Aptitude: exponents
+H: Write everything as powers of 3.
+S: $3^{x^2} = 3^3 \cdot 3^{2x} \Rightarrow x^2 - 2x = 3$. Then $\frac{2^{x^2}}{(2^x)^2} = 2^{x^2 - 2x} = \mathbf{2^3}$ → **(C)**.
+
+## 10 | ga | Data Interpretation: average from a bar chart
+H: The average of 1000(X − 0.2) is 1000(mean of X − 0.2).
+S: Mean of X = (5·20 + 6·40 + 7·30 + 8·10) / 100 = 630 / 100 = 6.3. Average earnings = 1000 × (6.3 − 0.2) = **₹6,100** → **(A)**.
+
+## 11 | ps | Conditional expectation: tower property
+H: Averaging the conditional mean over Y gives back the overall mean.
+S: By the law of total expectation, $E[E[X \mid Y]] = E[X]$ → **(C)**.
+
+## 12 | la | Gaussian elimination: cost
+H: An upper triangular matrix needs no elimination steps, only back substitution.
+S: Back substitution does about $\sum_i i \approx n^2/2$ multiplications and additions: $O(n^2)$ → **(B)**.
+
+## 13 | la | Null space
+H: Every row sum is 1, so $A\mathbf{1} = \mathbf{1}$.
+S: $B\mathbf{1} = A^3\mathbf{1} - 2A^2\mathbf{1} + A\mathbf{1} = \mathbf{1} - 2\cdot\mathbf{1} + \mathbf{1} = 0$. So B is singular, and $Bx = 0$ has **infinitely many** solutions (every multiple of $\mathbf{1}$) → **(C)**.
+
+## 14 | calc | Higher derivatives
+H: $f(x) = \sinh x$; its derivatives alternate between cosh and sinh.
+S: The even-order derivatives of sinh are sinh itself, so $f^{(10)}(0) = \sinh 0 = \mathbf{0}$ → **(A)**.
+
+## 15 | ai | Propositional logic: equivalences
+H: Rewrite the implication without the arrow.
+S: $p \to q \equiv \neg p \vee q$, so $S_1 \equiv S_3$ → **(A)**.
+
+## 16 | dbw | Normalization: dependency preservation
+H: If an FD's attributes are split across tables, how do you check it?
+S: To check a dependency spread over several relations, you must recombine them, so **joins** are run more often → **(C)**.
+
+## 17 | dbw | Relational algebra: reading a query
+H: Work from the inside out: ABC models, then red cars of those models, then their owners.
+S: The inner selection gives the models made by ABC. Joining with Car and keeping red gives red cars made by ABC. Joining with Own and projecting owner gives **all owners of a red car made by ABC** → **(C)**.
+
+## 18 | pdsa | Hashing: linear probing
+H: h(x) = 3x mod 10. Insert in order and step forward on a collision.
+S: 1 → 3; 4 → 2; 5 → 5; 6 → 8. 14 → 42 mod 10 = 2 (taken), 3 (taken), so **4**. 15 → 45 mod 10 = 5 (taken), so **6** → **(D)**.
+
+## 19 | ps | CDF: median
+H: At the median, F(x) = 0.5.
+S: $\frac{3 - t}{4 - t} = \tfrac12 \Rightarrow 6 - 2t = 4 - t \Rightarrow t = \mathbf{2}$ → **(A)**.
+
+## 20 | ps | Normal distribution: linear transforms
+H: E[X] = b, Var(X) = a², and E[(X − b)Z] = aE[Z²] = a.
+S: b = 1; a = −2 from the covariance term; a² = 4 ✓. So a = −2, b = 1 → **(A)**.
+
+## 21 | ps | Exponential distribution
+H: $P(X \ge x) = e^{-\lambda x}$.
+S: $e^{-2\lambda} = 0.25 \Rightarrow 2\lambda = \ln 4 \Rightarrow \lambda = \ln 2$ → **(A)**.
+
+## 22 | ml | Perceptron update
+H: Write $f(x_n; w_{new}, b_{new})$ using the update with $y_n = +1$.
+S: $f_{new}(x_n) = (w + x_n)^\top x_n + b + 1 = f_{old}(x_n) + \|x_n\|^2 + 1 > f_{old}(x_n)$. The update moves the score toward the correct sign → **(A)**.
+
+## 23 | pdsa | Python lists
+H: append adds one element; extend adds each element of an iterable.
+S: `A.extend(B)` gives [1, 2, 3, 4, 5, 6]. `append` would give [1, 2, 3, [4, 5, 6]]. Lists have no update method, and insert needs an index → **(A)**.
+
+## 24 | calc | Differentiability: combinations
+H: g > 1, so g(c) ≠ 0 and the quotient rule applies.
+S: Sums, differences, products and the quotient f/g are differentiable at c. But f∘g needs f to be differentiable at g(c), which is not given, so (D) can fail → **(A), (B), (C)**.
+
+## 25 | la | Orthonormal bases
+H: Rotate the standard basis: you get another orthonormal basis.
+S: $\mathbb{R}^n$ has infinitely many orthonormal bases, so (B) is true. Orthonormal vectors are always independent (take dot products with each), so (D) is true. Independent vectors need not be orthonormal → **(B), (D)**.
+
+## 26 | ai | Bayesian networks: inference
+H: Which methods give exact answers, and which sample?
+S: Variable elimination is **exact** and computes conditional probabilities, so (C) is true. Gibbs sampling and rejection sampling are **approximate**, so (D) is true and (B) is false → **(C), (D)**.
+
+## 27 | pdsa | Binary search: requirements
+H: Binary search needs sorted data and O(1) access to the middle element.
+S: Only a sorted **array** gives $O(\log n)$. An unsorted input breaks the method, and a linked list needs $O(n)$ just to reach the middle → **(C)**.
+
+## 28 | la | Rank-one update
+H: For unit x, $Ax = x + x(x^\top x) = 2x$, and $Ay = y$ for $y \perp x$.
+S: The eigenvalues are 2 (once) and 1 (n − 1 times). They are all non-zero, so A has rank n and is invertible. 0 is not an eigenvalue, and $A^{-1}$ has eigenvalues ½ and 1, all positive → **(A), (B)**.
+
+## 29 | pdsa | Insertion sort: swaps = inversions
+H: The number of swaps in insertion sort equals the number of inversions.
+S: (15, 13) is always 1 inversion, so x must add exactly one more.
+x = 10 is inverted only with 11 ✓. x = 12 adds none ✗. x = 14 is inverted with 13 ✓. x = 16 is inverted with 15 and 13 ✗ → **(A), (C)**.
+
+## 30 | ml | Hierarchical clustering: linkage
+H: Single linkage looks at the closest pair; complete linkage at the farthest pair.
+S: Single linkage uses the minimum distance (DIS-2), and complete linkage uses the maximum (DIS-1) → **(B), (D)**.
+
+## 31 | ps | Bayes' theorem
+H: P(W) = Σ P(box) P(white | box).
+S: P(W) = ½·⅓ + ⅙·⅔ + ⅓·½ = 3/18 + 2/18 + 3/18 = 8/18. P(Box 2 | W) = (2/18)/(8/18) = **0.25**.
+
+## 32 | calc | Limits: rationalising
+H: Multiply and divide by $\sqrt{t^2 + t} + t$.
+S: $\sqrt{t^2 + t} - t = \frac{t}{\sqrt{t^2 + t} + t} = \frac{1}{\sqrt{1 + 1/t} + 1} \to \mathbf{0.5}$.
+
+## 33 | dbw | SQL: scalar subquery
+H: First find the largest SR Nagar loan.
+S: The SR Nagar maximum is 65000. Loans above it are L11 (90000), L23 (80000) and L25 (70000): **3** rows.
+
+## 34 | ml | Least squares without intercept
+H: For $y = wx$: $w = \frac{\sum x_iy_i}{\sum x_i^2}$.
+S: $\sum xy = -1 - 10 + 15 = 4$ and $\sum x^2 = 1 + 4 + 9 = 14$, so $w = 4/14 \approx \mathbf{0.286}$.
+
+## 35 | ml | Bayes classifier: error
+H: Compare $P(y_1)P(x \mid y_1)$ with $P(y_2)P(x \mid y_2)$.
+S: $\tfrac13 \cdot \tfrac34 = \tfrac14$ and $\tfrac23 \cdot \tfrac14 = \tfrac16$, so the classifier picks $y_1$. It is wrong with probability $P(y_2 \mid x) = \frac{1/6}{1/4 + 1/6} = \tfrac25 = \mathbf{0.4}$.
+
+## 36 | ps | Chi-square distribution
+H: Z is standard normal; $E[Z^4] = 3$.
+S: $\text{Var}(Z^2) = E[Z^4] - (E[Z^2])^2 = 3 - 1 = \mathbf{2}$ → **(B)**.
+
+## 37 | la | Matrices with A³ = A
+H: The polynomial $x^3 - x = x(x-1)(x+1)$ has distinct roots, so A is diagonalisable with eigenvalues in {0, ±1}.
+S: A and A² have the same non-zero eigenvalues (±1 squared is 1) and the same eigenvectors, so **rank A = rank A²**. A = 0 and A = I show that the other options can fail → **(D)**.
+
+## 38 | la | Gram matrices
+H: $z^\top A z = \|\sum z_i x_i\|^2$.
+S: Because the $x_i$ are independent, $\sum z_ix_i \ne 0$ for $z \ne 0$. So A is positive definite and therefore **invertible** → **(A)**.
+
+## 39 | ps | Probability from a CDF
+H: $X^2 \le 0.25 \iff -0.5 \le X \le 0.5$.
+S: $F(0.5) - F(-0.5) = \frac{1.5^2 - 0.5^2}{4} = \frac{2}{4} = \mathbf{0.5}$ → **(C)**.
+
+## 40 | ps | Central limit theorem
+H: Y has mean nθ and variance nθ(1 − θ).
+S: Mean = 300 × 0.25 = 75. Variance = 300 × 0.25 × 0.75 = 56.25, so SD = 7.5. The standardised limits are (60 − 75)/7.5 = −2 and (90 − 75)/7.5 = 2, giving $\varphi(2) - \varphi(-2)$ → **(A)**.
+
+## 41 | ps | Exponential to geometric
+H: $P(Y = \ell) = P(\ell \le X < \ell + 1)$.
+S: $= e^{-\lambda\ell} - e^{-\lambda(\ell+1)} = (e^{-\lambda})^\ell(1 - e^{-\lambda})$, so $q = e^{-\lambda} = e^{-\ln 10} = \mathbf{0.1}$ → **(A)**.
+
+## 42 | ml | Backpropagation through ReLU
+H: Do the forward pass first and see which ReLU units are active.
+S: Top unit: $R(au + cv) = R(2 + 3) = 5$. Bottom unit: $R(bu + dv) = R(2 - 3) = 0$. Output: $y = R(4 \cdot 5 - 1 \cdot 0) = 20$, which is active.
+$\partial y/\partial a = e \cdot u = 4 \times 2 = 8$. $\partial y/\partial f$ = the bottom unit's output = 0 → **(A)**.
+
+## 43 | ai | Alpha-beta pruning
+H: Tree-1: after the left leaf, α = 2 at A. Tree-2: after D, α = min(5, y).
+S: Tree-1: at B, the first child x gives β = x. Pruning happens when β ≤ α, so x ≤ 2.
+Tree-2: at E, the first child 2 gives β = 2. Pruning needs 2 ≤ α = min(5, y), so y ≥ 2.
+x ∈ (−∞, 2] and y ∈ [2, ∞) → **(C)**.
+
+## 44 | ai | A* search: expansion order
+H: f = g + h; always expand the smallest f.
+S: From S: A has f = 4 + 2 = 6 and E has f = 1 + 6 = 7. Expand A, which adds B (g = 6, f = 8). Expand E (7), which adds C (g = 3, f = 9). Expand B (8); its path to C is worse. Expand C (9), which adds D (g = 6, f = 8). Expand D, which adds G (g = 9, f = 9). Expand G.
+Order: S, A, E, B, C, D, G → **(C)**.
+
+## 45 | ps | Complement rule
+H: "At least one" is the complement of "none".
+S: $P(\text{no 1s}) = (5/6)^{100}$, so $P(A) = 1 - (5/6)^{100}$ → **(C)**.
+
+## 46 | dbw | OLAP: CUBE
+H: CUBE(D1, D2) groups by every subset: {D1, D2}, {D1}, {D2}, {}.
+S: The groups have 3 × 2 + 3 + 2 + 1 = **12** rows → **(D)**.
+
+## 47 | pdsa | Python sets: tracing
+H: Run the loop by hand; the tuple assignments use the old values on the right.
+S: Start: A = {this, that}, B = {that, other}, C = {other, this}.
+Pass 1: "this" ∈ A, so A, B, C = {this}, {that}, {other}. "that" ∈ B, so A, B, C = {other, this}, {this, that}, {that, other}.
+Pass 2: "this" ∈ A, so A, B, C = {other}, {this}, {that}. "that" ∉ B.
+"other" ∉ C, so the loop stops. Only **B** contains "this" → **(B)**.
+
+## 48 | ml | ReLU properties
+H: The graph of ReLU has a corner at 0.
+S: ReLU is continuous everywhere but not differentiable at 0 (left slope 0, right slope 1). (D) fails for negative a → **(A), (C)**.
+
+## 49 | calc | Extrema on an interval
+H: $f'(x) = x^2 + 7x + 10 = (x + 2)(x + 5)$. Also check the endpoints −8 and 0.
+S: f(−8) ≈ 39.8, f(−5) ≈ 62.3 (local max), f(−2) ≈ 57.8 (local min), f(0) = 133/2 = 66.5.
+The maximum is 133/2 at x = 0 (C), and the minimum is at x = −8, not −2. f′ is a parabola with its lowest point at x = −7/2 (D) → **(C), (D)**.
+
+## 50 | la | Projection matrices
+H: A is the orthogonal projection onto the span of 5 orthonormal vectors.
+S: A is symmetric and positive semidefinite, so its singular values equal its eigenvalues: 1 (five times) and 0 (five times). It has rank 5 < 10, so det = 0 and A is not invertible → **(A), (B)**.
+
+## 51 | calc | Convex functions
+H: f″ > 0 means f′ is strictly increasing.
+S: f′ can be zero at most once, so there is at most one critical point: (B), (C) and (D) hold. But f may have no minimum at all (for example $e^x$), so (A) can fail → **(B), (C), (D)**.
+
+## 52 | la | Norm-preserving matrices
+H: $\|Ax\| = \|x\|$ for all x gives $A^\top A = I$.
+S: A is orthogonal (A) and therefore full rank (D). Rotations are orthogonal but not the identity, and their eigenvalues are complex numbers of modulus 1, not just ±1 → **(A), (D)**.
+
+## 53 | ml | Hard-margin SVM
+H: The class-1 points (2,0) and (0,2) lie on x + y = 2; class 2 is the origin.
+S: The best boundary is x + y = 1, halfway between them. In canonical form, w = (1, 1) and b = −1, so (A) is wrong.
+The support vectors are (2,0), (0,2) and (0,0): **3**. The margin width is $2/\|w\| = 2/\sqrt2 = \sqrt2$. The data are separable, so training accuracy is 100% → **(B), (C)**.
+
+## 54 | ps | Estimators: sample proportion
+H: $\hat p$ is the average of n Bernoulli(p) variables.
+S: $E[\hat p] = p$ (unbiased) and $\text{Var}(\hat p) = p(1 - p)/n$, which falls as n grows → **(A), (C)**.
+
+## 55 | ml | Nearest-mean classifier
+H: Expand both squared distances; the $\|x\|^2$ terms cancel.
+S: $f(x) = 2(\mu_g - \mu_r)^\top x + \|\mu_r\|^2 - \|\mu_g\|^2$, which is linear in x with w and b depending on the means: (B) and (C).
+At x = 0, $f = \|\mu_r\|^2 - \|\mu_g\|^2 < 0$ when $\|\mu_r\| < \|\mu_g\|$, so the label is red, and (A) is wrong → **(B), (C)**.
+
+## 56 | dbw | Keys and NULLs in SQL
+H: Only PRIMARY KEY columns are automatically NOT NULL and unique.
+S: In Customer, aadhaar is just a foreign key (it can repeat), and phone has no constraint, so it may be NULL: (B). In Person, aadhaar is the primary key, so it is a candidate key: (C). It cannot be NULL → **(B), (C)**.
+
+## 57 | dbw | Candidate keys and BCNF
+H: Compute $A^+$, $BC^+$ and $E^+$.
+S: $A^+$ = ABCDEFG (A → BCEF, E → DG), so A is a key. $BC^+$ ⊇ A, so BC is also a key. $E^+$ = EDG, not a key.
+E → DG has a left side that is not a superkey, so R is **not in BCNF** → **(B), (D)**.
+
+## 58 | pdsa | Shortest paths: ruling out edges
+H: A shortest path cannot have a shortcut between non-consecutive vertices.
+S: a-b-c-d is shortest, so (b, d) is not an edge. e-f-g-h is shortest, so (e, g) is not an edge. d(a, h) = 3, so (b, h) is not an edge, since it would make a-b-h of length 2.
+(b, g) creates no shortcut, so it may exist → **(A), (C), (D)**.
+
+## 59 | calc | Lipschitz-type bound
+H: Divide by |x − y| and let y → x.
+S: $\left|\frac{f(x) - f(y)}{x - y}\right| \le |x - y| \to 0$, so f′ ≡ 0 and f is constant. f(1) − f(0) = **0**.
+
+## 60 | ml | PCA: variance along the top component
+H: With zero-mean data, $\frac1n\sum (u^\top x)^2 = u^\top S u$.
+S: For the top eigenvector, $u^\top S u = \lambda_{max} = \lambda_1 = 100^{2-1} = \mathbf{100}$.
+
+## 61 | ps | Binomial expectation
+H: Each draw is black with probability 10/15.
+S: $E[S_{100}] = 100 \times \tfrac23 \approx \mathbf{66.7}$.
+
+## 62 | dbw | Relational division
+H: Find customers who have loans at EVERY branch.
+S: The branches are Banjara Hills, Kondapur, SR Nagar and Balanagar. Karteek has L11 (Banjara Hills), L14 (Kondapur), L22 (SR Nagar) and L23 (Balanagar), which is all four. Nobody else covers all branches. **1** tuple.
+
+## 63 | pdsa | Python: recursion trace
+H: 15, 7, 3 and 1 are all odd, so each call doubles the next one.
+S: f(15) = 2f(7) = 4f(3) = 8f(1) = 16f(0) = 16 × 10 = **160**.
+
+## 64 | pdsa | Stack simulation
+H: The stack fills up 0, 1, …, 8; then it pops, and an odd pop also throws away the next value.
+S: Pop 8 → sum 8. Pop 7 (odd), discard 6 → 15. Pop 5, discard 4 → 20. Pop 3, discard 2 → 23. Pop 1, discard 0 → **24**.
+
+## 65 | pdsa | DFS order
+H: The adjacency lists are in decreasing order, so from i DFS goes to i + 2 first.
+S: DFS visits 0, 2, 4, …, 100 (no edges out of 100). Backtracking from 98 it visits 99, then from 96 it visits 97, and so on down to 1.
+After 50: the evens 52–100 (25 vertices) and all 50 odd vertices, **75** in total.
