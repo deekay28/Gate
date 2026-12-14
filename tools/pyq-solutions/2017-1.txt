@@ -1,67 +1,55 @@
 ## 1 | ga | Verbal Aptitude: tenses
-K: MCQ D 1
-H: The wish came before he returned, so it is "the past before the past".
-S: An action completed before another past action takes the past perfect: "After he returned …, he **had wished** to visit the temple" → **(D)**.
+H: "After" already puts the return before the wish, so no special tense is needed to show the order.
+S: With "after" marking the sequence, the simple past is enough: "After he returned …, he **wished** to visit the temple in Thanjavur" → **(C)**. The past perfect "had wished" would wrongly put the wish *before* the return.
 
 ## 2 | ga | Verbal Aptitude: besides vs beside
-K: MCQ D 1
 H: "Besides" means "in addition to". "Beside" means "next to".
 S: People work for many reasons **besides money** (in addition to money) → **(D)**.
 
 ## 3 | ga | Analytical Aptitude: seating around a table
-K: MCQ C 1
 H: Fix Murali's seat. Rahul takes the seat on Murali's left, and the other two fill the remaining seats.
 S: With Murali at seat m, Rahul is at the neighbouring seat on Murali's left. The two seats left are opposite Murali and opposite Rahul. "Srinivas is on Arul's right" forces Srinivas into the seat opposite Murali and Arul into the seat opposite Rahul.
 Opposite pairs: **Srinivas and Murali** (and Rahul and Arul) → **(C)**.
 
 ## 4 | ga | Quantitative Aptitude: perfect cubes
-K: MCQ D 1
 H: Factorise 162 into primes.
 S: $162 = 2 \cdot 3^4$. To make every exponent a multiple of 3 we need $2^2 \cdot 3^2 = 36$: $36 \times 162 = 5832 = 18^3$ → **(D)**.
 
 ## 5 | ga | Quantitative Aptitude: probability
-K: MCQ C 1
 H: Each digit avoids 3 of the 10 digits.
 S: Treating each of the k digits as independent and uniform, each one avoids {0, 5, 9} with probability $0.7$. So $P = 0.7^k$ → **(C)**.
 
 ## 6 | ga | Verbal Aptitude: author's view
-K: MCQ B 1
 H: "Anything inadequately nationalist is just not history": what decides what counts as history?
 S: The author says nationalism decides what counts as history, so **history is viewed through the filter of nationalism** → **(B)**.
 
 ## 7 | ga | Analytical Aptitude: seating and handedness
-K: MCQ A 2
 H: Women are left-handed, and at least 3 people are right-handed men. Try 3 women.
 S: With 3 women there are 3 right-handed men, so the only left-handed people are the women. Every woman would need a woman on her right, which is impossible around a table of 6.
 With 2 women: W1's right is W2 (left-handed), W2's right is a left-handed man, and the other 3 men are right-handed. This works, so there are **2** women → **(A)**.
 
 ## 8 | ga | Quantitative Aptitude: absolute value
-K: MCQ B 2
 H: Try x ≥ y and x < y.
 S: If $x \ge y$: $\dfrac{x + y - (x - y)}{2} = y$. If $x < y$: $\dfrac{x + y - (y - x)}{2} = x$.
 So it equals the **minimum** of x and y → **(B)**.
 
 ## 9 | ga | Quantitative Aptitude: counting with restrictions
-K: MCQ D 2
 H: Inclusion–exclusion on "Arun gets red" and "Shweta gets white".
 S: Total $4! = 24$. Arun red: $3! = 6$. Shweta white: 6. Both: $2! = 2$.
 Valid $= 24 - 6 - 6 + 2 = \mathbf{14}$ → **(D)**.
 
 ## 10 | ga | Data Interpretation: contour map
-K: MCQ C 2
 H: A village is submerged if its height is below 525 m. Read each village's contour band.
 S: P is on the hill inside the 550 contour, so it is above 525. Q is also on high ground (550 region).
 R lies between 450 and 500, T lies by the 500 contour (below 525), and S is inside the low 450 pocket.
 **R, S, T** are submerged → **(C)**.
 
 ## 11 | em | Propositional logic
-K: MCQ D 1
 H: Rewrite the implication as a disjunction.
 S: $(\lnot p) \Rightarrow (\lnot q) \equiv p \lor \lnot q$. That is II ($q \Rightarrow p \equiv \lnot q \lor p$) and III ($(\lnot q) \lor p$).
 **II and III only** → **(D)**.
 
 ## 12 | em | First-order logic
-K: MCQ B 1
 H: "Every x has some y" doesn't give a single y that works for all x.
 S: I: the domain is non-empty, so pick any x and its y, which gives $\exists y\exists x R(x, y)$. Implied.
 II and III would need one y for all x, or an x for every y. Not implied.
@@ -69,285 +57,232 @@ IV: $\lnot\exists x\forall y\lnot R \equiv \forall x\exists y R$, which is F its
 **I and IV only** → **(B)**.
 
 ## 13 | em | Linear systems
-K: MCQ C 1
 H: $x = J_n$ (all ones) clearly solves $Ax = b$. Are the columns independent?
 S: $AJ_n = \sum a_i = b$, so a solution exists. The columns are linearly dependent ($\sum c_i a_i = 0$ with the $c_i$ not all zero), so $J_n + t\,c$ is a solution for every t.
 **Infinitely many solutions** → **(C)**.
 
 ## 14 | algo | Asymptotic order
-K: MCQ B 1
 H: 100/n tends to 0, and constants come next.
 S: $\dfrac{100}{n} \to 0$, then the constant 10, then $\log_2 n$, then $\sqrt n$, then n → **(B)**.
 
 ## 15 | algo | Design paradigms
-K: MCQ C 1
 H: Kruskal makes greedy choices. Quicksort partitions. Floyd–Warshall builds a table.
 S: Kruskal: greedy. Quicksort: divide and conquer. Floyd–Warshall: dynamic programming → **(C)**.
 
 ## 16 | pds | BST height
-K: MCQ B 1
 H: The minimum height is a complete tree. The maximum is a chain.
 S: 15 nodes fill a perfect tree of height 3 ($2^4 - 1 = 15$). A chain has height 14 → **(B)**.
 
 ## 17 | dl | Fixed-point numbers
-K: MCQ D 1
 H: i integer bits and f fraction bits, all set to 1.
 S: The smallest value is 0. The largest is $(2^i - 1) + (1 - 2^{-f}) = 2^i - 2^{-f}$ → **(D)**.
 
 ## 18 | pds | C: linked lists
-K: MCQ B 1
 H: What happens if list n is empty?
 S: If n is NULL, `p->next` dereferences NULL. Otherwise the loop reaches n's last node and attaches m. So it either causes a null-pointer dereference or appends m to n → **(B)**.
 
 ## 19 | dl | Overflow detection
-K: MCQ C 1
 H: Overflow happens when two numbers with the same sign give a result with the opposite sign.
 S: Overflow means both are positive and the sum is negative, or both are negative and the sum is positive: $A_7B_7\bar S_7 + \bar A_7\bar B_7S_7$ → **(C)**.
 
 ## 20 | toc | Language of a grammar
-K: MCQ B 1
 H: Each use of S adds one "ab" at the front and one "c T" after; T gives $b^m$.
 S: $n$ nested S's give $(ab)^n$, followed by n blocks of the form $c\,b^{m_i}$ with $m_i \ge 1$ → **(B)**.
 
 ## 21 | coa | Addressing modes
-K: MCQ D 1
 H: `grade` sits at a fixed offset (400 bytes) from the base address.
 S: Base address in R1 plus a constant offset is **index (displacement) addressing**, X(R1) → **(D)**.
 
 ## 22 | cd | SSA form
-K: MCQ B 1
 H: In SSA every assignment gets a fresh name, and each use refers to the latest version.
 S: $p_3 = a - b$, $q_4 = p_3 \cdot c$, $p_4 = u \cdot v$, $q_5 = p_4 + q_4$. Every name is assigned once and each use is correct → **(B)**. (A) reassigns $p_1$ and $q_1$, and (C) and (D) use the wrong versions.
 
 ## 23 | pds | C: memory management
-K: MCQ D 1
 H: What happens to the first malloc'd block when x is reassigned?
 S: The first block is never freed before x points to a new block, so it leaks. The code compiles (C converts `void*` implicitly, and `NULL == x` is fine). It **compiles but may leak memory** → **(D)**.
 
 ## 24 | cn | TCP connection termination
-K: MCQ D 1
 H: Client: sends FIN (FIN-WAIT-1), gets ACK, then waits for the server's FIN.
 S: After its FIN is ACKed, the client waits in **FIN-WAIT-2** for the server's FIN → **(D)**.
 
 ## 25 | cn | Digital signatures
-K: MCQ B 1
 H: A birthday attack needs someone who can get a chosen message signed.
 S: S can prepare two messages with the same hash, sign one, and later substitute the other (I). A third party or R can't get S's signature on their crafted message → **(B) I only**.
 
 ## 26 | db | Minimal cover
-K: MCQ A 1
 H: Remove extraneous attributes and redundant FDs.
 S: $VW \to X$: W is extraneous since $V \to W$, so $V \to X$.
 $Y \to VX$: X follows from $V \to X$, so $Y \to V$.
 Minimal cover: $V \to W$, $V \to X$, $Y \to V$, $Y \to Z$ → **(A)**.
 
 ## 27 | cd | FOLLOW sets
-K: MCQ C 1
 H: Q is followed by R, which may be ε, then S.
 S: FOLLOW(Q) = FIRST(R) − {ε} ∪ FIRST(S) = {w} ∪ {y} = **{w, y}** → **(C)**.
 
 ## 28 | os | Threads
-K: MCQ D 1
 H: What is private to each thread?
 S: Threads have their own stack and registers but share the address space, which includes **both heap and globals** → **(D)**.
 
 ## 29 | em | Median of a mixed distribution
-K: NAT 0_to_0 1
 H: $P(Y = 0) = P(X \le 0) = 0.5$.
 S: $P(Y \le 0) = 0.5$ and $P(Y \ge 0) = 1$, so the median is **0**.
 
 ## 30 | em | Trees
-K: NAT 18_to_18 1
 H: A tree with n vertices has n − 1 edges.
 S: Sum of degrees $= 2(n - 1) = 2 \times 9 = \mathbf{18}$.
 
 ## 31 | dl | K-maps and NOR gates
-K: NAT 1_to_1 1
 H: The 1s together with the nearby don't-cares form a 2 × 2 block.
 S: The 1s at (dc, ba) = (01, 00), (11, 00), (11, 10) together with the X at (01, 10) form the group $c\,\bar a$. All other cells are 0 or don't-care.
 $f = c\bar a = \overline{\bar c + a}$ = NOR($\bar c$, a), which is **1** gate (complements are available).
 
 ## 32 | toc | Minimal DFA
-K: NAT 4_to_4 1
 H: The language is "second-last symbol is b". Remember the last two symbols.
 S: The states track the last two symbols {aa, ab, ba, bb}, and all four are distinguishable, so **4** states.
 
 ## 33 | db | SQL aggregates
-K: NAT 2.6_to_2.6 1
 H: The subquery counts employees per department. The outer query averages those counts.
 S: Counts: AA 4, AB 3, AC 3, AD 2, AE 1. Every (DeptName, Num) pair appears in EC.
 $\text{AVG} = 13/5 = \mathbf{2.6}$.
 
 ## 34 | os | SRTF scheduling
-K: NAT 3_to_3 1
 H: Re-check the shortest remaining time at each arrival.
 S: P1 runs 0–3 (4 left). P2 runs 3–6. P4 (2) runs 6–8. P1 runs 8–12. P3 runs 12–17.
 Waiting times: P1 = 5, P2 = 0, P3 = 7, P4 = 0. Average $= 12/4 = \mathbf{3}$ ms.
 
 ## 35 | coa | Multi-level cache miss rate
-K: NAT 0.05_to_0.05 1
 H: The L2 miss rate is L2 misses divided by L2 accesses (= L1 misses).
 S: L1 misses per 1000 instructions $= 1.4 \times 1000 \times 0.1 = 140$. L2 misses $= 7$.
 L2 miss rate $= 7/140 = \mathbf{0.05}$.
 
 ## 36 | algo | MST vs shortest paths
-K: MCQ A 2
 H: Distinct weights fix the MST. Can two different paths still have the same total?
 S: Distinct weights ⇒ the MST is unique, so (I) is true. Two paths with weights 1 + 4 and 2 + 3 tie, so (II) can fail → **(A)**.
 
 ## 37 | os | Deadlock with non-reentrant locks
-K: MCQ D 2
 H: A thread trying to re-acquire a lock it already holds blocks forever.
 S: One thread and one lock are enough: the thread holds l and asks for l again, so it deadlocks with itself. **x = 1, y = 1** → **(D)**.
 
 ## 38 | em | Limits
-K: MCQ C 2
 H: The form is 0/0 at x = 1. Use L'Hôpital's rule.
 S: $\dfrac{7x^6 - 10x^4}{3x^2 - 6x}\Big|_{x=1} = \dfrac{-3}{-3} = \mathbf{1}$ → **(C)**.
 
 ## 39 | em | Propositional logic
-K: MCQ D 2
 H: $(p \to q) \to r$ is false exactly when $p \to q$ is true and r is false.
 S: With r false, $r \to p$ is true, so $(r \to p) \to q \equiv q$. It is **always true when q is true** → **(D)**.
 
 ## 40 | em | Vectors: angle bisector
-K: MCQ A 2
 H: The bisector points along $\dfrac{u}{\|u\|} + \dfrac{v}{\|v\|}$.
 S: With $\|u\| = 2\|v\|$: $\dfrac{u}{2\|v\|} + \dfrac{v}{\|v\|} \propto u + 2v$, so $\alpha = \mathbf{2}$ → **(A)**.
 
 ## 41 | em | Eigenvalues
-K: MCQ B 2
 H: For a symmetric matrix, $\sum A_{ij}^2 = \sum \lambda_i^2$. Rank 2 means two non-zero eigenvalues.
 S: $\lambda_1^2 + \lambda_2^2 = 50$.
 I: if n > 2 there is a 0 eigenvalue. If n = 2, both can't exceed 5 in magnitude. True.
 II: $\lambda_1 = \lambda_2 = 5$ is possible, so "strictly greater than 5" fails → **(B)**.
 
 ## 42 | cn | CRC
-K: MCQ C 2
 H: Append 3 zeros and divide by 1011 (the generator $x^3 + x + 1$).
 S: $01011011\,000 \div 1011$ leaves remainder **101**. Transmitted: 01011011 101 → **(C)**.
 
 ## 43 | dl | Sequential circuits
-K: MCQ B 2
 H: $T = Q_0$, so $Q_1^+ = Q_1 \oplus Q_0$. $D = Q_1$, so $Q_0^+ = Q_1$.
 S: 11 → 01 → 10 → **11** (after the 3rd cycle) → **01** (after the 4th) → **(B)**.
 
 ## 44 | toc | Grammars
-K: MCQ C 2
-H: Every production adds terminals in pairs, so what can you say about the length of every generated string?
-S: Each rule adds 0 or 2 terminals, so every string in L(G) has even length.
-abab = (ab)(ab) via $S \to SS$ and $S \to aSb$, and aaab = a(aa)b via $S \to aSb$ with $S \to aSa \to aa$, so both are generated.
-**abbaa** has odd length (5), so G can't generate it → **(C)**.
+H: Look at the rules: $S \to SaS$ adds one a, and $aSb$, $bSa$ add one a and one b. Compare the number of a's and b's.
+S: Every rule adds at least as many a's as b's, so every string in L(G) has #a ≥ #b.
+**babba** has 2 a's and 3 b's, so G can't generate it → **(D)**.
+The others can be generated. abab = (ab)(ab) via SS and aSb. aaab = a(a)b via aSb with $S \to SaS \to a$. abbaa = (ab)(ba) followed by a, via $S \to SaS$ with left S = abba.
 
 ## 45 | pds | C: mutual recursion
-K: MCQ A 2
 H: Trace carefully: `fun1(++n)` changes n before the second printf in fun2.
 S: Calls print 5, 3, 4, 2, 3, 1, 2. Then unwinding prints 2, 2, 3, 3, 4, 4, 5.
 Output **53423122233445** → **(A)**.
 
 ## 46 | pds | C: recursion and post-decrement
-K: MCQ C 2
 H: `foo(val--)` passes the *old* value. In `bar`, val never changes inside the loop.
 S: foo(3) calls foo(3) again and again, so it overflows the stack (abnormal termination).
 bar(3) → bar(2) → bar(1) → bar(0) returns 0, but bar(1) loops forever since `val > 0` stays true (infinite loop) → **(C)**.
 
 ## 47 | toc | Intersection of CFLs
-K: MCQ B 2
 H: $L(G_1) = a^nc^mb^n$ and $L(G_2) = b^nc^ma^n$.
 S: A common string must have n = 0 in both, so the intersection is $c^∗$: infinite and regular → **(B)**.
 
 ## 48 | toc | CFL closure
-K: MCQ A 2
 H: CFLs are closed under union but not under intersection.
 S: $L_1 \cup L_2$ is context-free. $L_1 \cap L_2 = \{a^nb^nc^n\}$ is not → **(A)**.
 
 ## 49 | toc | Computability
-K: MCQ A 2
 H: To decide $x\#y$, compute f(x) and compare. Conversely, search for y with $x\#y \in L_f$.
 S: If f is computable, compute f(x) and compare it with y, so $L_f$ is recursive. If $L_f$ is recursive, enumerate the strings y and test $x\#y$, which computes f(x) since f is total. So **iff** → **(A)**.
 
 ## 50 | os | Belady's anomaly
-K: MCQ B 2
 H: LRU is a stack algorithm. Random replacement is not.
 S: Random replacement can show Belady's anomaly. LRU, a stack algorithm, never does → **(B)**.
 
 ## 51 | db | Safe TRC queries
-K: MCQ D 2
 H: A query is safe if every result value comes from relations in the database.
 S: In each query t takes its value from an EMP tuple u, and the quantified v ranges over DEPT. All three queries produce finite results from the database, so they are all safe → **(D)**.
 
 ## 52 | db | Deadlock prevention
-K: MCQ A 2
 H: An older transaction kills a younger holder (wound-wait). Restarted transactions keep their timestamp.
 S: Waits only go from younger to older, so no cycle is possible: deadlock-free. A killed transaction keeps its timestamp and eventually becomes the oldest, so it can't be killed forever: starvation-free → **(A)**.
 
 ## 53 | cd | Control flow paths
-K: NAT 1024_to_1024 2
 H: The then/else branches are expressions, so ifs can't nest. They can only follow one another.
 S: The 10 if-statements are in sequence, each with 2 paths, so $2^{10} = \mathbf{1024}$ paths.
 
 ## 54 | cn | RSA
-K: NAT 11_to_11 2
 H: $d = e^{-1} \bmod \varphi(n)$.
 S: $\varphi = 12 \times 16 = 192$. $35 \times 11 = 385 = 2 \cdot 192 + 1$, so $d = \mathbf{11}$.
 
 ## 55 | cn | Stop-and-wait efficiency
-K: NAT 86.5_to_89.5 2
 H: Useful time = payload bits / rate. Cycle = frame time + ACK time + 2 × propagation + processing.
 S: Frame time $= 1980 \cdot 8/10^6 = 15.84$ ms. ACK time $= 0.16$ ms. Useful time $= 1960 \cdot 8/10^6 = 15.68$ ms.
-Cycle $= 15.84 + 0.16 + 2(0.75) + 0.25 = 17.75$ ms, so efficiency $= 15.68/17.75 \approx \mathbf{88.3\%}$. Counting processing at both ends gives about 87.1%, so values from 86.5 to 89.5 are accepted here.
+Cycle $= 15.84 + 0.16 + 2(0.75) + 0.25 = 17.75$ ms, so efficiency $= 15.68/17.75 \approx \mathbf{88.3\%}$. Counting processing at both ends gives about 87.1%. The official key accepts 86.5 to 89.5.
 
 ## 56 | db | Relational division
-K: NAT 4_to_4 2
 H: T1 is SA's courses {CA, CB, CC}. Which students take all three?
 S: SA ✓. SB has no CA. SC ✓. SD ✓. SE has no CC. SF ✓.
 $T2 = \{SA, SC, SD, SF\}$, which is **4** rows.
 
 ## 57 | em | Inclusion–exclusion
-K: NAT 271_to_271 2
 H: Count the multiples of 3, 5, 7, 15, 21, 35 and 105 up to 500.
 S: $166 + 100 + 71 - 33 - 23 - 14 + 4 = \mathbf{271}$.
 
 ## 58 | algo | Binary search
-K: NAT 5_to_5 2
 H: Binary search for the first 1 among 31 positions.
 S: There are 32 possible answers (index 0–30, or "none"), so $\lceil\log_2 32\rceil = \mathbf{5}$ probes are necessary and sufficient.
 
 ## 59 | coa | PC-relative branches
-K: NAT -16_to_-16 2
 H: The offset is measured from the instruction after the branch.
 S: The branch is at i + 3, so the next instruction is at byte address $i + 16$ (counting from i, 4 bytes each). Target i gives offset $= -\mathbf{16}$.
 
 ## 60 | coa | Pipeline speedup
-K: NAT 1.49_to_1.51 2
 H: Cycle time = slowest stage + 2 ns buffer. Time = (k + n − 1) × cycle.
 S: NP: cycle $= 20 + 2 = 22$ ns, time $= (5 + 19) \times 22 = 528$ ns.
 EP: slowest stage 12, cycle 14 ns, 6 stages: time $= (6 + 19) \times 14 = 350$ ns.
 Speedup $= 528/350 \approx \mathbf{1.51}$.
 
 ## 61 | coa | Cache conflict misses
-K: NAT 76_to_76 2
 H: 256 blocks / 2 ways = 128 sets. Blocks 0, 128, 256 map to set 0, and 1, 129, 257 to set 1. Simulate LRU.
 S: Set 0 sees 0, 128, 256, 128, 0, 128, 256, 128 on every pass. With 2 ways and LRU, 128 always hits after its first access, while 0 and 256 keep evicting each other. Set 1 behaves the same way.
 Simulating all 10 passes gives 82 misses. Six of them are compulsory (first touches of the 6 blocks), so there are $82 - 6 = \mathbf{76}$ conflict misses.
 
 ## 62 | cd | Register allocation
-K: NAT 2_to_2 2
 H: Evaluate the deeper subtree first (Sethi–Ullman numbering).
 S: R1 = b, R2 = c, R1 = R1 + R2, R1 = R1/3, R2 = d, R1 = R1 + R2, R2 = a, R2 = R2 − 1, R1 = R2 × R1. Only **2** registers are needed.
 
 ## 63 | pds | C: unsigned arithmetic
-K: NAT 3_to_3 2
 H: `strlen` returns `size_t` (unsigned), so 3 − 5 wraps around.
 S: `strlen(s) - strlen(t)` is a huge unsigned value, which is > 0, so `len = strlen(s) = ` **3**.
 
 ## 64 | coa | Cache tag bits
-K: NAT 14_to_14 2
 H: 16-way means 16 times fewer sets, so 4 fewer index bits.
 S: The index shrinks by $\log_2 16 = 4$ bits and the tag grows by 4: $10 + 4 = \mathbf{14}$.
 
 ## 65 | pds | C: static variables
-K: NAT 23_to_23 2
 H: `total` adds the 1-bits of v to a static count that never resets.
 S: Bits: 5 → 2, 4 → 1, 3 → 2, 2 → 1, 1 → 1. count after each call: 2, 3, 5, 6, 7.
 $x = 2 + 3 + 5 + 6 + 7 = \mathbf{23}$.

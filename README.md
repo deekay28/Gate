@@ -23,7 +23,7 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 | CS | 1560 (24 papers: 2012, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 | 40 |
 | DA | 195 (2024, 2025, 2026) | 78 | 32 |
 
-**Previous-year questions** are shown as crops of the official question papers, so diagrams and maths look exactly as in the exam. Answers are checked against the **official answer keys** (including "marks to all" and multiple accepted answers). Hints and step-by-step solutions were written for GateMentor. Where an official key was not available (2017 Set 1), the answers were worked out and the app labels them "worked answers".
+**Previous-year questions** are shown as crops of the official question papers, so diagrams and maths look exactly as in the exam. Answers are checked against the **official answer keys** (including "marks to all" and multiple accepted answers). Hints and step-by-step solutions were written for GateMentor. Where no official key exists (GATE 2010 and earlier), the answers were worked out and the app labels them "worked answers".
 
 **Practice questions** are original GATE-style questions on the most frequently tested topics, each with hints and a worked solution.
 
