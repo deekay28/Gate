@@ -4,7 +4,7 @@ name: Deploy website (GitHub Pages)
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [claude/peaceful-darwin-ad3abc]
     paths: ['www/**', '.github/workflows/pages.yml']
 
 permissions:
