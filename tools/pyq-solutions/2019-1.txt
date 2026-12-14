@@ -1,0 +1,292 @@
+## 1 | ga | Verbal Aptitude: phrasal verbs
+H: "Break down" (singular subject) means to split into parts.
+S: "The expenditure on the project **breaks down** as follows: …". The subject is singular, so the verb takes "-s" → **(C)**.
+
+## 2 | ga | Verbal Aptitude: word usage
+H: A business model is centred on something: it ___ around a fulcrum.
+S: "The business model **revolves** around the fulcrum of trust" → **(A)**.
+
+## 3 | ga | Quantitative Aptitude: relative speed
+H: Both cars go the same way, so the gap grows at 60 − 50 km/h.
+S: The gap grows at 10 km/h, so reaching 20 km takes $20/10 = \mathbf{2}$ hours → **(B)**.
+
+## 4 | ga | Quantitative Aptitude: sharing cost
+H: Write the extra share as $C/8 - C/10$.
+S: $\dfrac C8 - \dfrac C{10} = 150 \Rightarrow \dfrac{C}{40} = 150 \Rightarrow C = \mathbf{6000}$ → **(C)**.
+
+## 5 | ga | Verbal Aptitude: analogy
+H: Where does a judge work? Where does a teacher work?
+S: A judge works in a court, and a teacher works in a **school** → **(D)**.
+
+## 6 | ga | Analytical Aptitude: truth and lies
+H: Test each suspect: exactly one statement must be true.
+S: If **R** did it: P ("Q did it") is false, Q ("S did it") is false, R ("I didn't") is false, and S ("Q's statement about me is false") is true. Exactly one true statement ✓.
+Every other suspect gives 0 or 2 true statements → **(B)**.
+
+## 7 | ga | Data Interpretation: Venn diagram
+H: Add up all the regions, then add up those inside the rectangle (administrators).
+S: Total $= 70 + 10 + 20 + 20 + 40 = 160$. Administrators $= 10 + 20 + 20 = 50$.
+$50/160 = 31.25\%$, which lies in **31 to 45** → **(C)**.
+
+## 8 | ga | Verbal Aptitude: inference
+H: The passage calls begging a symptom of state failure.
+S: The underlying disease is that the state fails to protect citizens who fall through the safety net, so **beggars are created by a lack of social welfare schemes** → **(B)**.
+
+## 9 | ga | Quantitative Aptitude: sets
+H: The "both" counts include the 2 students who are in all three clubs.
+S: In at least one club: $60 + 80 + 30 + (40 - 2) + (12 - 2) + (7 - 2) + 2 = 225$.
+That is 25% of the college, so the total is $225/0.25 = \mathbf{900}$ → **(C)**.
+
+## 10 | ga | Analytical Aptitude: floor plan
+H: X: not next to the garden. Y: as far as possible from the washrooms. Z: south-west wing.
+S: Check each plan against all three requests. Only plan **(D)** keeps X away from the garden, puts Y at the far end from the WR, and puts Z in the south-west wing.
+
+## 11 | coa | Cache address fields
+H: A fully associative cache has no index field.
+S: Offset $= \log_2 16 = 4$ bits, index $= 0$, tag $= 32 - 4 = \mathbf{28}$ bits → **(D)**.
+
+## 12 | coa | Chip select decoding
+H: Find the fixed bits $A_{15}\ldots A_{11}$ (the bubbles mean the input is inverted).
+S: CS = 1 needs $A_{15}A_{14}A_{13}A_{12}A_{11} = 11001$, so addresses run from 1100 1000 0000 0000 to 1100 1111 1111 1111, which is **C800 to CFFF** → **(A)**.
+
+## 13 | cd | LR parsing
+H: An LR parser reduces the handle, the last step of a rightmost derivation.
+S: LR parsers build a **rightmost derivation in reverse** → **(D)**.
+
+## 14 | dl | Two's complement
+H: Write 28 in binary, invert it and add 1.
+S: $28 = 0000\,0000\,0001\,1100$. Inverted: $1111\,1111\,1110\,0011$. Adding 1 gives $1111\,1111\,1110\,0100$ → **(C)**.
+
+## 15 | em | Counting
+H: Count pairs (x, X) by choosing x first, or by choosing X first.
+S: Choose x (n ways), then any subset of the other $n - 1$ elements: $n2^{n-1}$.
+Or choose X of size k, then x in it: $\sum k\binom nk$.
+Both are true → **(C)**.
+
+## 16 | dl | XOR identities
+H: Look for a counterexample to (B) with z = 0.
+S: Take x = 1, y = 1, z = 0. LHS $= (1 + 1) \oplus 0 = 1$, but RHS $= 1 \oplus (1 + 0) = 0$. So (B) is **not** an identity.
+(A) is associativity, (C) holds because when xy = 0 there is no carry, and (D) is De Morgan applied to XOR → **(B)**.
+
+## 17 | toc | Regular languages
+H: Which of these needs to match an unbounded string against its reverse?
+S: $L\cdot L^R$, Prefix(L) and Suffix(L) are regular (closure properties). $\{ww^R\}$ is the set of even palindromes over $\{a, b\}$, which is not regular → **(B)**.
+
+## 18 | coa | Sign-magnitude arithmetic
+H: The magnitude of $X - Y$ can be up to twice the maximum magnitude.
+S: With n bits, $|X|, |Y| \le 2^{n-1} - 1$, so $|X - Y| \le 2^n - 2$. That needs n magnitude bits plus a sign bit: **n + 1** bits → **(C)**.
+
+## 19 | em | Linear algebra
+H: When exactly does a square matrix have an inverse?
+S: A square matrix is invertible **iff** its determinant is non-zero, so I and II are equivalent → **(D)**.
+
+## 20 | em | Equivalence relations in groups
+H: $R_1$ is conjugacy. For $R_2$, check reflexivity: is $a = a^{-1}$?
+S: $R_1$: reflexive (g = e), symmetric (use $g^{-1}$) and transitive (compose), so it is an equivalence.
+$R_2$: $aR_2a$ needs $a = a^{-1}$, which fails in general. Not an equivalence → **(B)**.
+
+## 21 | db | Concurrency control
+H: Strict 2PL holds write locks until commit. Thomas' write rule ignores obsolete writes.
+S: I: strict 2PL gives conflict-serializable schedules that are also recoverable (in fact strict). True.
+II: Thomas' write rule allows some view-serializable schedules that are not conflict-serializable. True → **(C)**.
+
+## 22 | em | Hamiltonian cycles
+H: Count the cycles as edge sets, or up to isomorphism.
+S: As distinct edge sets, $K_n$ has $\dfrac{(n-1)!}{2}$ Hamiltonian cycles. All of them are isomorphic, so up to isomorphism there is **1**. The official key accepts **(C) or (D)**.
+
+## 23 | em | Limits
+H: The form is 0/0 at x = 3. Use L'Hôpital's rule.
+S: $\lim_{x\to3}\dfrac{4x^3}{4x - 5} = \dfrac{108}{7}$ → **(C)**.
+
+## 24 | db | B+ trees
+H: Where are the data pointers in a B+ tree?
+S: In a B+ tree only the **leaves** point to records. Internal nodes hold keys and child pointers only, so statement (B) is incorrect → **(B)**.
+
+## 25 | toc | Pumping length
+H: Every string of length ≥ p must be pumpable. $b^{10}$ can't be pumped, and b-strings can only be pumped by $b^{12}$.
+S: Pumping down $b^{10}$ leaves it outside L, so $p > 10$.
+For $b^{22}$, y must be $b^{12}$ with $|xy| \le p$, so $p \ge 12$.
+Of the options only **24** is a valid pumping length → **(D)**.
+
+## 26 | cn | Email protocols
+H: One protocol pushes mail to the server, the other pulls it from the mailbox.
+S: **SMTP** sends (stores) mail and **POP3** retrieves it → **(B)**.
+
+## 27 | os | fork()
+H: fork runs for i = 0, 2, 4, 6, 8, and every child keeps looping.
+S: 5 forks double the number of processes each time: $2^5 = 32$ processes. Children $= 32 - 1 = \mathbf{31}$.
+
+## 28 | pds | C: pass by value
+H: jumble returns $2x + y$, and the arguments are swapped in the call.
+S: `y = jumble(5, 2)` = 2·5 + 2 = 12. `x = jumble(12, 2)` = 2·12 + 2 = 26. It prints **26**.
+
+## 29 | cd | FOLLOW sets
+H: $A \to BD$ with D nullable, so FOLLOW(B) includes FIRST(D) and FOLLOW(A).
+S: FIRST(D) − {ε} = {d}, and FOLLOW(A) = {a} (from S → Aa).
+FOLLOW(B) = {a, d}, with indices 3 and 1 → **31**.
+
+## 30 | algo | Quicksort worst case
+H: The first partition is worst when the pivot is the minimum or the maximum.
+S: $P = 2/25 = \mathbf{0.08}$.
+
+## 31 | em | Modular arithmetic
+H: $3^4 \equiv 1 \pmod 5$.
+S: $51 = 4\cdot12 + 3$, so $3^{51} \equiv 3^3 = 27 \equiv \mathbf{2} \pmod 5$.
+
+## 32 | em | Probability
+H: 4-bit MSB = 1 for 8–13 (6 numbers) and 0 for 1–7 (7 numbers).
+S: $P = \left(\tfrac{6}{13}\right)^2 + \left(\tfrac{7}{13}\right)^2 = \tfrac{36 + 49}{169} = \tfrac{85}{169} \approx \mathbf{0.503}$.
+
+## 33 | os | Race conditions
+H: The maximum comes from P2's update being lost, the minimum from P2 writing last.
+S: Max: P1 and P3 apply their updates and P2's write is overwritten: $100 + 20 + 10 = 130$.
+Min: P2 reads 100 and writes last: $100 - 50 = 50$.
+$Y - X = 130 - 50 = \mathbf{80}$.
+
+## 34 | pds | C: pointers
+H: `ip = arr + 4` points to `arr[4]`.
+S: `ip[1] = arr[5] = ` **6**.
+
+## 35 | algo | Maximum subarray
+H: Kadane's algorithm: keep a running sum and reset it when it goes negative.
+S: The best block is 6, 3, −1, −2, 13, 4, −9, −1, 4, 12, with sum **29**.
+
+## 36 | pds | C: recursion without a base case
+H: The base case is n < 0, but n/2 bottoms out at 0.
+S: convert(0) calls convert(0) forever, and the printf calls come after the recursion. So it **prints nothing and does not terminate** (stack overflow) → **(D)**.
+
+## 37 | pds | C: static variables in a loop
+H: `r()` returns num and then decrements it.
+S: init r() → 7. cond r() → 6 (true). print r() → **5**. incr r() → 4. cond r() → 3. print r() → **2**. incr r() → 1. cond r() → 0, stop.
+Output **52** → **(B)**.
+
+## 38 | cn | Subnetting
+H: A /30 mask groups addresses in blocks of 4.
+S: .2 is in block .0–.3, and .5 and .6 are in block .4–.7. **Only N and P** share a subnet → **(C)**.
+
+## 39 | cn | ARP
+H: Y is in the same subnet, so no gateway is involved.
+S: X broadcasts an ARP request (destination MAC FF:FF:…) on its local subnet, and Y replies with its MAC → **(C)**.
+
+## 40 | dl | Combinational logic
+H: $f = (f_1 \cdot f_2) \oplus f_3$.
+S: $f_1 f_2 = \{2, 8, 14\}$ (the common minterms). XOR with $f_3 = \{2, 7, 11, 14\}$ keeps the minterms in exactly one: $\{7, 8, 11\}$ → **(A)**.
+
+## 41 | toc | Context-free languages
+H: Which language needs two independent matchings that cross each other?
+S: $\{wa^nw^Rb^n\}$ needs $w \leftrightarrow w^R$ (nested) **and** $a^n \leftrightarrow b^n$, and these cross. That is not context-free → **(C)**.
+
+## 42 | db | Normal forms
+H: Check each part: $Y = PR$ has $R \to P$. $Z = QRS$ has $QR \to S$ and $S \to Q$.
+S: Y is in BCNF (R is a key). In Z, $S \to Q$ with S not a superkey, so Z is not in BCNF. I is false.
+The common attribute R is a key of Y, so the decomposition is lossless. All FDs are kept, so it is dependency preserving. II is true → **(C)**.
+
+## 43 | os | TLB reach
+H: TLB reach = entries × page size. The memory is word addressable.
+S: A page holds $8\text{ KB}/4 = 2^{11}$ words (addresses).
+$128 \times 2^{11} = 2^{18} = \mathbf{256 \times 2^{10}}$ addresses → **(B)**.
+
+## 44 | toc | Countability
+H: There are countably many TMs and C programs, but uncountably many languages.
+S: The RE languages ($S_1$) and syntactically valid C programs ($S_2$) are countable. All languages ($S_3$) and the non-RE languages ($S_4$) are **uncountable** → **(B)**.
+
+## 45 | em | First-order logic
+H: φ says: for every prime x there is a larger prime w.
+S: $S_1 = \{1, \ldots, 100\}$: for x = 97 there is no larger prime ≤ 100, so it fails.
+Positive integers: there are infinitely many primes, so φ holds.
+All integers: φ still holds (there are arbitrarily large primes) → **(C)**.
+
+## 46 | cd | Inherited attributes
+H: In $D \to TL$, the type flows from T to L. In $L \to L_1, id$, it flows from L to $L_1$.
+S: $X_1 = L$, $X_2 = T$ (L.type = T.type). $X_3 = L_1$, $X_4 = L$ ($L_1$.type = L.type) → **(A)**.
+
+## 47 | algo | Median of medians
+H: Each unsorted array needs linear-time selection.
+S: The n medians cost $O(n)$ each, $O(n^2)$ in total. The median of those n values costs $O(n)$. Total **O(n²)** → **(C)**.
+
+## 48 | algo | Unique MST
+H: Distinct weights are enough for uniqueness. The cut condition characterises uniqueness.
+S: I: distinct weights ⇒ unique MST. True.
+II: the MST is unique ⇔ every cut has a unique lightest crossing edge (as stated in the question). True → **(C)**.
+
+## 49 | os | Deadlock detection
+H: Only p and q can finish now. What if what they release still isn't enough for anyone else?
+S: When p and q finish, they free $X_p + X_q$ instances. If this is less than every other $Y_k$, no remaining process can run, which means deadlock → **(A)**.
+
+## 50 | pds | Heaps and BSTs
+H: Heapify any array in O(n). Making a BST from a heap needs sorting.
+S: I: the minimum of a max-heap is a leaf. True.
+II: the second largest is a child of the root. True.
+III: a max-heap can be built from any array (including a BST) in Θ(n). True.
+IV: a BST needs sorted order, which costs Ω(n log n). False.
+**I, II, III** → **(A)**.
+
+## 51 | os | SRTF scheduling
+H: Simulate up to t = 4, then compare P3 (3 ms) with P4 (Z ms).
+S: P1 runs 0–1, P2 runs 1–2, P1 runs 2–4. At t = 4 the shorter of P3 and P4 runs.
+Waiting times: P1 = 1, P2 = 0. If Z ≤ 3, P4 runs first (wait 0) and P3 waits $1 + Z$.
+Average $= (1 + 0 + 1 + Z + 0)/4 = 1 \Rightarrow Z = \mathbf{2}$.
+
+## 52 | os | Inode file size
+H: A 4 KB block of 4-byte pointers holds 1024 pointers.
+S: Blocks $= 12 + 1024 + 1024^2$. Size $= (12 + 1024 + 1024^2) \times 4\text{ KB} \approx 4\text{ GB} + 4\text{ MB} + 48\text{ KB} \approx \mathbf{4.0}$ GB. (The key also accepts 3.7–3.8, for a reading in different GB units.)
+
+## 53 | cd | LR(0) items
+H: GOTO on '(' gives $S \to (\bullet L)$, then close over L and S.
+S: Items: $S \to (\bullet L)$, $L \to \bullet L, S$, $L \to \bullet S$, $S \to \bullet(L)$, $S \to \bullet id$, which is **5**.
+
+## 54 | em | Eigenvalues and determinant
+H: The product of the eigenvalues equals the determinant. R is a Vandermonde matrix in 2, 3, 4, 5.
+S: $\det R = \prod_{i<j}(x_j - x_i) = (1)(2)(3)(1)(2)(1) = 12$.
+Absolute value of the product $= \mathbf{12}$.
+
+## 55 | coa | Memory bandwidth
+H: One block = 8 words × 4 B = 32 B, and it takes 1 + 3 + 8 = 12 cycles.
+S: Bandwidth $= \dfrac{32\text{ B}}{12 / 60\text{ MHz}} = 32 \times 5 \times 10^6 = \mathbf{160 \times 10^6}$ bytes/s.
+
+## 56 | em | Expected path length
+H: For two independent random leaves of a depth-3 full tree, the distance is 0, 2, 4 or 6.
+S: P(same leaf) = 1/8 → 0. Sibling: 1/8 → 2. Same quarter's other pair: 2/8 → 4. Other half: 4/8 → 6.
+$E = \tfrac{2 + 8 + 24}{8} = \mathbf{4.25}$.
+
+## 57 | em | Probability with real roots
+H: Real roots need discriminant ≥ 0.
+S: $36Y^2 - 12(3Y + 6) \ge 0 \Rightarrow Y^2 - Y - 2 \ge 0 \Rightarrow Y \ge 2$ or $Y \le -1$.
+On (1, 6): $P(Y \ge 2) = 4/5 = \mathbf{0.8}$.
+
+## 58 | toc | DFA over permutations
+H: The state only needs to track the composed permutation so far.
+S: The states are the elements of the symmetric group $S_5$. All 5! of them are reachable and pairwise distinguishable, so **120** states.
+
+## 59 | cn | Switch count
+H: Connecting k switches in a tree uses $2(k - 1)$ ports for the uplinks.
+S: Free ports $= 8k - 2(k - 1) = 6k + 2 \ge 15 \Rightarrow k \ge 3$. So **3** switches.
+
+## 60 | dl | NAND implementation
+H: Group the minterms: they are exactly the ones where B = D.
+S: $f = BD + B'D'$ (B XNOR D). With complements available: $f = \overline{\overline{BD}\cdot\overline{B'D'}}$, which uses **3** NAND gates.
+
+## 61 | db | SQL without a join condition
+H: There is no `S.Roll_no = P.Roll_no`, so this is a cross product.
+S: Every student pairs with all 5 performance rows that have Marks > 84. Grouping by student name gives one row per student: **5**.
+
+## 62 | pds | C: loops with floats
+H: Trace j: 1 → 2 → 4 → … while i/j > 0.0625.
+S: i/j values: 2, 1, 0.5, 0.25, 0.125 are > 0.0625, each followed by a print. At j = 32, i/j = 0.0625, which fails the test.
+It prints **5** times.
+
+## 63 | pds | C: pointer arithmetic
+H: `b` points to `a[4] = 10`. Each term is $(10 - i) - a[4 - i]$.
+S: i = 0: 10 − 10 = 0. i = 1: 9 − 8 = 1. i = 2: 8 − 6 = 2. i = 3: 7 − 4 = 3. i = 4: 6 − 2 = 4.
+sum = **10**.
+
+## 64 | cn | RSA
+H: $n = pq$ and $\varphi(n) = (p-1)(q-1)$, so $p + q = n - \varphi(n) + 1$.
+S: $p + q = 3007 - 2880 + 1 = 128$ and $pq = 3007$, which gives $\{31, 97\}$.
+The factor greater than 50 is **97**.
+
+## 65 | db | Relational algebra
+H: Evaluate each side separately, then take the set difference.
+S: Left: R rows with V = V2 have Y ∈ {Y3, Y2}. P rows with Y2 give **{X2}**.
+Right: Q rows with T > 2 are (X1, Y2, 5) and (X1, Y1, 6). Both Y's appear in R, so this gives **{X1}**.
+$\{X2\} - \{X1\} = \{X2\}$, which is **1** tuple.
