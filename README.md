@@ -54,7 +54,9 @@ npm run serve      # http://localhost:8080
 
 ## Get the Android APK
 
-**Easiest:** every push runs the **Build Android APK** GitHub Action. Open *Actions → Build Android APK → latest run → Artifacts → GateMentor-apk*. Download it, unzip it, and install `GateMentor-debug.apk` on the phone (allow "install unknown apps").
+**Easiest:** download [GateMentor-debug.apk](https://github.com/deekay28/Gate/releases/download/apk-latest/GateMentor-debug.apk) and open it on the phone (allow "install unknown apps"). Every push to the default branch runs the **Build Android APK** GitHub Action, which rebuilds the APK and replaces this `apk-latest` release. Each run also keeps the APK under *Artifacts → GateMentor-apk*.
+
+**Website:** https://deekay28.github.io/Gate/
 
 **Build it yourself** (needs Node 24, JDK 21 and the Android SDK):
 
