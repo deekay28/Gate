@@ -19,6 +19,10 @@ for pi, (W, H, ws) in enumerate(pages):
     for i, w in enumerate(ws):
         if w['t'] == 'Question' and i + 3 < len(ws) and ws[i+1]['t'] == 'Number' and ws[i+2]['t'] == ':' and ws[i+3]['t'].isdigit():
             anchors.append((int(ws[i+3]['t']), pi, w['y0'], ws[i+3]['y1']))
+anchors.sort(key=lambda a: (a[1], a[2]))
+if len(anchors) == 65 and [a[0] for a in anchors] != list(range(1, 66)):
+    print('renumbering anchors by position; text said', [a[0] for a in anchors if a[0] != anchors.index(a) + 1])
+    anchors = [(i + 1,) + a[1:] for i, a in enumerate(anchors)]
 print(key, 'anchors', len(anchors), [a[0] for a in anchors][:5], '...')
 def num(n):
     if mp == 'cs55': return (n + 10, f'CS Q.{n}') if n <= 55 else (n - 55, f'GA Q.{n}')
