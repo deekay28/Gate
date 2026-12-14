@@ -1,0 +1,272 @@
+## 1 | ga | Verbal Aptitude: antonym analogy
+H: Verbosity and brevity are opposites.
+S: The opposite of insolence (rudeness) is **respect** → **(B)**.
+
+## 2 | ga | Quantitative Aptitude: digits
+H: Factor 70 into three single digits.
+S: 70 = 2 × 5 × 7, and no other split uses only digits 1–9 (1 × 7 × 10 needs a 10). Sum = 2 + 5 + 7 = **14** → **(B)**.
+
+## 3 | ga | Spatial Aptitude: puzzle pieces
+H: Match each piece's distinctive notch or bump to the outline of a figure.
+H: The semicircular bump and the beak-like spike must both appear, the right way round.
+S: Only figure **P** shows the round notch, the pointed beak and the two zig-zag cuts in exactly the shapes and orientations of the four given pieces, with no overlap or gap. The other figures have a feature (the size or angle of the beak, or the cut) that none of the pieces can supply → **(A)**.
+
+## 4 | ga | Quantitative Aptitude: logarithms
+H: Take $\log_{10}$ of both numbers.
+S: $\log x = \log m \cdot \log n = \log y$, so **x = y** → **(C)**.
+
+## 5 | ga | Verbal Aptitude: counterfactual conditionals
+H: "If it had been …, he would have …" describes something that did not happen.
+S: A past counterfactual implies that the condition was false: the latest movie was **not** a commercial success → **(D)**.
+
+## 6 | ga | Verbal Aptitude: prepositions
+H: parted ___ the door; the door ___ the cabin; rented ___ the night.
+S: "parted **at** the door **of** the cabin that I had rented **for** the night" → **(A)**.
+
+## 7 | ga | Quantitative Aptitude: mean, median, mode
+H: Sorted: a ≤ b ≤ 18 ≤ d ≤ e, with sum 5 × 12 = 60.
+H: 20 must appear at least twice and be the only repeated value.
+S: Only d and e can be 20, so d = e = 20. Then a + b = 60 − 18 − 40 = 2. a = b = 1 would make 1 a second mode, so a = 0 and b = 2. Exactly **1** way: {0, 2, 18, 20, 20} → **(B)**.
+
+## 8 | ga | Analytical Aptitude: logical puzzle
+H: Each game knocks out its loser, so after 3 games exactly one player is unbeaten.
+H: Games 2 and 3 must be between different classes. Who can play game 3?
+S: Suppose game 1 is Pavan vs Tanvi (class 4). Its winner must then win game 2 against a class-5 player, or game 3 would be between two class-4 students. Class 4 then wins at least 2 games, which contradicts (ii).
+So game 1 is Rishi vs Swathi. The winner W must beat a class-4 student in game 2 and then play the other class-4 student in game 3. If W = Swathi, girls win 2 games, which contradicts (iii). So W = Rishi wins games 1 and 2 (the boys' two wins), and a girl wins game 3: Tanvi beats Rishi. **Tanvi** never loses → **(D)**.
+
+## 9 | ga | Quantitative Aptitude: number puzzle
+H: $n^2 + (n+1)^2 \le 999$ means n ≤ 21. The last digit of the sum must equal P.
+H: P ≠ R, so the two numbers must have different tens digits, e.g. 19 and 20.
+S: $19^2 + 20^2 = 361 + 400 = 761$. P = 1 is the last digit ✓, and P, Q, R, S, X, Y = 1, 9, 2, 0, 7, 6 are all distinct. **Y = 6** → **(C)**.
+
+## 10 | ga | Quantitative Aptitude: geometry of a circle
+H: The central angle POR is twice the inscribed angle: 90°.
+H: Split PQRO into triangles OPQ and ORQ.
+S: By symmetry (PQ = RQ), ∠POQ = ∠ROQ = (360° − 90°)/2 = 135°.
+Area = $2 \times \tfrac12 \cdot 10 \cdot 10 \sin 135° = 100 \cdot \tfrac{\sqrt2}{2} = \mathbf{50\sqrt2}$ → **(C)**.
+
+## 11 | ml | PCA: orthogonality
+H: Principal components are eigenvectors of a symmetric (covariance) matrix.
+S: Eigenvectors of a symmetric matrix can be chosen orthogonal, so any two principal components meet at **90°** → **(B)**.
+
+## 12 | ml | Cross-validation: LOOCV
+H: Only the samples not held out for testing are used for validation.
+S: 1000 − 100 = 900 samples are left. LOOCV leaves out each one once, giving **900** splits → **(C)**.
+
+## 13 | ai | Search: informed vs uninformed
+H: The question asks which one is NOT uninformed. Which algorithm uses a heuristic?
+S: BFS, DFS and depth-limited search use no heuristic. **A∗** uses h(n), so it is an informed search → **(C)**.
+
+## 14 | ai | First-order logic: translation
+H: The question asks which statement is NOT true. "Every A is a B" uses ⇒, not ∧.
+S: ∀x IsKing(x) ∧ IsPerson(x) says everything is a king and a person, which is wrong. The correct form is ∀x IsKing(x) ⇒ IsPerson(x), so (C) is the false statement. (A), (B) and (D) are true → **(C)**.
+
+## 15 | pdsa | Quicksort: expected-time recurrence
+H: With random input, the first element is equally likely to have any rank k.
+S: Average over the n possible pivot ranks: $T(n) = \frac1n\sum_{k=0}^{n-1}[T(k) + T(n-k-1)] + O(n)$, which solves to $O(n \log n)$ → **(D)**.
+
+## 16 | pdsa | Python: mutable default arguments
+H: A default list is created once, when the function is defined.
+S: Call 1 appends to the shared default list: [1]. Call 2 uses the same list: [1, 2]. Call 3 passes a fresh list: [3] → **(B)**.
+
+## 17 | dbw | Candidate keys
+H: D never appears on a right-hand side, so every key contains D.
+S: $AD^+$: A → BC, CD → E, giving ABCDE. $ED^+$: E → A, then A → BC, giving all. $CD^+$: CD → E, E → A, A → B, giving all. None of A, C, E, D alone is a key, so the keys are AD, ED and CD → **(A)**.
+
+## 18 | dbw | OLAP operations
+H: Country → State moves to a finer level of detail.
+S: Going down a concept hierarchy to more detail is a **drill-down** → **(D)**.
+
+## 19 | ps | Counting subsets
+H: The product is even if and only if M contains at least one even number.
+S: There are $2^{2026} - 1$ non-empty subsets. Those with only odd numbers: $2^{1013} - 1$. So the favourable subsets number $2^{2026} - 2^{1013} = 2^{1013}(2^{1013} - 1)$, and $P = \frac{2^{1013}(2^{1013}-1)}{2^{2026}-1}$ → **(C)**.
+
+## 20 | ps | Stars and bars
+H: Non-negative solutions of a sum of 4 variables equal to 20: $\binom{23}{3}$.
+S: For positive solutions, set $n_i = m_i + 1$ to get $\sum m_i = 16$: $\binom{19}{3}$. P = $\binom{19}{3}/\binom{23}{3}$ → **(A)**.
+
+## 21 | la | Rotation matrices: powers
+H: M rotates by 2π/5, so $M^5 = I$.
+S: 2026 = 5 × 405 + 1, so $M^{2026} = M$ → **(B)**.
+
+## 22 | la | Geometry of subspaces
+H: $S_1$ is a solid ball of radius 4; $S_2$ is a plane through the origin.
+S: A plane through the centre cuts the ball in a disc of radius 4: area **16π** → **(A)**.
+
+## 23 | ml | Matching tasks to algorithms
+H: Which algorithm clusters, which classifies, which samples, which extracts features?
+S: Clustering – K-Medoid; classification – Naive Bayes; sampling – MCMC; feature extraction – LDA. T1:A2, T2:A4, T3:A1, T4:A3 → **(B)**.
+
+## 24 | ai | Logical entailment
+H: X ⊨ Y means there is no model where X is true and Y is false.
+S: So X ⇒ Y is valid (A), X ∧ ¬Y is always false (B), and "if X then Y" (C). The converse (D) need not hold → **(A), (B), (C)**.
+
+## 25 | pdsa | Trees: rebuilding from traversals
+H: The first preorder element is the root; split the inorder sequence around it.
+S: The root is P. Left inorder S Q E with preorder Q S E gives Q with children S and E. Right inorder F R G with preorder R F G gives R with children F and G.
+Postorder: S E Q F G R P (B). Q has two children, so (C) is false. G is in R's right subtree, so (D) is false → **(A), (B)**.
+
+## 26 | dbw | Foreign keys
+H: The question asks which operations NEVER violate the constraint. s references r.
+S: Inserting into the referenced table r cannot break a reference (A), and deleting from the referencing table s removes references (B). Deleting from r or inserting into s can create dangling references → **(A), (B)**.
+
+## 27 | calc | Roots and extrema on an interval
+H: $f'(x) = 3x(x - 2)$, and $f(x) = (x - 1)(x^2 - 2x - 2)$.
+S: f(1) = 0, so (D) is true. The roots are 1 and 1 ± √3; only 1 − √3 ≈ −0.73 lies in [−0.9, 0], so (A) is false.
+f(2) = −2 is the minimum, and the open end x = −1 is never reached, so the minimum is at 2 only: (B) is true. The maximum value 2 is reached at x = 0 and x = 3, so (C) is false → **(B), (D)**.
+
+## 28 | ps | Normal vs t (Cauchy) distribution
+H: Both are symmetric about 0; the t with 1 degree of freedom has heavier tails and a lower peak.
+S: By symmetry, G(0) = H(0) = 0.5 (A). The peaks differ: g(0) ≈ 0.399 and h(0) = 1/π ≈ 0.318, so (D) is false. Beyond the crossing point c, the t distribution has more mass in each tail, so H(−c) > G(−c) (C) and H(c) < G(c), making (B) false → **(A), (C)**.
+
+## 29 | ml | Gradient descent: one step
+H: For $f_w(x) = wx$, the gradient with respect to w is x.
+S: $w \leftarrow w - \eta x = 10 - 0.1 \times 10 = \mathbf{9}$.
+
+## 30 | ai | Minimax
+H: MIN picks the smallest leaf under each strategy; MAX picks the largest of those.
+S: Strategy 1: min(8, 6, −1) = −1. Strategy 2: min(1, 5, 7) = 1. Strategy 3: min(−4, −3, −12) = −12. MAX chooses strategy **2**.
+
+## 31 | pdsa | Binary search: worst case
+H: Each comparison discards about half of the range.
+S: An unsuccessful search on 1000 elements takes up to ⌊log₂ 1000⌋ + 1 = **10** comparisons.
+
+## 32 | dbw | B+ tree: node order
+H: A non-leaf node with p pointers holds p − 1 keys.
+S: $10p + 11(p - 1) \le 4096 \Rightarrow 21p \le 4107 \Rightarrow p = \mathbf{195}$.
+
+## 33 | ps | Counting involutions
+H: f(f(n)) = n means f only swaps pairs or fixes points.
+S: The identity: 1. One swap: $\binom42 = 6$. Two swaps: 3. Total **10**.
+
+## 34 | ps | Memorylessness
+H: For an exponential variable, P(X > s + t | X > s) = P(X > t).
+S: P(X > 10 | X > 5) = P(X > 5) = **0.35**.
+
+## 35 | calc | Double geometric series
+H: The double sum splits into a product of two sums.
+S: $\sum_{i\ge0} 2^{-i} = 2$ and $\sum_{j\ge1} 3^{-j} = \tfrac12$. The product is **1**.
+
+## 36 | ml | Clustering with Manhattan distance
+H: Add the absolute coordinate differences for each pair.
+S: d(P1, P2) = 5, d(P1, P3) = 12, d(P1, P4) = 5, d(P2, P3) = 7, **d(P2, P4) = 4**, d(P3, P4) = 7. The closest pair, merged first, is P2 and P4 → **(D)**.
+
+## 37 | ml | Ridge regression
+H: Ridge adds $\lambda\|w\|_2^2$.
+S: The L2 penalty shrinks the weights. It adds some bias but lowers the variance, which reduces overfitting. It is not L1, and it has nothing to do with negative weights → **(D)**.
+
+## 38 | ai | Propositional logic: modelling a statement
+H: The claim is only about creative people: for them, success and discipline go together.
+S: (ii) C ⇒ (S ⇔ D) says exactly this. (i) would make D alone imply C ∧ S. (iii) makes C depend on a formula that is almost always true. So **only (ii)** is right → **(B)**.
+
+## 39 | pdsa | Recursion: counting calls
+H: calls(n) = 1 + calls(n − 1) + calls(n − 2), with calls(n) = 1 for n ≤ 0.
+S: calls(0) = calls(−1) = 1, calls(1) = 3, calls(2) = 5, calls(3) = 9, calls(4) = 1 + 9 + 5 = **15** → **(C)**.
+
+## 40 | pdsa | Graph reversal and reachability
+H: A path v → u in G becomes a path u → v in $G^R$.
+S: If DFS from v in G reaches u, then BFS from u in $G^R$ reaches v. The other options fail in general, for example when the reachable sets differ → **(D)**.
+
+## 41 | dbw | B+ tree insertion
+H: 3 goes into the full leaf [1, 5], which splits, and the root gains a key.
+S: The leaf [1, 5] splits into [1, 3] and [5], sending a separator (3) up. The root would then hold 3, 5, 8: three keys with four pointers, but the maximum is 3 pointers. The root splits, and its middle key **5** moves up as the only key of the new root → **(A)**.
+
+## 42 | dbw | Relational algebra: joins and selections
+H: Compute each side separately before joining.
+S: X ⋈ Y on (P, Q): (P1, Q1, R1, 2) and (P3, Q3, R2, 1). The selection Q = Q3 ∨ R = R2 keeps (P3, Q3, R2, 1).
+Y ⋈ Z on P with S > 1 keeps only P1 rows (S = 2, 5), since P3 has S = 1.
+Joining the two on P, Q, S finds no match → **zero rows** → **(D)**.
+
+## 43 | dbw | Data cube: number of cuboids
+H: With hierarchies, dimension i contributes $L_i + 1$ choices (its levels plus "all").
+S: Each of the 3 dimensions has 3 levels: $(3 + 1)^3 = \mathbf{4^3}$ cuboids → **(A)**.
+
+## 44 | ps | Variance of a product
+H: 2X − 1 is always +1 or −1.
+S: $((2X-1)Y)^2 = Y^2$ and E[(2X − 1)Y] = 0, so Var = E[Y²] = **100** → **(A)**.
+
+## 45 | ps | Poisson and the CLT
+H: The sum is P(N ≤ n) for N ~ Poisson(n).
+S: Poisson(n) has mean n and becomes approximately normal, so P(N ≤ mean) → **0.5** → **(A)**.
+
+## 46 | la | Eigenvalues of a rotation block
+H: The eigenvalue sum equals the trace.
+S: trace = 1 + 2cos t = 1 + √2, so cos t = √2/2 and t = **±π/4** → **(C)**.
+
+## 47 | ml | Confusion matrix metrics
+H: X: 14 right, 6 called Y. Y: 8 right, 2 called X.
+S: Accuracy = (14 + 8)/30 = **11/15** (A). Precision X = 14/16 = 0.875 and precision Y = 8/14 ≈ 0.571, so (B) holds. Recall X = 0.7 < recall Y = 0.8, so (C) is false → **(A), (B)**.
+
+## 48 | ai | Validity in first-order logic
+H: The question asks which are NOT valid. Try a domain where P holds for some but not all x.
+S: (A) is valid (domains are non-empty). (B) and (C) fail when P is true for only some x. (D) fails when P is true for all x → **(B), (C), (D)**.
+
+## 49 | pdsa | Sorting: counting comparisons
+H: Plain bubble sort makes (n − 1) + … + 1 comparisons; insertion sort stops at the first smaller element.
+S: Bubble sort: 4 + 3 + 2 + 1 = 10. Insertion sort: 1 + 1 + 1 + 2 = 5, so N1 > N2 (B) and (A) is wrong. Insertion sort swaps only 4 and 5 (C). Both compare pairs that are already in order (D) → **(B), (C), (D)**.
+
+## 50 | pdsa | Python closures
+H: Each call to outer() creates a new list x.
+S: f1 and f2 have separate lists. P: [10]. Q: **[10, 20]**. R: [30]. S: **[10, 20, 40]** → **(B), (D)**.
+
+## 51 | dbw | SQL: team size per employee
+H: Count per team, then join back to each employee.
+S: (A) is correct. (B) joins each employee only with themself (A.EmpID = B.EmpID), giving 1. (C) groups by EmpID, giving 1. (D) has no TeamID in subquery B, so the join condition is invalid → **(A)**.
+
+## 52 | la | Centering matrix
+H: $M = I - \frac1n\mathbf{1}\mathbf{1}^\top$ removes the mean.
+S: M is symmetric (A) and idempotent, $M^2 = M$, so it is a projection (D) and not $M^2 = I$. Its trace is n − 1 → **(A), (D)**.
+
+## 53 | ps | Chi-square facts
+H: A sum of k squared independent standard normals is $\chi^2_k$.
+S: (A) $\chi^2_n$ ✓. (B) The deviations from the sample mean lose one degree of freedom: $\chi^2_{n-1}$ ✓. (C) $\chi^2_2$ is exponential with mean 2 ✓. (D) $\sqrt n\bar X \sim N(0, 1)$, so its square is $\chi^2_1$, not $\chi^2_2$ → **(A), (B), (C)**.
+
+## 54 | ps | Properties of a CDF
+H: A discrete CDF is a step function.
+S: It is non-decreasing (B) and jumps at each value (C). It is right-continuous, not left-continuous, and it equals 0 far to the left, so it is not always positive → **(B), (C)**.
+
+## 55 | ml | Ridge loss: a single instance
+H: Loss = |y_pred − y_true| + 0.2‖w‖².
+S: y_pred = −3 + 8 = 5 and y_true = 1 + 2 = 3, so the MAE is 2. The penalty is 0.2 × (9 + 16) = 5. Total **7.00**.
+
+## 56 | ml | MLP: parameter count
+H: The weights between layers number (size of layer) × (size of next layer), with no biases.
+S: 30 × 4 + 4 × 3 + 3 × 1 = 120 + 12 + 3 = **135**.
+
+## 57 | ps | Bayes' theorem: diagnostic test
+H: P(+) = P(+ | D)P(D) + P(+ | not D)P(not D).
+S: P(+) = 0.8 × 0.3 + 0.1 × 0.7 = 0.31. P(D | +) = 0.24 / 0.31 ≈ **0.77**.
+
+## 58 | pdsa | Bubble passes count inversions
+H: fun makes one bubble pass and returns its swaps; the total over all passes equals the number of inversions.
+S: Inversions of [5, 3, 4, 1, 2]: 5 with 3, 4, 1, 2 (4); 3 with 1, 2 (2); 4 with 1, 2 (2). Total **8**.
+
+## 59 | dbw | Tuple relational calculus
+H: Keep the X tuples whose P has a Y row with S > 1.
+S: P1 has S = 10, 15 ✓. P2 has S = 20 ✓. P3 has only S = 1 ✗. So **2** tuples. The official key accepts 2 to 3, because the table can be read in more than one way.
+
+## 60 | dbw | SQL: correlated counts
+H: For each account, count the higher balances and the lower balances.
+S: A1, A2: 3 higher, 0 lower ✓. A3: 2 higher, 2 lower ✓. A4: 1 higher, 3 lower ✗. A5 ✗. **3** rows.
+
+## 61 | dbw | ER to relational mapping
+H: A multi-valued attribute needs its own relation; an M:N relationship needs its own relation.
+S: E1(A11, A12, A13); E2(A21, A23); E2_A22(A21, A22); R12(A11, A21). Total: **4** relations.
+
+## 62 | ps | Pairwise differences and variance
+H: $\sum_i\sum_j (x_i - x_j)^2 = 2n\sum_i (x_i - \bar x)^2$.
+S: The double sum is 99 × 2000 = 198000, so $\sum(x_i - \bar x)^2 = 198000 / 200 = 990$, and 990 / 99 = **10**.
+
+## 63 | ps | Uncorrelated but dependent variables
+H: E[Y | X] = X², so Cov(X, Y) = Cov(X, X²).
+S: $E[XY] = E[X \cdot X^2] = E[X^3] = 0$ by symmetry, and E[X] = 0. The covariance is 0, so the correlation is **0**, even though Y depends on X.
+
+## 64 | ps | Overlapping row and column sums
+H: Row 2 and column 3 share the entry $A_{23}$. Condition on it.
+S: $A_{23} = 1$: each of the other 4 row and 4 column entries needs exactly 2 ones: $\tfrac12 \cdot \tfrac{6}{16} \cdot \tfrac{6}{16}$.
+$A_{23} = 0$: each needs 3 ones: $\tfrac12 \cdot \tfrac{4}{16} \cdot \tfrac{4}{16}$.
+Total = (36 + 16) / 512 ≈ **0.10**.
+
+## 65 | la | Rayleigh quotient
+H: The maximum of $x^\top A x$ on the unit sphere is the largest eigenvalue.
+S: A is the centering projection, with eigenvalues 1 (n − 1 times) and 0. The maximum is **1**.
