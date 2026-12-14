@@ -1,0 +1,301 @@
+## 1 | ga | Verbal Aptitude: word choice
+H: The blank modifies the verb "missed": you need an adverb meaning "almost".
+S: "We reached late, and **nearly** missed the train" = almost missed it. "Near" is not the adverb for "almost"; "utterly" and "mostly" do not fit the sense → **(B)**.
+
+## 2 | ga | Verbal Aptitude: analogy
+H: Often : Frequently are synonyms, so look for a synonym of "Kind".
+H: "Kind" can be an adjective (gentle) or a noun (sort/type).
+S: Often and frequently mean the same thing, so the blank should be a synonym of kind. As a noun, kind = **type**; as an adjective, kind is close to kindly. Because the word can be read both ways, the official key gives **marks to all** for this question.
+
+## 3 | ga | Quantitative Aptitude: sequences
+H: Run the recurrence backwards: $F_{n-1} = F_{n+1} - F_n$.
+S: $F_5 = 60 - 37 = 23$, $F_4 = 37 - 23 = 14$, $F_3 = 23 - 14 = 9$, $F_2 = 14 - 9 = 5$, $F_1 = 9 - 5 = \mathbf{4}$ → **(A)**.
+
+## 4 | ga | Analytical Aptitude: inference
+H: What fraction of ALL pregnant women saw a doctor at least once?
+S: 90% received care, and 60% of those saw doctors: $0.9 \times 0.6 = 0.54 = 54\% > 50\%$. So more than half of the pregnant women received care from a doctor at least once → **(A)**.
+
+## 5 | ga | Spatial Aptitude: surfaces
+H: Think of a smooth object such as a peanut shell or a bean.
+S: A smooth surface need not be all convex or all concave: a bean is convex in most places and concave at its waist. Smooth objects have no edges or corners, so (D) is wrong too → **(C)**.
+
+## 6 | ga | Analytical Aptitude: inference
+H: The government pays people to ride bicycles to fix a problem caused by lack of exercise.
+H: What must the government believe for this plan to make sense?
+S: Nothing guarantees that everyone will ride (A) or that riding will cure everyone (B), and nothing says that experts asked for a mandate (C). Paying for cycling as a remedy for lack of exercise only makes sense if the government **believes cycling is physical exercise** → **(D)**.
+
+## 7 | ga | Quantitative Aptitude: functions
+H: Compare $0.01t^2$ and $4t$: where are they equal?
+S: $0.01t^2 = 4t \Rightarrow t = 400$. For $0 < t < 400$, $g(t) > f(t)$, so (i) is true. For all $t > 400$, $f(t) > g(t)$, so (ii) is true with $T = 400$ → **(C)**.
+
+## 8 | ga | Verbal Aptitude: sentence ordering
+H: Which sentence introduces Mina by name?
+H: Follow the order of events: market → stairs → terrace → the man.
+S: (iii) introduces Mina with heavy bags; (ii) she pants after climbing the stairs; (i) on the terrace she notices the man; (iv) "He" describes the man → (iii), (ii), (i), (iv) → **(D)**.
+
+## 9 | ga | Quantitative Aptitude: functions
+H: Fix y and vary x: what does $f(x) = g(y)$ say about f?
+S: For a fixed $y$, $f(x) = g(y)$ for every $x$, so $f$ is constant. Similarly $g$ is constant, and the two constants are equal. So **f(x) = g(y) = constant** → **(B)**.
+
+## 10 | ga | Spatial Aptitude: transformations
+H: Track one distinctive arm of the star from P to Q, then from Q to R.
+H: A rotation keeps the arms in the same cyclic order; a reflection reverses it.
+S: Going from P to Q, the figure is turned (the cyclic order of the arms is kept), and the tilt of the long arm matches a **90° clockwise** rotation. Going from Q to R, the order of the arms is reversed top to bottom, which is a **reflection along a horizontal line** → **(A)**.
+
+## 11 | cd | Compiler phases: front-end and back-end
+H: The front-end analyses the source language; the back-end generates code for a machine.
+S: S1: the front-end (lexing, parsing, semantic analysis) does not depend on the target, so it is TRUE. S2: the back-end (code generation, machine-specific optimisation) depends on the target, so it is TRUE. S3: the back-end works on the intermediate code, not on the source language, so it is FALSE → **(B)**.
+
+## 12 | pds | Heaps: max-heap check
+H: In a 1-indexed array, the children of A[i] are A[2i] and A[2i+1].
+H: Check every parent against its children.
+S: (B): 23 ≥ 17, 14; 17 ≥ 7, 13; 14 ≥ 10, 1; 7 ≥ 5, 6; 13 ≥ 12, so it is a valid max-heap.
+(A): A[3] = 10 < A[6] = 14, violation. (C): A[5] = 13 < A[10] = 15, violation. (D): A[4] = 1 < A[8] = 12, violation → **(B)**.
+
+## 13 | pds | Linked lists: deletion
+H: To unlink a node, you must update the node before it.
+S: In a singly-linked list the predecessor is not known, so you walk from the head: $O(n)$ in the worst case. A doubly-linked node has a prev pointer, so it is unlinked in $O(1)$ → **(D)**.
+
+## 14 | toc | DFA to regular expression
+H: r is a dead state: any 0 from s or from q leads to it.
+H: From p: a 0 loops at p, and "11" goes to q and back to p.
+S: Every word starts with 1 (s → p). At p, a 0 keeps us at p, and 1 1 goes p → q → p. A 0 at q leads to the dead state. So $L = 1(0 + 11)^*$ → **(C)**.
+
+## 15 | em | Recurrences: closed form
+H: The roots of $x^2 = x + 1$ are $\varphi = \frac{1+\sqrt5}{2}$ and $\psi = \frac{1-\sqrt5}{2}$.
+H: Try $L_n = \varphi^n + \psi^n$ and check $L_1$ and $L_2$.
+S: $\varphi + \psi = 1 = L_1$ and $\varphi^2 + \psi^2 = (\varphi+\psi)^2 - 2\varphi\psi = 1 + 2 = 3 = L_2$. Both sequences satisfy the same recurrence, so $L_n = \left(\frac{1+\sqrt5}{2}\right)^n + \left(\frac{1-\sqrt5}{2}\right)^n$ → **(A)**.
+
+## 16 | db | Relational model: terms
+H: Degree counts columns; cardinality counts rows.
+S: The degree (arity) of a relation is the **number of attributes** in its schema → **(A)**.
+
+## 17 | cn | Stop-and-wait: utilization
+H: Utilization $= \frac{T_t}{T_t + 2T_p}$ with $T_t = L/R$.
+S: Utilization is low when the propagation delay $T_p$ is large (a **longer link**) and the transmission time $T_t$ is small (a **higher rate**) → **(B)**.
+
+## 18 | em | Determinants: row swaps
+H: Compare the rows of B with the rows of A.
+S: The rows of B are rows 3, 2, 1, 4 of A, which is a single swap of rows 1 and 3. One row swap changes the sign of the determinant: $\det(B) = -\det(A)$ → **(B)**.
+
+## 19 | cd | Lexical analysis: ε-NFA for identifiers
+H: The automaton must accept letter, then any mix of letters and digits, including none.
+H: Check each option on "a", "a1b" and the empty string.
+S: (A) has an ε path from the start straight to the final state, so it accepts the empty string. (B) splits into two separate branches, so it cannot accept a mix such as "a1b". (D) only allows the pattern letter digit repeated. (C) accepts a letter, then loops back through either a letter or a digit any number of times: exactly letter(letter | digit)$^*$ → **(C)**.
+
+## 20 | algo | Hashing: universal hashing
+H: An adversary who knows a fixed hash function can choose keys that all collide.
+S: With any fixed function (division or multiplication), the adversary can pick colliding keys. Universal hashing picks the function at random from a family when the program runs, so the expected number of collisions is small whatever keys are chosen → **(C)**.
+
+## 21 | dl | Sequential circuits: mux as a latch
+H: When S selects the fed-back input, the output keeps its old value.
+S: With S = 1 the output follows the data input; with S = 0 the output is fed back and held. The output is transparent while the select is active and holds otherwise, with no clock edge involved: a **D latch** (level-triggered) → **(B)**.
+
+## 22 | os | Threads: context switch
+H: Threads of the same process share the address space.
+S: The page table base register belongs to the process and does not change between its threads. Each thread has its own stack pointer, program counter and registers, so these must be saved → **(B), (C), (D)**.
+
+## 23 | os | User mode to kernel mode
+H: Which events always trap into the OS?
+S: A page fault is an exception handled by the kernel, and a system call is a trap into the kernel: both always switch to kernel mode. An ordinary function call stays in user mode. malloc is a library function that usually serves memory from the user heap and only sometimes calls brk/mmap, so it does not guarantee a switch → **(C), (D)**.
+
+## 24 | toc | Closure under intersection
+H: Recall the closure table for regular, CFL, recursive and RE languages.
+S: Regular, recursive and RE languages are closed under intersection. CFLs are not: $\{a^nb^nc^m\} \cap \{a^mb^nc^n\} = \{a^nb^nc^n\}$, which is not context-free → **(A), (C), (D)**.
+
+## 25 | cn | Routing: OSPF
+H: OSPF is a link-state protocol used inside one autonomous system.
+S: OSPF floods link states and runs **Dijkstra**, not Bellman-Ford, so (A) is incorrect. It is an **intra**-domain protocol (BGP is the inter-domain one), so (C) is incorrect. (B) and (D) are correct: OSPF supports areas, which gives hierarchical routing → **(A), (C)**.
+
+## 26 | em | Predicate logic: implication
+H: The conjecture says: for every x with P(x), some y satisfies Q(x, y).
+S: (B) If Q(x, y) holds for all x and y, then for every x some y works, so the conjecture holds.
+(C) If one y satisfies $P(x) \Rightarrow Q(x,y)$ for all x, then for every x with P(x) that same y works.
+(A) and (D) speak only about one particular x, so they say nothing about the other x → **(B), (C)**.
+
+## 27 | os | CPU scheduling: starvation
+H: Starvation means a ready process may wait forever while others keep getting the CPU.
+S: Priority scheduling can starve low-priority processes, and SJF can starve long jobs as short jobs keep arriving. Round Robin gives everyone a turn. FIFO serves in arrival order, so no process waits forever unless an earlier job never finishes. Because of this edge case, the official key accepts both **(A), (C), (D)** and **(C), (D)**.
+
+## 28 | em | Calculus: maxima and minima
+H: Solve $f'(x) = 0$ and check the sign of $f''$.
+S: $f'(x) = 3x^2 + 30x - 33 = 3(x + 11)(x - 1)$, so the critical points are $x = -11, 1$. $f''(x) = 6x + 30$: $f''(-11) = -36 < 0$ gives a local maximum; $f''(1) = 36 > 0$ gives a local minimum → **(B), (D)**.
+
+## 29 | algo | Asymptotic notation
+H: Compare $n$ with $n^2$: $n/n^2 \to 0$.
+S: $n \le n^2$, so $f \in O(g)$. Because the ratio goes to 0, $f \in o(g)$. $f$ is not $\Omega(n^2)$, so it is not $\Theta(n^2)$ either → **(A), (C)**.
+
+## 30 | em | Linear algebra: trace and eigenvalues
+H: The sum of the eigenvalues equals the trace, the sum of the diagonal entries.
+H: Only self-loops put non-zero entries on the diagonal.
+S: $\sum \lambda_i = \text{trace}(A)$. Vertices 3 and 4 have self-loops. If a loop is written as 1 on the diagonal, the trace is **2**. Some books count a loop as 2 in the adjacency matrix, which gives 4, so the official key accepts **2 or 4**.
+
+## 31 | em | Calculus: multiple integrals
+H: Integrate over z first: what is $\int_{-1}^{1} z^3\,dz$?
+H: Then look at $\int_{-2}^{2} y\,dy$.
+S: $\int_{-1}^{1}(4x^2y - z^3)\,dz = 8x^2y - 0$ (odd function over a symmetric range). Then $\int_{-2}^{2} 8x^2y\,dy = 0$, again odd in y. The whole integral is **0**.
+
+## 32 | dl | Number systems: base conversion
+H: Convert to decimal first.
+S: $(132)_4 = 1\cdot16 + 3\cdot4 + 2 = 30$. In base 5: $30 = 1\cdot25 + 1\cdot5 + 0$, so the answer is **110**.
+
+## 33 | coa | Pipelining: execution time
+H: The clock cycle equals the slowest stage.
+H: k stages and n instructions take $(k + n - 1)$ cycles.
+S: Cycle = 20 ns. Time = $(3 + 100 - 1) \times 20 = 102 \times 20 = \mathbf{2040}$ ns.
+
+## 34 | coa | I/O: polling vs interrupts
+H: Polling every 10 ms gives 100 polls per second.
+S: $T_1 = 100 \times 100\,\mu s + 200\,\mu s = 10{,}200\,\mu s = 10.2$ ms per second. $T_2 = 1$ ms per second (one keystroke). $T_1/T_2 = \mathbf{10.2}$.
+
+## 35 | pds | C programming: static variables
+H: A static local variable keeps its value between calls.
+S: First call: x becomes 2 and is returned, so main's x = 2. Second call returns 3, so y = 3 + 2 = 5. x + y = **7**.
+
+## 36 | cd | Runtime environment: activation tree
+H: Each call becomes a child of the caller, in the order the calls are made.
+H: Expand f2(2): it calls f3(), then f2(1); f2(1) calls f3(), then f1().
+S: main → f1, f2(2), f3. f2(2) → f3, f2(1). f2(1) → f3, f1. This is the tree in option **(A)**.
+
+## 37 | cd | Data-flow analysis: live variables
+H: IN[B] = use[B] ∪ (OUT[B] − def[B]); OUT[B] = ∪ IN[successors].
+H: Edges: B1→B2, B2→B3, B2→B4, B3→B4, B4→B2, B4→EXIT.
+S: use/def: B1 def {i, j, a}; B2 use {i, j}, def {i, j}; B3 def {a}; B4 use {a}, def {i}.
+IN[B2] = {i, j} ∪ (OUT[B2] − {i, j}). IN[B4] = {a} ∪ (OUT[B4] − {i}), and OUT[B4] ⊇ IN[B2] ∋ j, so IN[B4] = {a, j}. IN[B3] = IN[B4] − {a} = {j}.
+OUT[B2] = IN[B3] ∪ IN[B4] = {a, j}, so IN[B2] = {a, i, j}. OUT[B4] = IN[B2] = {a, i, j}.
+So the OUT sets are: B1 {a, i, j}, B2 {a, j}, B3 {a, j}, B4 {a, i, j} → **(D)**.
+
+## 38 | os | Semaphores: race conditions
+H: A binary semaphore gives full mutual exclusion; a counting semaphore of 2 lets two threads update X together.
+H: To minimise X, let one decr read X early and write back last.
+S: I-1: updates never overlap, so V1 = 10 + 5 − 3 = **12**.
+I-2: decr D1 reads X = 10 and pauses inside the critical section. The 5 incr threads use the second slot one by one (X = 15). D1 now writes 9, wiping out all five increments. The other two decr threads then give X = 7. So V2 = **7** → **(C)**.
+
+## 39 | toc | Context-free grammars: language
+H: First find the language of X.
+S: $X \to aX \mid Xb \mid a \mid b$ generates $a^*(a+b)b^*$. S wraps X as $a^n X b^n$, which adds a's on the left and b's on the right and stays inside $a^*(a+b)b^*$. So $L(G) = a^*(a+b)b^*$, which is regular → **(B)**.
+
+## 40 | toc | Pushdown automata: language
+H: In s, each a pushes an A; each b pops an A.
+H: To empty the stack you must reach q while an A is still on top.
+S: There is no move from s while ⊥ alone is on the stack, so at least one a is needed ($m \ge 1$). The b's pop one A each (n of them). Reaching q needs ε/A/ε, so at least one A must be left: $n < m$. In q all remaining A's and ⊥ are popped. $L = \{a^mb^n \mid 1 \le m,\ n < m\}$ → **(A)**.
+
+## 41 | coa | Assembly: loop translation
+H: Multiplying by 8 is a left shift by 3.
+H: An int is 4 bytes, so the array pointers move by 4.
+S: U1 = 3 (×8). U2 = U3 = 4 (next int in a and b). The loop jumps back to the test at L01, so U4 = L01 → (3, 4, 4, L01) → **(B)**.
+
+## 42 | coa | Memory interfacing: chip select
+H: The block is chosen by IA4 IA3; all other address bits are 0 at Addr = 0.
+S: With IA11–IA5 and IA2–IA0 equal to 0, the address is $16\cdot IA4 + 8\cdot IA3$. X1 (00) = 0, X2 (01) = 8, X3 (10) = 16, X4 (11) = 24 → **(C)**.
+
+## 43 | dl | Sequential circuits: state sequence
+H: All three flip-flops share CLKIN. Read the inputs: $T_1 = \overline{Q_3}$, $D_2 = Q_1$, $T_3 = Q_2$.
+H: Step the state from (0, 1, 1).
+S: Next state: $Q_1^+ = Q_1 \oplus \overline{Q_3}$, $Q_2^+ = Q_1$, $Q_3^+ = Q_3 \oplus Q_2$.
+(0,1,1) → (0,0,0) → (1,0,0) → (0,1,0) → (1,0,1) → (1,1,1) → (1,1,0) → (0,1,1), and the cycle repeats.
+(0, 0, 1) never appears → **(A)**.
+
+## 44 | dl | Multiplexers: function realisation
+H: The selects are S1 = A and S0 = C, so input $X_{2A+C}$ is chosen; M3 picks M1 when B = 0 and M2 when B = 1.
+S: $F = \overline{A} + \overline{A}\,\overline{C} + A\overline{B}C = \overline{A} + A\overline{B}C$.
+B = 0 (M1): F = $\overline{A} + AC$ → (A, C) = 00, 01, 10, 11 give 1, 1, 0, 1 = X0–X3.
+B = 1 (M2): F = $\overline{A}$ → 1, 1, 0, 0 = X4–X7.
+(1, 1, 0, 1, 1, 1, 0, 0) → **(C)**.
+
+## 45 | coa | IEEE-754: multiplication
+H: Decode P: sign, exponent and mantissa.
+S: P = 0xC1800000: sign 1, exponent 0x83 = 131, mantissa 1.0, so P = $-2^4 = -16$.
+Multiplying Q by −16 flips the sign and adds 4 to the exponent; the mantissa is unchanged. Q = 0x3F5C2EF4 has exponent 126; the new exponent is 130 = 1000 0010. With sign 1: 1 10000010 1011100… = **0xC15C2EF4** → **(C)**.
+
+## 46 | pds | Heaps: priority queue operations
+H: Both operations move one element along a root-to-leaf path.
+S: Extract-Max moves the last element to the root and sifts it down; Insert adds at the end and sifts up. Each takes $O(\log n)$ → **(B)**.
+
+## 47 | pds | Trees: recursive traversal
+H: foo prints after both subtrees, so the output is in post-order: the value of each node is the sum of its subtree.
+S: Tree: 10 with left child 5 (children 3, 8) and right child 11 (right child 13).
+Post-order: 3 → 3; 8 → 8; 5 → 5 + 3 + 8 = 16; 13 → 13; 11 → 24; 10 → 10 + 16 + 24 = 50. Output: 3 8 16 13 24 50 → **(C)**.
+
+## 48 | em | Combinatorics: permutations
+H: Choose positions for the 2k elements of A ∪ B first.
+S: Choose the 2k positions: $\binom{n}{2k}$. Arrange the other elements: $(n-2k)!$. In the chosen positions, A comes first or B comes first (2 ways), and each set can be ordered in $k!$ ways.
+Total: $2\binom{n}{2k}(n-2k)!(k!)^2$ → **(D)**.
+
+## 49 | em | Functions: induced map on classes
+H: Elements in the same class have the same image, so F is well defined.
+S: F is well defined because $[x] = [y] \Rightarrow f(x) = f(y)$. F is onto because f is onto. F is one-to-one because $F([x]) = F([y]) \Rightarrow f(x) = f(y) \Rightarrow [x] = [y]$. So F is a bijection → **(B), (C), (D)**.
+
+## 50 | cn | Transport layer: sequence number size
+H: A sequence number must not wrap around within one maximum segment lifetime.
+S: Bytes sent in an MSL: $100 \times 10^6 / 8 \times 120 = 1.5 \times 10^9$ bytes. $2^{30} \approx 1.07 \times 10^9$ is too small, but $2^{32} \approx 4.29 \times 10^9$ is enough. So 32, 34 and 36 bits are valid → **(B), (C), (D)**.
+
+## 51 | em | Groups: symmetric difference
+H: What is the identity element for Δ?
+S: Δ is associative, the identity is ∅, and $A \Delta A = \emptyset$, so each set is its own inverse. H is a group (an abelian one); the inverse of A is **A itself**, not its complement → **(A), (D)**.
+
+## 52 | cn | DNS and HTTP: response time
+H: An iterative DNS lookup over 3 levels costs 3 RTT.
+H: Each TCP connection needs 1 RTT to set up, and each request–response costs 1 RTT.
+S: DNS: 3 RTT. Base HTML: TCP setup + request = 2 RTT, total 5.
+Non-persistent HTTP with 5 parallel connections: the 10 objects go in 2 rounds × 2 RTT = 4, total **9 RTT**.
+Persistent HTTP with pipelining: all 10 objects take 1 more RTT, total **6 RTT** → **(C), (D)**.
+
+## 53 | em | Probability: independence
+H: Check whether $P(X \cap Y) = P(X)P(Y)$.
+S: $P(A) = 1/4$, $P(B) = P(C) = 1/2$. $P(A \cap B) = 1/4 \ne 1/8$, so A and B are dependent; the same holds for A and C. $P(B \cap C) = 1/4 = P(B)P(C)$, so B and C are independent and $P(B \mid C) = P(B)$ → **(C), (D)**.
+
+## 54 | algo | Asymptotic analysis: loop counts
+H: Function 1 runs $n + n/2 + n/4 + \dots$ steps.
+S: $f_1(n) \approx 2n = \Theta(n)$ and $f_2(n) = 100n = \Theta(n)$. So $f_1 \in \Theta(f_2)$ and $f_1 \in O(n)$, while the little-o and little-omega statements are false → **(A), (D)**.
+
+## 55 | em | Graph coloring: greedy coloring
+H: A vertex has at most Δ neighbours, so some colour in 1..Δ+1 is free.
+S: Each vertex gets the smallest colour not used by its coloured neighbours, so the colouring is proper and uses at most Δ + 1 colours. It can exceed Δ (a complete graph $K_{\Delta+1}$ needs Δ + 1), and it does not always reach the chromatic number (it depends on the order) → **(A), (B)**.
+
+## 56 | algo | BFS orderings
+H: ∅ is a subset of every other set, so ∅ is adjacent to all 7 other vertices.
+S: BFS from ∅ visits all 7 neighbours at level 1, and nothing is left for later levels. The 7 vertices can be visited in any order: $7! = \mathbf{5040}$.
+
+## 57 | os | Paging: LRU page faults
+H: One page holds 512 ints = 4 rows; the array uses 32 pages.
+H: The loop walks down a column, touching all 32 pages in order, but only 30 frames exist.
+S: For each i, the j-loop visits pages 0, 1, …, 31 in order (4 rows per page). A cyclic pattern over 32 pages with 30 LRU frames evicts each page just before it is needed again, so every page touched faults: 32 faults per column × 128 columns = **4096**.
+
+## 58 | os | Multi-level paging: levels
+H: Offset bits = log2(4 KB) = 12; entries per table page = 4096 / 8 = 512, which is 9 bits.
+S: Bits to translate = 57 − 12 = 45. Each level resolves 9 bits, so $L = 45 / 9 = \mathbf{5}$.
+
+## 59 | pds | Stacks and queues: simulation
+H: Write out the stack (top on the right) and the queue (front on the left) after each step.
+S: After I, II: S = 1 5 7 8 9 2, Q = 1 5 7 8 9 2.
+III pops 2; IV dequeues 1; V pops 9; VI dequeues 5 → S = 1 5 7 8, Q = 7 8 9 2.
+VII and VIII move 7, 8, 9, 2 from Q onto S: S = 1 5 7 8 7 8 9 2.
+IX pops 2, X pops 9. The top is **8**.
+
+## 60 | cd | Syntax-directed translation: evaluation
+H: I builds a binary integer; F builds a binary fraction from the right.
+S: I for "10": 2 × 1 + 0 = 2.
+F for "011", innermost first: F("1") = ½ × 1 = 0.5; F("11") = ½(1 + 0.5) = 0.75; F("011") = ½(0 + 0.75) = 0.375.
+N = 2 + 0.375 = **2.375**.
+
+## 61 | db | SQL: selection
+H: Both conditions must hold.
+S: Female students with marks > 65: Aliya (70) and Aliya (80). Swati has 65, which is not > 65. **2** rows.
+
+## 62 | db | Indexing: primary index
+H: Data blocks = 25000 / ⌊1024 / 100⌋. The index has one entry per data block.
+S: 10 records per block gives 2500 data blocks and 2500 index entries of 15 + 5 = 20 bytes. ⌊1024 / 20⌋ = 51 entries per block, so ⌈2500 / 51⌉ = 50 index blocks. Binary search: ⌈log₂ 50⌉ = **6** block accesses.
+
+## 63 | toc | DFA minimisation
+H: Track how many 1s in a row have been seen so far.
+S: States: 0, 1 and 2 trailing 1s (all accepting), plus a dead state for three 1s. These are all distinguishable, so the minimum is **4**.
+
+## 64 | coa | Cache: address split
+H: INDEX + OFFSET bits = log2(cache size / associativity).
+S: One way holds 64 KB / 8 = 8 KB = $2^{13}$ bytes, so INDEX + OFFSET = 13 bits whatever the block size. TAG = 32 − 13 = **19**.
+
+## 65 | cn | IP routing: longest prefix match
+H: AND the address with each mask and compare with the subnet.
+S: 200.150.68.118: /16 → 200.150.0.0 ✓ (1). /19 (255.255.224.0) → third octet 68 & 224 = 64 ✓ (2). /24 → 200.150.68.0 ✓ (3). /27: 118 & 224 = 96 ≠ 64 ✗.
+The longest match is the /24, so the packet goes out on interface **3**.

@@ -60,15 +60,19 @@
   const qById = (id) => GM.questions.find((q) => q.id === id);
   const cards = () => (GM.flashcards || []).filter((c) => c.papers.includes(S.paper));
 
+  const matches = (q, ans, resp) => {
+    if (q.type === 'MCQ') return resp === ans;
+    if (q.type === 'MSQ') return [...resp].sort().join() === [...ans].sort().join();
+    const v = parseFloat(resp); if (Number.isNaN(v)) return false;
+    return v >= ans[0] - 1e-9 && v <= ans[1] + 1e-9;
+  };
   const isCorrect = (q, resp) => {
     if (resp == null || resp === '' || (Array.isArray(resp) && !resp.length)) return null;
     if (q.answer === 'MTA') return true; // official key: marks to all
-    if (q.type === 'MCQ') return resp === q.answer;
-    if (q.type === 'MSQ') return [...resp].sort().join() === [...q.answer].sort().join();
-    const v = parseFloat(resp); if (Number.isNaN(v)) return false;
-    return v >= q.answer[0] - 1e-9 && v <= q.answer[1] + 1e-9;
+    return [q.answer, ...(q.answerAlt || [])].some((a) => matches(q, a, resp)); // some official keys accept more than one answer
   };
-  const answerText = (q) => q.answer === 'MTA' ? 'Marks to all (question dropped in the official key)' : q.type === 'NAT' ? (q.answer[0] === q.answer[1] ? `${q.answer[0]}` : `${q.answer[0]} to ${q.answer[1]}`) : (Array.isArray(q.answer) ? q.answer.join(', ') : q.answer);
+  const oneAnswer = (q, a) => q.type === 'NAT' ? (a[0] === a[1] ? `${a[0]}` : `${a[0]} to ${a[1]}`) : (Array.isArray(a) ? a.join(', ') : a);
+  const answerText = (q) => q.answer === 'MTA' ? 'Marks to all (question dropped in the official key)' : [q.answer, ...(q.answerAlt || [])].map((a) => oneAnswer(q, a)).join('  or  ');
   const respText = (q, r) => r == null || r === '' || (Array.isArray(r) && !r.length) ? '—' : Array.isArray(r) ? [...r].sort().join(', ') : String(r);
   const scoreOf = (q, resp) => { const ok = isCorrect(q, resp); if (ok === null) return 0; if (ok) return q.marks; return q.type === 'MCQ' ? -q.marks / 3 : 0; };
 

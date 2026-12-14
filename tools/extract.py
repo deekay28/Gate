@@ -1,6 +1,6 @@
 import re, json, sys, subprocess, os, html
 from PIL import Image
-papers = {'2024-1':'a73953f6-CS12024','2024-2':'32170fd7-CS224S6','2025-1':'8483a918-CS12025','2025-2':'b4d4fa1c-CS22025','2026-1':'4b363925-CS1','2026-2':'e3d096e1-CS2'}
+papers = {'2023-1':'cs2023','2022-1':'cs2022','da-2024-1':'da2024','da-2025-1':'da2025','da-2026-1':'da2026','2024-1':'a73953f6-CS12024','2024-2':'32170fd7-CS224S6','2025-1':'8483a918-CS12025','2025-2':'b4d4fa1c-CS22025','2026-1':'4b363925-CS1','2026-2':'e3d096e1-CS2'}
 DPI = 150; S = DPI / 72
 def words(pdf):
     out = subprocess.run(['pdftotext', '-bbox', pdf, '-'], capture_output=True, text=True).stdout
@@ -32,10 +32,10 @@ for key, base in papers.items():
         for l in ls:
             txt = ' '.join(w['t'] for w in l)
             y = min(w['y0'] for w in l)
-            if re.search(r'Carry (ONE|TWO) marks?|^General Aptitude|^END OF|^Computer Science|Organi[sz]ing Institute|^Page \d+ of \d+', txt) or (y < 70):
+            if re.search(r'(?i:carry (ONE|TWO) marks?)|(?i:^Q\.\s?\d+\s*[–-]\s*Q\.)|^General Aptitude|^END OF|^Computer Science|Organi[sz]ing Institute|^Page \d+ of \d+|^(CS|DA)\s+Page \d+ of|^(CS|DA)$', txt) or (y < 70):
                 st.append((y, max(w['y1'] for w in l)))
             m = re.match(r'^Q\.(\d*)$', l[0]['t'])
-            if m and 'Carry' not in txt and l[0]['x0'] < 110:
+            if m and not re.search(r'(?i)carry|^Q\.\s?\d+\s*[–-]', txt) and l[0]['x0'] < 110:
                 num = m.group(1) or (l[1]['t'] if len(l) > 1 and l[1]['t'].isdigit() else '')
                 if num:
                     # the Q label may sit beside the 2nd line of the question: pull the top up to a line just above
@@ -75,6 +75,7 @@ for key, base in papers.items():
             if b - t < 8 or not ws: continue
             im = Image.open(f'pages/{key}/{pngs[p]}')
             xs = [w['x1'] for w in ws] or [520]
+            b = min(b, max(w['y1'] for w in ws) + 6)  # table layouts: stop below the last text line, not at empty grid rows
             box = (int(74 * S), int(t * S), int(min(max(xs) + 10, 590) * S), int(b * S))
             c = im.crop(box)
             # trim blank rows at top/bottom

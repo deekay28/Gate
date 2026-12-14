@@ -39,17 +39,20 @@ for f in sorted(os.listdir(f'{W}/sol')):
     for n, s in sorted(sol.items()):
         official = paper in keys and str(n) in keys[paper]
         k = keys[paper][str(n)] if official else s['k']; q = qs[n]
-        t = k['type']; key = k['key'].replace(' ', '')
-        if key == 'MTA': ans = 'MTA'
-        elif t == 'MCQ': ans = key
-        elif t == 'MSQ': ans = key.split(';')
-        else: lo, hi = key.split('to'); ans = [float(lo), float(hi)]
+        t = k['type']
+        def parse(key):
+            if key == 'MTA': return 'MTA'
+            if t == 'MCQ': return key
+            if t == 'MSQ': return re.split('[;,]', key)
+            lo, hi = key.split('to'); return [float(lo), float(hi)]
+        alts = [parse(x.replace(' ', '')) for x in re.split(r'(?i)\s+or\s+', k['key'].strip())]  # e.g. 'A, C, D or C, D', '2 to 2 OR 4 to 4'
+        ans = alts[0]
         for im in q['imgs']: shutil.copy(f'{W}/img/{paper}/{im}', f'{dst}/{im}')
         text = re.sub(r'[ \t]+', ' ', q['text']).replace('$', '＄')  # PDF text has no maths markup: keep a literal dollar sign out of KaTeX
         out.append(dict(id=f'pyq-{"da" if da else "cs"}-{year}-s{sset}-q{n:02d}', papers=['DA' if da else 'CS'],
                         subject=s['subject'], topic=s['topic'], type=t, marks=k['marks'], source='pyq', year=year, set=sset, qno=n,
                         q=text, imgs=[f'pyq/{paper}/{im}' for im in q['imgs']], **({'options': ['A', 'B', 'C', 'D']} if t != 'NAT' else {}),
-                        answer=ans, hints=s['hints'], sol='\n'.join(s['sol']).strip(),
+                        answer=ans, **({'answerAlt': alts[1:]} if len(alts) > 1 else {}), hints=s['hints'], sol='\n'.join(s['sol']).strip(),
                         **({'label': q['label']} if q.get('label') else {}), **({} if official else {'keySource': 'worked'})))
     print(paper, len(sol), 'questions')
 with open(f'{ROOT}/www/data/questions-pyq.js', 'w', encoding='utf8') as fh:

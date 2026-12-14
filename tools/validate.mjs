@@ -22,6 +22,7 @@ for (const q of GM.questions) {
   else if (q.type === 'MSQ') { if (q.options?.length !== 4 || !Array.isArray(q.answer) || !q.answer.length || q.answer.some((a) => !L.includes(a))) e('MSQ needs 4 options and answer array'); }
   else if (q.type === 'NAT') { if (!Array.isArray(q.answer) || q.answer.length !== 2 || !(q.answer[0] <= q.answer[1])) e('NAT answer must be [low, high]'); }
   else e(`bad type ${q.type}`);
+  if (q.answerAlt && (!Array.isArray(q.answerAlt) || q.answerAlt.some((a) => q.type === 'NAT' ? !(Array.isArray(a) && a.length === 2) : q.type === 'MSQ' ? !Array.isArray(a) : !L.includes(a)))) e('bad answerAlt');
 }
 for (const c of GM.flashcards || []) { if (!subjects[c.subject]) errs.push(`card ${c.id}: unknown subject`); if (ids.has(c.id)) errs.push(`dup id ${c.id}`); ids.add(c.id); }
 const count = {};
