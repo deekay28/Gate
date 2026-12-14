@@ -1,0 +1,310 @@
+## 1 | ga | Verbal Aptitude: homophones
+H: "Fare" is the price of a ticket; "fair" means just or reasonable.
+S: "The **fare** is too high for it to be considered **fair**." → **(D)**.
+
+## 2 | ga | Quantitative Aptitude: area under a step function
+H: Add up width × height for each step.
+S: Area $= 2 \cdot \tfrac13 + 3\left(\tfrac34 - \tfrac13\right) + 1 \cdot \tfrac14 = \tfrac23 + \tfrac54 + \tfrac14 = \tfrac23 + \tfrac32 = \mathbf{\tfrac{13}{6}}$ → **(C)**.
+
+## 3 | ga | Quantitative Aptitude: algebra
+H: Use $r^2 = -2r - 6$ to simplify each pair of factors.
+H: Pair (r + 2)(r + 3) and (r + 4)(r + 5).
+S: $(r+2)(r+3) = r^2 + 5r + 6 = 3r$ and $(r+4)(r+5) = r^2 + 9r + 20 = 7r + 14$.
+The product is $3r(7r + 14) = 21(r^2 + 2r) = 21(-6) = \mathbf{-126}$ → **(D)**.
+
+## 4 | ga | Analytical Aptitude: logical statements
+H: Which pair says exact opposites about every student?
+S: "All students are inquisitive" and "No student is inquisitive" cannot both hold when at least one student exists. The other pairs can be true together (for example, 2 and 4 when only some students are inquisitive) → **(A)**.
+
+## 5 | ga | Spatial Aptitude: rotating letter plates
+H: A five-letter palindrome with A and D in it: think of RADAR.
+H: A plate can only be rotated in its plane, not flipped.
+S: The plates in (B) are R, an upside-down A (rotate 180° → A) and an upside-down R (rotate 180° → R). With A and D they spell **RADAR** → **(B)**. The other sets need mirror images, which a rotation cannot produce.
+
+## 6 | ga | Analytical Aptitude: inference
+H: The passage directly says what happens in good work cultures.
+S: "In organizations with good work culture, metrics help improve outcomes", so metrics are useful there → **(B)**. (A), (C) and (D) contradict the passage.
+
+## 7 | ga | Analytical Aptitude: percentages
+H: Girls are 60% of the candidates who qualified. What share are boys?
+S: Boys are 40% of the qualified candidates and girls 60%, so fewer boys qualified than girls → **(D)**. The number who appeared (65% boys) does not affect this.
+
+## 8 | ga | Quantitative Aptitude: probability
+H: Condition on the colour of the first ball.
+S: First ball green (3/5): it is not replaced, leaving 2G + 2O, so $P(O) = 1/2$.
+First ball orange (2/5): it is replaced, leaving 3G + 2O, so $P(O) = 2/5$.
+$P = \tfrac35\cdot\tfrac12 + \tfrac25\cdot\tfrac25 = \tfrac{3}{10} + \tfrac{4}{25} = \mathbf{\tfrac{23}{50}}$ → **(D)**.
+
+## 9 | ga | Analytical Aptitude: positions in a triangle
+H: A line through two midpoints is parallel to the third side, so one of PR, QS is a midline and the other lies on a side.
+H: Use "S and U are not on the same side": any two corners share a side.
+S: Suppose PR is the midline. Then Q and S lie on the parallel side, and since P is the midpoint opposite T, that side contains T. Q and S are its midpoint and its other corner. If S were the corner, then U, the third corner, would share a side with S, which is not allowed. So S is a midpoint.
+If instead QS is the midline, S is a midpoint directly.
+Either way, **S cannot be at a corner** → **(B)**.
+
+## 10 | ga | Spatial Aptitude: dividing a plot
+H: Put coordinates on the poles (0–6 each way, top-left = (0, 0)). R1 ends at (2, 4) and R2 ends at (4, 2).
+H: (2, 4), (3, 3) and (4, 2) lie on one straight line.
+S: The land is a 6 × 6 square with the top-right and bottom-left corners cut off. A rope ending in the middle of the field separates nothing, so the free ends of R1 and R2 must be met by new ropes.
+Rope 1: (2, 4) → (3, 3) → (4, 2). With R1 and R2 it cuts off the top-left plot: a 4 × 4 square with one corner cut off at half the side.
+Rope 2: (4, 2) → (6, 2). The top-right plot is a 2 × 2 square with a corner cut off at half the side.
+Rope 3: (2, 4) → (2, 6). The bottom-left plot is the same shape.
+The rest is a 4 × 4 square (from (2, 2) to (6, 6)) with its corner cut off by rope 1, again at half the side.
+All four plots are similar, and two ropes cannot close off all the pieces, so **3** ropes are needed → **(D)**.
+
+## 11 | algo | Asymptotic notation
+H: Test $f(n) = n^k$ and $f(n) = 2^n$.
+S: For a polynomial $f(n) = n^k$: $f(n^2) = n^{2k} = (f(n))^2$, so $f(n^2) = \Theta(f(n)^2)$, and (A) is true.
+For $f(n) = 2^n$: $f(n^2) = 2^{n^2}$ grows much faster than $(2^n)^2 = 2^{2n}$, so (C) is false and (D) fails in general. (B) fails for polynomials → **(A)**.
+
+## 12 | toc | Finite automaton to regular expression
+H: From the start state, an a goes to one final state (with a b-loop) and a b goes to another (with an a-loop).
+H: Returning to the start: b from the upper state, a from the lower state.
+S: One round trip from the start is $ab^*b$ or $ba^*a$, and it can repeat: $(ab^*b + ba^*a)^*$. The word must end in a final state: $ab^*$ or $ba^*$.
+$L = (ba^*a + ab^*b)^*(ab^* + ba^*)$ → **(D)**.
+
+## 13 | cd | Parsing and compiler facts
+H: LALR merges LR(1) states that have the same core.
+S: (A) is false: merging states can create new reduce-reduce conflicts. (B) is false: the symbol table is used in every phase. (C) is false: data-flow analysis is for optimisation. (D) is true: every deterministic CFL has an LR(1) grammar → **(D)**.
+
+## 14 | db | Normalization: BCNF
+H: Try every possible FD on a relation R(A, B).
+S: With two attributes, the only non-trivial FDs are A → B or B → A, and the left side is then a key. So a two-attribute relation is always in BCNF → **(A)**.
+(B) is false: all-prime relations can violate BCNF. (C) is false: a relation can have only key attributes. (D) is false: BCNF decomposition may lose dependencies.
+
+## 15 | pds | Linked lists: in-place reversal
+H: Walk the list once, turning each next pointer around.
+S: Keep three pointers (prev, cur, next) and reverse links as you go: one pass, $O(1)$ extra space. Every node must be visited, so $\Theta(n)$ is optimal → **(A)**.
+
+## 16 | pds | Hashing: expected load
+H: Each key, odd or even, is hashed uniformly over the m slots.
+S: Whichever function is used, a key lands in a given slot with probability $1/m$. By linearity of expectation, a slot holds $n/m$ keys on average → **(B)**.
+
+## 17 | coa | I/O: DMA
+H: Which method moves blocks without the CPU copying every word?
+S: DMA transfers whole blocks between disk and memory without involving the CPU for each word, so it gives the highest throughput for bulk data → **(A)**.
+
+## 18 | coa | 2's complement: overflow
+H: The 4-bit range is −8 to +7.
+S: (A) −5 + (−2) = −7 fits. (B) 1100 (−4) + 1010 (−6) = −10 < −8: **overflow**. (C) 3 + 4 = 7 fits. (D) −7 + (−1) = −8 fits → **(B)**.
+
+## 19 | os | Semaphores: ordering threads
+H: The sequence must start with B, so only T2's semaphore can start at 1.
+S: T2 waits on S1, prints B and signals S3. T1 waits on S3, prints C and signals S2. T3 waits on S2, prints A and signals S1. With S1 = 1 and S2 = S3 = 0, the output is B C A B C A … → **(C)**.
+
+## 20 | em | Linear algebra: trace
+H: $\text{tr}(AB) = \sum_i\sum_k a_{ik}b_{ki}$; swap the order of the sums.
+S: $\text{tr}(AB) = \sum_{i,k} a_{ik}b_{ki} = \sum_{k,i} b_{ki}a_{ik} = \text{tr}(BA)$, even when A is m×n and B is n×m (AB and BA have different sizes but equal traces). Statement 2 is the square case → **(C)**.
+
+## 21 | pds | C programming: pointers
+H: `*(&z[0] + 1)` is the same as `z[1]`.
+S: `*p = 10` sets x = 10. `z[1] += 3` makes z[1] = 14, and z[0] stays 10. Output: **10, 10, 14** → **(D)**.
+
+## 22 | cn | Subnets: counting
+H: Every router interface is on its own subnet: count each link and each LAN.
+S: The subnets are: firewall–left router, firewall–top router, top router–web server, top router–right router, the left Ethernet and the right Ethernet. That is **6** → **(C)**.
+
+## 23 | toc | Decidability and closure facts
+H: If both L and its complement are RE, run both recognisers in parallel.
+S: (A) is false: the halting language contains non-recursive subsets of RE languages. (B) is true: run both machines alternately, and one of them must accept. (C) is true: CFLs are recursive, and recursive languages are closed under complement. (D) is true: L1 − L2 is regular, so it is also a DCFL → **(B), (C), (D)**.
+
+## 24 | coa | Cache: write-back vs write-through
+H: A write-through cache never holds data that main memory doesn't have.
+S: (A) is FALSE: WT has no dirty bit. (B) is FALSE: WB writes to memory only on eviction. (C) is true: an evicted WT block is already in memory. (D) is FALSE: a read miss in WB can evict a dirty block, which must then be written back → **(A), (B), (D)**.
+
+## 25 | db | Relational algebra: division
+H: "Owns all brands" is division by the set of ALL brands.
+S: (A) is the division by Π_bId(Brand) directly.
+(B) is division written out: pairs that should exist (owners × brands) minus pairs that do exist gives the owners missing some brand; remove them from all owners.
+(C) divides by the brands that appear in Own, which may miss a brand nobody owns. (D) has the wrong left side → **(A), (B)**.
+
+## 26 | os | Deadlock conditions
+H: With several instances of a resource, a cycle is necessary but not sufficient.
+S: (A) is true: circular wait is one of the four necessary conditions. (B) is false for multi-instance resources. (C) is false: an unsafe state can, but need not, lead to deadlock. (D) is true: with no request edges, nobody is waiting → **(A), (D)**.
+
+## 27 | em | Group theory: commutativity
+H: For (A), expand $(xy)^2 = x^2y^2$ and cancel.
+S: (A) $xyxy = xxyy \Rightarrow yx = xy$ after cancelling x on the left and y on the right. (B) $x^2 = 1$ means $x = x^{-1}$, so $xy = (xy)^{-1} = y^{-1}x^{-1} = yx$. (C) A group of order 2 is cyclic, hence abelian. (D) is false: every subgroup of an abelian group is abelian → **(A), (B), (C)**.
+
+## 28 | pds | Binary search trees: complete tree in an array
+H: The children of index i are 2i + 1 and 2i + 2; with 1000 nodes, the indices go 0–999.
+H: Follow right children to find the maximum, then find the predecessors.
+S: Right path: 0 → 2 → 6 → 14 → 30 → 62 → 126 → 254 → 510 (1022 > 999). The largest is at index 510, which has no children.
+2nd largest = its parent, 254 (510 is its right child). 3rd largest = the maximum of 254's left subtree: 509, which has no right child.
+The answer is **509**.
+
+## 29 | cd | LR(0) items: goto
+H: goto on + moves the dot over + in [S → S•+R]; then take the closure.
+S: goto(I₀, +) = closure{[S → S+•R]} adds [R → •R*P], [R → •P], [P → •(S)], [P → •id]. That gives **5** items.
+
+## 30 | em | Graph theory: disconnected graphs
+H: Put as many edges as possible into one component.
+S: Make a $K_9$ plus one isolated vertex: $\binom92 = \mathbf{36}$ edges. Any other split has fewer edges.
+
+## 31 | db | Keys: counting superkeys
+H: A and B never appear on a right-hand side, so every key contains A and B.
+S: $AB^+ = ABCDE$, so AB is the only candidate key. Superkeys are AB plus any subset of {C, D, E}: $2^3 = \mathbf{8}$.
+
+## 32 | em | Combinatorics: partitions
+H: Identical balls in identical bins means partitions of 6 into at most 3 parts.
+S: 6; 5+1; 4+2; 3+3; 4+1+1; 3+2+1; 2+2+2. That is **7**.
+
+## 33 | coa | Cache: average access time
+H: AMAT = hit time + miss rate × miss penalty.
+S: Before: $10 + 0.2 \times 100 = 30$ ns. After: $15 + (1 - h) \times 100 \le 30 \Rightarrow 1 - h \le 0.15 \Rightarrow h \ge \mathbf{0.85}$.
+
+## 34 | em | Calculus: limits
+H: 0/0 form: use L'Hôpital or $e^{2x} \approx 1 + 2x$.
+S: $\lim_{x\to0} \frac{x}{1 - e^{2x}} = \lim \frac{1}{-2e^{2x}} = \mathbf{-0.5}$.
+
+## 35 | cn | DNS: iterative resolution
+H: Count one query for each level of the name.
+S: The resolver asks the root, then the .in server, then org.in, then gate.org.in. That is **4** query-response pairs.
+
+## 36 | em | Generating functions
+H: Split $a_n = 1 + (\text{n if n is odd})$.
+H: $\sum_{n\ \text{odd}} x^n = \frac{x}{1-x^2}$; multiplying by n means applying $x\frac{d}{dx}$.
+S: $\sum x^n = \frac{1}{1-x}$. Also $x\frac{d}{dx}\frac{x}{1-x^2} = x\cdot\frac{1+x^2}{(1-x^2)^2}$.
+So $G(x) = \frac{x(1+x^2)}{(1-x^2)^2} + \frac{1}{1-x}$ → **(A)**.
+
+## 37 | em | Graph theory: counting triangles
+H: $(A^3)_{ii}$ counts closed walks of length 3 from i.
+S: Each triangle gives 6 closed walks of length 3: 3 starting vertices × 2 directions. The number of triangles is $\text{tr}(A^3)/6$ → **(D)**.
+
+## 38 | os | Memory management: TLB and page tables
+H: An inverted page table is searched (often with hashing), so lookup time varies.
+S: (A), (B) and (D) are true. (C) is FALSE: the search time in an inverted page table depends on where (or along which hash chain) the entry is found, so access times differ → **(C)**.
+
+## 39 | db | Transactions: conflict serializability
+H: List the conflicting pairs (same item, at least one write, different transactions).
+S: On x: R4(x), R3(x) come before W2(x), giving T4 → T2 and T3 → T2.
+On y: R1/W1(y) before W3(y) gives T1 → T3; W1(y) before R4(y) gives T1 → T4; W3(y) before R4(y) gives T3 → T4.
+Topological order: **T1 → T3 → T4 → T2** → **(A)**.
+
+## 40 | dl | Decoders and multiplexers
+H: An address field selects one of $2^k$ words, which is a decoder's job.
+S: A 10-bit S-address selects one of 1024 words: a 10:2¹⁰ decoder. A 5-bit R-address selects one of 32: a 5:2⁵ decoder. The mode bit chooses between two words: a 2:1 multiplexer → **(C)**.
+
+## 41 | coa | IEEE-754: decoding
+H: Decode each value: the exponent byte minus 127, then the mantissa.
+S: A = 0xC1400000 = −1.5 × 2³ = −12. B = 0x42100000 = 1.125 × 2⁵ = 36. C = 0x41400000 = 12.
+A + C = 0 ✓; B = 3C ✓; B − C > 0 ✓. C = A + B? −12 + 36 = 24 ≠ 12, so this is FALSE → **(B)**.
+
+## 42 | os | Round Robin: context switches
+H: Simulate each option with q = 4 and the order P, Q, R, S.
+S: (D) P = 3, Q = 7, R = 7, S = 3: P runs 3 (done) → Q 4 → R 4 → S 3 (done) → Q 3 (done) → R 3.
+The switches are P→Q, Q→R, R→S, S→Q, Q→R: there is **no R → Q** switch, but the question requires exactly one. So (D) is not possible.
+For comparison, (A) gives P→Q, Q→R, R→S, S→Q, Q→R, R→Q, which matches → **(D)**.
+
+## 43 | pds | C programming: 3-D arrays
+H: Each inner initializer `{…9 values…}` fills a[i] in row-major order; j stays 0.
+S: a[i][0][k] is the first row of each 3×3 block: 1 2 3 / 10 11 12 / 19 20 21 → **(A)**.
+
+## 44 | pds | C programming: bitwise operators
+H: 'P' = 80 = 0101 0000 and 'x' = 120 = 0111 1000.
+S: a & b = 0101 0000 = 80, and 80 + 42 = 122 = 'z'. a | b = 120, and 120 − 45 = 75 = 'K'. a ^ b = 0010 1000 = 40, and 40 + 43 = 83 = 'S'.
+%c prints characters: **z K S** → **(A)**.
+
+## 45 | em | Linear algebra: LU decomposition
+H: Use Doolittle form (unit diagonal in L): first row of U = first row of A.
+S: U row 1: (1, 1, −2); $L_{21} = 1$, $L_{31} = 2$. $U_{22} = 3 - 1 = 2$ and $U_{23} = -1 + 2 = 1$. $L_{32} = (1 - 2)/2 = -\tfrac12$. $U_{33} = -5 - (2\cdot(-2) + (-\tfrac12)\cdot 1) = -\tfrac12$.
+Forward: y = (4, 3, ½). Back: $x_3 = -1$, $x_2 = 2$, $x_1 = 4 - 2 - 2 = 0$.
+$L_{32} = -\tfrac12$, $U_{33} = -\tfrac12$, $x_1 = 0$ → **(D)**.
+
+## 46 | toc | Undecidability
+H: Rice's theorem covers non-trivial properties of L(M).
+S: (A) containment of TM languages, (B) regularity of L(M) and (C) L(M) = Σ* are all non-trivial semantic properties, so they are undecidable.
+(D) is decidable: a run of more than 1073 steps can only read the first 1073 symbols, so it is enough to simulate all strings up to that length for 1074 steps → **(A), (B), (C)**.
+
+## 47 | toc | Regular languages
+H: Take n = 0 in L1, and |w| = 1 in L2.
+S: L1 with n = 0 gives every string w, so $L_1 = (a+b)^*$, which is regular.
+L2 only needs the first and last symbols to match (take |w| = 1): $L_2 = a(a+b)^+a + b(a+b)^+b$, which is regular.
+Both are regular, so they are also context-free → **(A), (B), (C)**.
+
+## 48 | toc | Context-free languages
+H: $L_2 \cap L_3 = \{a^nb^nc^n\}$.
+S: (A) is TRUE: ww is not CF, while L2 and L3 are DCFLs. (B) is FALSE: L2 is CF. (C) is FALSE: $L_2 \cap L_3 = a^nb^nc^n$ is not CF. (D) is FALSE: the complement of ww is context-free.
+The FALSE statements are **(B), (C), (D)**.
+
+## 49 | algo | MST properties
+H: With distinct weights, the MST is unique.
+S: (A) is true: the two lightest edges cannot form a cycle, so Kruskal takes both. (B) is true: the 3rd edge is rejected only if edges 1, 2, 3 form a triangle, and then edge 4 cannot close a cycle with edges 1 and 2 in a simple graph. (C) is true by the cut property. (D) is false: distinct weights give a unique MST → **(A), (B), (C)**.
+
+## 50 | em | Graph theory: Petersen graph
+H: The Petersen graph has 10 vertices, is 3-regular, and has no Hamiltonian cycle.
+S: The chromatic number is 3, so (A) is true. It has a Hamiltonian path but not a cycle, so (B) is true. The drawing in (C) is another standard drawing of the Petersen graph, so it is isomorphic: true. The largest independent set has size **4**, not 3, so (D) is false → **(A), (B), (C)**.
+
+## 51 | em | Recurrences
+H: Compute small values: f(1), f(2), f(3), f(5), f(7), f(10), f(20).
+S: $f(2^n) = 1$ for all n, since 2·1 − 1 = 1: (B) is true.
+$f(2^n - 1)$: f(1) = 1, f(3) = 3, f(7) = 7, so it equals $2^n - 1$: (A) is true.
+$f(5\cdot2^n)$: f(5) = 3, f(10) = 5, f(20) = 9, which is $2^{n+1} + 1$: (C) is true.
+$f(2^n + 1) = 2f(2^{n-1}) + 1 = 3$, not $2^n + 1$: (D) is false → **(A), (B), (C)**.
+
+## 52 | em | Adjacency matrix properties
+H: $(A^2)_{ii}$ counts walks of length 2 from i back to i.
+S: (A) is true: $(A^2)_{ii}$ = the number of neighbours of i = deg(i).
+(B) is false: in a path on 3 vertices, $A^2 + I$ has a 0 where walks of the exact length do not exist (parity).
+(C) is false: a triangle plus isolated vertices has ≤ n − 1 edges but contains a cycle.
+(D) is false: two disjoint edges have a 1 in every row → **(A)**.
+
+## 53 | em | Linear algebra: eigenvectors
+H: Multiply each vector by the matrix and check if the result is a multiple of it.
+S: (A) $M(-1, 1, 0, 1)^T = (-1, 1, 0, 1)^T$, so λ = 1 ✓.
+(B) $M(1, 0, -1, 0)^T = (-7, -5, \dots)$, which is not a multiple ✗.
+(C) $M(-1, 0, 2, 2)^T = (-3, 0, 6, 6)^T = 3v$ ✓.
+(D) $M(0, 1, -3, 0)^T = (0, 3, -9, 0)^T = 3v$ ✓ → **(A), (C), (D)**.
+
+## 54 | coa | Direct-mapped cache: conflicts
+H: 64 B blocks: offset 6 bits; 2 KB / 64 = 32 lines: index 5 bits; tag 5 bits.
+H: Block number = address / 64.
+S: P 0xA248 → block 649 → line 9. S 0xA262 → block 649: the **same block as P**. Q 0xC28A → block 778 → line 10. R 0xCA8A → block 810 → line 10.
+P and S share a block, so every S access hits (A) and P is never evicted (B). Q and R fight over line 10: each R access evicts Q (D). At the end, line 9 holds P and S together and line 10 holds R, so "only R and S" is false → **(A), (B), (D)**.
+
+## 55 | cn | CIDR: route aggregation
+H: Write the third octets: 164–167 (/22), 170–171, 168–169, 166–167 (/23s).
+S: Together the subnets cover 164–171 exactly. This is 164.0/22 (164–167) plus 168.0/22 (168–171). A /21 must start at a multiple of 8 (160), so 164.0/21 is not valid, and a /20 would also cover addresses that are not in the table → **(B), (D)**.
+
+## 56 | db | SQL: division with NOT EXISTS
+H: The inner query lists the D01 courses that the student has NOT registered for.
+S: D01 courses: C11 and C12. Students registered for both: S01 (C11, C12) and S04 (C11, C12). The others miss C12. **2** rows.
+
+## 57 | cn | Distance vector: count to infinity
+H: After Q–R fails, who sends first: P (with its old route to R via Q) or Q?
+S: If Q sends first, P learns that R is unreachable: no loop. If P sends first ("R at distance 2"), Q believes it can reach R via P, and P and Q loop, counting to infinity. Both orders are equally likely, so the probability is **0.5**.
+
+## 58 | em | Graph theory: directed spanning trees
+H: Edges go from i to j only when j ≤ i, so each vertex's parent must have a larger number.
+S: Each vertex v ≠ 5 picks one parent u > v; these choices never form a cycle and always lead back to 5. Choices: vertex 4 → 1 (from 5), 3 → 2, 2 → 3, 1 → 4. Total 1 × 2 × 3 × 4 = **24**.
+
+## 59 | cn | Delay: transmission + propagation
+H: Total time = L/R + d/v.
+S: $T_t = 8000 / 10^8 = 0.08$ ms. $T_p = 2.1\times10^6 / 3\times10^8 = 7$ ms. Total = **7.08** ms.
+
+## 60 | cn | TCP: sequence number bits
+H: The sequence space must cover all bytes sent in one MSL.
+S: Bytes per MSL = $10^9 \times 60 / 8 = 7.5\times10^9$. $2^{32} \approx 4.29\times10^9$ is too small, but $2^{33} \approx 8.59\times10^9$ is enough: **33** bits.
+
+## 61 | coa | Pipelining: branch prediction speed-up
+H: CPI = 1 + branch fraction × stall cycles × fraction that still stall.
+S: X1: CPI = 1 + 0.3 × 2 = 1.6. X2: only the 20% mispredictions stall, so CPI = 1 + 0.3 × 0.2 × 2 = 1.12. Speed-up = 1.6 / 1.12 ≈ **1.43**.
+
+## 62 | pds | Queues: reversing with a second queue
+H: You may rotate Q2 by dequeuing and re-enqueuing on Q2 itself.
+S: Move 1 to Q2. Move 2 to Q2, then rotate 1 to the back: [2, 1]. Move 3, rotate twice: [3, 2, 1]. Move 4, rotate three times: [4, 3, 2, 1]. Nothing is ever put back into Q1, so the number of Enqueue operations on Q1 is **0**.
+
+## 63 | os | File allocation: disk accesses
+H: Contiguous: shift blocks 51–100 down by one. Linked: walk to block 50, then fix the pointers.
+S: Contiguous: 50 blocks × (1 read + 1 write) + 1 write of the new block = 101.
+Linked: read 50 blocks to reach the 50th, write the new block (pointing to block 51), and rewrite block 50's pointer: 52.
+Total $n_A + n_B$ = **153**.
+
+## 64 | os | Page replacement: LRU
+H: Simulate with 4 frames and evict the least recently used page.
+S: 7F 2F 7H 3F 2H 5F 3H 4F (evict 7) 6F (evict 2) 7F (evict 5) 7H 1F (evict 3) 5F (evict 4) 6H 1H.
+There are 9 faults in 15 references: 9/15 = **0.6**.
+
+## 65 | cd | Syntax-directed translation: operators
+H: # (multiply) is higher in the grammar, so it has lower precedence; % (divide) binds tighter. Both are left-associative.
+S: 20 # 10 % 5 # 8 % 2 % 2 = 20 × (10 ÷ 5) × ((8 ÷ 2) ÷ 2) = 20 × 2 × 2 = **80**.

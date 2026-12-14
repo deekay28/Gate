@@ -75,12 +75,18 @@ for key, base in papers.items():
             if b - t < 8 or not ws: continue
             im = Image.open(f'pages/{key}/{pngs[p]}')
             xs = [w['x1'] for w in ws] or [520]
-            b = min(b, max(w['y1'] for w in ws) + 6)  # table layouts: stop below the last text line, not at empty grid rows
             box = (int(74 * S), int(t * S), int(min(max(xs) + 10, 590) * S), int(b * S))
             c = im.crop(box)
             # trim blank rows at top/bottom
             px = c.point(lambda v: 255 if v < 200 else 0).getbbox()
             if not px: continue
+            # table layouts: ignore grid lines (columns/rows that are mostly dark) when finding the last row with ink
+            import numpy as np
+            a = np.array(c.convert("L")) < 160
+            if a.size:
+                keep = a.mean(0) < 0.5; hl = a.mean(1) > 0.5
+                ink = np.where((a[:, keep].sum(1) > 0) & ~hl)[0]
+                if len(ink): px = (px[0], px[1], px[2], min(px[3], int(ink[-1]) + 1))
             c = c.crop((0, max(0, px[1] - 6), c.width, min(c.height, px[3] + 6)))
             fn = f'img/{key}/q{n:02d}{"" if j == 0 else "-" + str(j)}.webp'
             c.save(fn, 'WEBP', quality=60); imgs.append(os.path.basename(fn))
