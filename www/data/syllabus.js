@@ -1,5 +1,6 @@
 /* GATE syllabus for CS (Computer Science & IT) and DA (Data Science & AI).
-   Based on the official GATE syllabus (CS and DA papers; DA introduced in GATE 2024).
+   Based on the official GATE 2027 syllabus published by IIT Madras (gate2027.iitm.ac.in, revised for 2027).
+   Topics that are new or reworded in 2027 are marked "(new in 2027)".
    "weight" = approximate marks in recent papers (trend only, not official). */
 window.GM = window.GM || {};
 
@@ -11,7 +12,9 @@ GM.exam = {
     'Question types: MCQ (one correct option), MSQ (one or more correct options), NAT (numerical answer typed in).',
     'Negative marking only for MCQ: −1/3 for a 1-mark question, −2/3 for a 2-mark question. No negative marks for MSQ or NAT.',
     'MSQ: full marks only if you pick exactly all correct options — no partial credit.',
-    'Score is valid for 3 years for M.Tech/MS/PhD admissions (IITs, NITs, IIITs) and PSU recruitment.'
+    'Score is valid for 3 years for M.Tech/MS/PhD admissions (IITs, NITs, IIITs) and PSU recruitment.',
+    'GATE 2027 is organised by IIT Madras. CS is held in three sessions (CS1, CS2 on 6 Feb 2027; CS3 on 7 Feb 2027) and DA in two (DA1, DA2 on 14 Feb 2027) — tentative schedule.',
+    'The syllabus has been revised for 2027: see the Syllabus tab, where new topics are marked.'
   ]
 };
 
@@ -41,18 +44,19 @@ GM.papers = {
         'Probability & Statistics: random variables; uniform, normal, exponential, Poisson and binomial distributions',
         'Mean, median, mode, standard deviation; conditional probability and Bayes theorem'
       ]},
-      { id: 'dl', name: 'Digital Logic', weight: 5, topics: [
+      { id: 'dl', name: 'Digital Logic', weight: 6, topics: [
         'Boolean algebra',
-        'Combinational and sequential circuits',
-        'Minimization (K-maps)',
-        'Number representations and computer arithmetic (fixed and floating point)'
+        'Design of combinational and sequential circuits',
+        'Minimization: algebraic technique, Karnaugh map, tabular (Quine–McCluskey) method (tabular method new in 2027)',
+        'Number representation and arithmetic (fixed and floating point)'
       ]},
       { id: 'coa', name: 'Computer Organization & Architecture', weight: 9, topics: [
-        'Machine instructions and addressing modes',
-        'ALU, data-path and control unit',
+        'Instruction set and addressing modes',
+        'Design of the arithmetic and logic unit (ALU)',
         'Instruction pipelining, pipeline hazards',
-        'Memory hierarchy: cache, main memory and secondary storage',
-        'I/O interface (interrupt and DMA mode)'
+        'Memory interfacing and hierarchy: performance, cache memory mapping (memory interfacing new in 2027)',
+        'I/O interface (interrupt and DMA)',
+        'Design of the control unit: hardwired and microprogrammed (new in 2027)'
       ]},
       { id: 'pds', name: 'Programming & Data Structures', weight: 10, topics: [
         'Programming in C',
@@ -95,15 +99,15 @@ GM.papers = {
         'File organization, indexing (B and B+ trees)',
         'Transactions and concurrency control'
       ]},
-      { id: 'cn', name: 'Computer Networks', weight: 9, topics: [
-        'Layering: OSI and TCP/IP protocol stacks',
-        'Packet, circuit and virtual-circuit switching',
-        'Data link layer: framing, error detection, MAC, Ethernet bridging',
-        'Routing: shortest path, flooding, distance vector, link state',
-        'Fragmentation, IPv4 addressing, CIDR; ARP, DHCP, ICMP; NAT',
-        'Transport layer: flow & congestion control, UDP, TCP, sockets',
-        'Application layer: DNS, SMTP, HTTP, FTP, Email'
-      ]}
+      { id: 'cn', name: 'Computer Networks', weight: 8, topics: [
+        'Principles of layering',
+        'Basics of switching (circuit, packet, virtual circuit) and performance metrics (performance metrics new in 2027)',
+        'Data link layer: error detection, medium access control, Ethernet',
+        'Routing: distance vector and link state',
+        'IPv4: fragmentation, CIDR notation, network address translation (NAT)',
+        'TCP: flow control, congestion control, socket API',
+        'DNS and HTTP'
+      ], note: 'No longer listed in the 2027 syllabus (lower priority now): OSI model details, framing, bridging, flooding, ARP/DHCP/ICMP, UDP, SMTP/FTP/email.' }
     ]
   },
   DA: {
@@ -168,6 +172,6 @@ GM.papers = {
 
 /* Official sources for previous-year papers (question papers + answer keys are published by the organising IIT). */
 GM.pyqSources = [
-  { label: 'GATE official website (current organising IIT)', url: 'https://gate2026.iitg.ac.in/' },
+  { label: 'GATE 2027 official website (IIT Madras)', url: 'https://gate2027.iitm.ac.in/' },
   { label: 'Previous papers & answer keys are listed on each year\'s GATE site under "Previous Year Question Papers"', url: '' }
 ];

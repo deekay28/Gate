@@ -218,3 +218,24 @@ table.simple th { color: var(--muted); font-weight: 600; font-size: .8rem; }
 .qalt .qtext { font-size: .95rem; color: var(--ink); white-space: normal; margin-top: 6px; }
 .options.compact { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .options.compact .opt { justify-content: center; padding: 10px 6px; }
+
+/* patterns & tricks */
+.years { display: flex; gap: 2px; margin: 2px 0 2px; }
+.years i { flex: 1; height: 10px; border-radius: 2px; background: #e8eaf3; }
+.years i.on { background: var(--saffron); }
+.years-lbl { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.trick p { margin: 6px 0; }
+.trick ul { padding-left: 20px; margin: 6px 0; }
+.trick li { margin: 5px 0; }
+.trick .ex { background: #f1f3ff; padding: 8px 12px; border-radius: 10px; margin: 8px 0; overflow-x: auto; }
+.trick .ex summary { cursor: pointer; color: var(--navy-2); font-weight: 600; margin-top: 4px; }
+.trick .trap { background: var(--bad-soft); padding: 8px 12px; border-radius: 10px; color: #7a1f1f; }
+.trickbox { border-left: 4px solid var(--review); background: #f5f0ff; padding: 10px 14px; border-radius: 0 12px 12px 0; margin: 10px 0; overflow-x: auto; }
+.trickbox.row { flex-wrap: wrap; gap: 8px; align-items: center; }
+code { font-family: var(--mono); font-size: .88em; background: #eef0f9; padding: 1px 5px; border-radius: 5px; }
+.pattern .name { line-height: 1.3; }
+
+/* GATE 2027 predicted-paper card */
+.card.predicted { border-left: 4px solid var(--saffron, #f5a524); }
+.card.predicted h3 { display: flex; align-items: center; gap: 8px; }
+.card.predicted h3 svg { width: 20px; height: 20px; flex: none; fill: var(--saffron, #f5a524); }

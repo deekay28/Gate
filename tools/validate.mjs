@@ -25,6 +25,20 @@ for (const q of GM.questions) {
   if (q.answerAlt && (!Array.isArray(q.answerAlt) || q.answerAlt.some((a) => q.type === 'NAT' ? !(Array.isArray(a) && a.length === 2) : q.type === 'MSQ' ? !Array.isArray(a) : !L.includes(a)))) e('bad answerAlt');
 }
 for (const c of GM.flashcards || []) { if (!subjects[c.subject]) errs.push(`card ${c.id}: unknown subject`); if (ids.has(c.id)) errs.push(`dup id ${c.id}`); ids.add(c.id); }
+// patterns & tricks: every previous-year question must fall into a pattern, and every pattern needs a trick
+if (GM.patterns) {
+  const pids = new Set(GM.patterns.map((p) => p.id));
+  if (pids.size !== GM.patterns.length) errs.push('duplicate pattern id');
+  for (const p of GM.patterns) {
+    if (!subjects[p.subject]) errs.push(`pattern ${p.id}: unknown subject`);
+    try { new RegExp(p.re, 'i'); } catch { errs.push(`pattern ${p.id}: bad regex`); }
+    const t = GM.tricks?.[p.id];
+    if (!t || !t.spot || !t.trick?.length || !t.ex?.q || !t.ex?.a || !t.trap) errs.push(`pattern ${p.id}: missing or incomplete trick`);
+  }
+  for (const id of Object.keys(GM.tricks || {})) if (!pids.has(id)) errs.push(`trick ${id}: no such pattern`);
+  const untagged = GM.questions.filter((q) => q.source === 'pyq' && !GM.patternOf(q));
+  if (untagged.length) errs.push(`${untagged.length} previous-year questions match no pattern, e.g. ${untagged.slice(0, 3).map((q) => q.id + ' (' + q.topic + ')').join(', ')}`);
+}
 const count = {};
 for (const q of GM.questions) for (const p of q.papers) { count[p] ||= { total: 0, pyq: 0 }; count[p].total++; if (q.source === 'pyq') count[p].pyq++; }
 console.log('Questions per paper:', JSON.stringify(count), '| flashcards:', (GM.flashcards || []).length);

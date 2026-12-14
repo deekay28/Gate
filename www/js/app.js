@@ -49,7 +49,9 @@
     cards: '<svg viewBox="0 0 24 24"><path d="M8 8h12v12H8zM4 16V4h12"/></svg>',
     clock: '<svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>',
     chart: '<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
-    archive: '<svg viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v11h14V9M10 13h4"/></svg>'
+    archive: '<svg viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v11h14V9M10 13h4"/></svg>',
+    bolt: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+    star: '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>'
   }[name] || '');
 
   /* ================= data access ================= */
@@ -88,7 +90,7 @@
     const name = parts[0] || 'home';
     (routes[name] || routes.home)(parts.slice(1), params);
     document.body.classList.toggle('in-test', name === 'test' && !!S.activeTest);
-    const tab = { home: 'home', practice: 'practice', q: 'practice', tests: 'tests', test: 'tests', result: 'tests', pyq: 'tests', syllabus: 'syllabus', cards: 'cards', timer: 'timer', progress: 'home' }[name] || 'home';
+    const tab = { home: 'home', practice: 'practice', q: 'practice', tests: 'tests', test: 'tests', result: 'tests', pyq: 'tests', syllabus: 'syllabus', cards: 'cards', timer: 'home', progress: 'home', patterns: 'patterns' }[name] || 'home';
     $$('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab));
     $$('.paper-switch button').forEach((b) => b.classList.toggle('on', b.dataset.paper === S.paper));
     math();
@@ -123,6 +125,8 @@
       </div>
       <div class="features">
         ${feature('#/tests', 'test', 'Need exam practice?', 'Take timed GATE-pattern mock tests', lastTest ? `Last: ${lastTest.score.toFixed(2)}/${lastTest.max}` : '')}
+        ${feature('#/tests', 'star', 'What could GATE 2027 ask?', 'Full predicted paper in IIT Madras style', 'New')}
+        ${feature('#/patterns', 'bolt', 'Which questions keep repeating?', 'Patterns & shortcut tricks from every past paper')}
         ${feature('#/pyq', 'archive', 'Want past papers?', 'Previous-year questions by year')}
         ${feature('#/syllabus', 'list', 'Lost in the syllabus?', 'Track every topic, with weightage')}
         ${feature('#/cards', 'cards', 'Forgetting formulas?', 'Quiz yourself with flashcards')}
@@ -140,10 +144,11 @@
   /* ================= PRACTICE LIST ================= */
   let practiceList = [];
   routes.practice = (_, p) => {
-    const f = { subject: p.subject || '', type: p.type || '', source: p.source || '', status: p.status || '', topic: p.topic || '', paperset: p.paperset || '' };
+    const f = { subject: p.subject || '', type: p.type || '', source: p.source || '', status: p.status || '', topic: p.topic || '', paperset: p.paperset || '', pattern: p.pattern || '' };
     let qs = allQ();
     if (f.subject) qs = qs.filter((q) => q.subject === f.subject);
     if (f.topic) qs = qs.filter((q) => q.topic === f.topic);
+    if (f.pattern) qs = qs.filter((q) => GM.patternOf(q) === f.pattern);
     if (f.type) qs = qs.filter((q) => q.type === f.type);
     if (f.paperset) qs = qs.filter((q) => `${q.year}-${q.set || 1}` === f.paperset).sort((a, b) => a.qno - b.qno);
     if (f.source) qs = qs.filter((q) => q.source === f.source);
@@ -156,6 +161,7 @@
     view.innerHTML = `
       <h2>Practice — GATE ${S.paper}</h2>
       <p class="muted small">Each question gives you Hint 1, then Hint 2, then the full solution. Try before you peek!</p>
+      ${f.pattern && patternById(f.pattern) ? `<div class="trickbox row"><span><b>Pattern:</b> ${esc(patternById(f.pattern).name)}</span><span class="spacer"></span><a class="btn sm" href="#/patterns?open=${f.pattern}">See the trick</a><a class="btn sm ghost" href="#/practice?${new URLSearchParams(Object.entries({ ...f, pattern: '' }).filter(([, v]) => v))}">Clear</a></div>` : ''}
       <div class="filters">
         ${sel('subject', [['', 'All subjects'], ...subjects().map((s) => [s.id, s.name])], f.subject)}
         ${topics.length ? sel('topic', [['', 'All topics'], ...topics.map((t) => [t, t])], f.topic) : ''}
@@ -174,7 +180,7 @@
           <span class="chip">${q.type}</span><span class="chip">${q.marks}m</span>${q.source === 'pyq' ? `<span class="chip saffron">${q.year}·S${q.set || 1}·${q.label ? q.label.replace(' Q.', ' Q') : 'Q' + q.qno}</span>` : ''}</a>`;
       }).join('') || '<div class="empty">No questions match these filters.</div>'}</div>`;
     $$('select[data-f]').forEach((s) => s.addEventListener('change', () => {
-      const n = { ...f, [s.dataset.f]: s.value }; if (s.dataset.f === 'subject') n.topic = '';
+      const n = { ...f, [s.dataset.f]: s.value }; if (s.dataset.f === 'subject') { n.topic = ''; n.pattern = ''; }
       location.hash = '#/practice?' + new URLSearchParams(Object.entries(n).filter(([, v]) => v)).toString();
     }));
   };
@@ -186,7 +192,9 @@
     if (!q) { view.innerHTML = '<div class="empty">Question not found.</div>'; return; }
     if (!practiceList.includes(id)) practiceList = allQ().map((x) => x.id);
     const idx = practiceList.indexOf(id);
-    const st = { resp: q.type === 'MSQ' ? [] : '', hint: 0, checked: false, showSol: false };
+    const st = { resp: q.type === 'MSQ' ? [] : '', hint: 0, checked: false, showSol: false, trick: false };
+    const pid = GM.patternOf ? GM.patternOf(q) : null;
+    const hasTrick = !!(pid && GM.tricks && GM.tricks[pid]);
     const render = () => {
       const ok = st.checked ? isCorrect(q, st.resp) : null;
       view.innerHTML = `
@@ -199,10 +207,12 @@
           ${answerInput(q, st.resp, st.checked)}
           ${q.hints.slice(0, st.hint).map((h, i) => `<div class="hintbox"><b>Hint ${i + 1}.</b> ${fmt(h)}</div>`).join('')}
           ${st.checked ? `<div class="verdict ${ok ? 'ok' : 'bad'}">${ok ? '✓ Correct!' : ok === null ? 'No answer given.' : '✗ Not quite.'} ${ok ? '' : `Correct answer: ${esc(answerText(q))}`}</div>` : ''}
+          ${st.trick ? `<div class="trickbox"><b>⚡ Trick — ${esc(patternById(pid).name)}</b>${trickHtml(pid, true)}<a class="small" href="#/patterns?open=${pid}">All past questions of this pattern ›</a></div>` : ''}
           ${st.showSol ? `<div class="solbox"><b>Solution.</b> ${fmt(q.sol)}</div>` : ''}
           <div class="qactions">
             ${!st.checked ? `<button class="btn primary" id="check">Check answer</button>` : ''}
             ${st.hint < q.hints.length && !st.showSol ? `<button class="btn accent" id="hint">${icon('bulb').replace('<svg', '<svg width="18" height="18" style="fill:none;stroke:currentColor;stroke-width:2"')} Hint ${st.hint + 1}</button>` : ''}
+            ${hasTrick && !st.trick ? `<button class="btn ghost" id="trick">⚡ Trick</button>` : ''}
             ${!st.showSol && (st.hint >= q.hints.length || st.checked) ? `<button class="btn" id="sol">Show solution</button>` : ''}
             ${st.checked ? `<button class="btn ghost" id="retry">Try again</button>` : ''}
           </div>
@@ -219,6 +229,7 @@
         render();
       });
       $('#hint')?.addEventListener('click', () => { st.hint++; render(); });
+      $('#trick')?.addEventListener('click', () => { st.trick = true; render(); });
       $('#sol')?.addEventListener('click', () => { st.showSol = true; st.hint = q.hints.length; render(); });
       $('#retry')?.addEventListener('click', () => { st.checked = false; st.showSol = false; st.resp = q.type === 'MSQ' ? [] : ''; render(); });
       $('#star').addEventListener('click', () => { toggleBookmark(q.id); render(); });
@@ -235,7 +246,7 @@
   const toggleBookmark = (id) => { const i = S.bookmarks.indexOf(id); i >= 0 ? S.bookmarks.splice(i, 1) : S.bookmarks.push(id); save(); };
   const questionMeta = (q) => `<div class="qmeta"><span class="chip navy">${esc(subjName(q.subject))}</span><span class="chip">${esc(q.topic)}</span>
     <span class="chip">${q.type}${q.type === 'MSQ' ? ' · one or more' : q.type === 'NAT' ? ' · type the value' : ''}</span><span class="chip">${q.marks} mark${q.marks > 1 ? 's' : ''}</span>
-    ${q.source === 'pyq' ? `<span class="chip saffron">GATE ${q.year}${q.set ? ' · set ' + q.set : ''}${q.label ? ' · ' + q.label : q.qno ? ' · Q' + q.qno : ''} · ${q.keySource === 'worked' ? 'worked-out answer (no official key)' : 'official key'}</span>` : '<span class="chip saffron">GATE-style practice</span>'}</div>`;
+    ${q.source === 'pyq' ? `<span class="chip saffron">GATE ${q.year}${q.set ? ' · set ' + q.set : ''}${q.label ? ' · ' + q.label : q.qno ? ' · Q' + q.qno : ''} · ${q.keySource === 'worked' ? 'worked-out answer (no official key)' : 'official key'}</span>` : q.mock === 'gate2027' ? `<span class="chip saffron">GATE 2027 predicted · Q${q.qno} (IIT Madras style, not official)</span>` : '<span class="chip saffron">GATE-style practice</span>'}</div>`;
 
   function answerInput(q, resp, locked, reveal = locked) {
     if (q.type === 'NAT') {
@@ -271,6 +282,9 @@
     view.innerHTML = `
       <h2>Mock tests — GATE ${S.paper}</h2>
       <p class="muted small">GATE rules: MCQ wrong answers cost 1/3 (1-mark) or 2/3 (2-mark); no negative marks for MSQ and NAT. The timer runs, and the test submits itself when time is up.</p>
+      <div class="card predicted"><h3>${icon('star')} GATE 2027 predicted paper (${S.paper})</h3>
+        <p class="small muted">65 new questions written for GATE 2027, which IIT Madras is organising. Same pattern as the real paper (GA 15 marks + ${S.paper === 'CS' ? 'Engineering Maths and CS 85 marks' : 'DA 85 marks'}; ${(() => { const t = {}; allQ().filter((q) => q.mock === 'gate2027').forEach((q) => { t[q.type] = (t[q.type] || 0) + 1; }); return Object.entries(t).map(([k, v]) => v + ' ' + k).join(', '); })()}), built on the patterns that repeat most and ${S.paper === 'CS' ? 'on topics new to the 2027 syllabus (control-unit design, memory interfacing, tabular minimisation)' : 'on the unchanged DA syllabus'}. 3 hours. These are not official questions.</p>
+        <button class="btn primary" data-start="predicted">Start predicted paper</button></div>
       <div class="grid two">
         <div class="card"><h3>Full-length mock</h3><p class="small muted">GA + subject questions in GATE proportion. Time is scaled to the number of questions (GATE gives 180 min for 65).</p>
           <button class="btn primary" data-start="full">Start full mock</button></div>
@@ -290,10 +304,10 @@
 
   function pickFull() {
     const qs = allQ();
-    const ga = shuffle(qs.filter((q) => q.subject === 'ga'));
+    const ga = shuffle(qs.filter((q) => q.subject === 'ga' && !q.mock));
     const ga1 = ga.filter((q) => q.marks === 1).slice(0, 5), ga2 = ga.filter((q) => q.marks === 2).slice(0, 5);
     const gaPick = [...ga1, ...ga2]; for (const q of ga) if (gaPick.length < 10 && !gaPick.includes(q)) gaPick.push(q);
-    const subj = shuffle(qs.filter((q) => q.subject !== 'ga')).slice(0, 55);
+    const subj = shuffle(qs.filter((q) => q.subject !== 'ga' && !q.mock)).slice(0, 55);
     return [...gaPick, ...subj];
   }
   function startTest(kind, subject, year, set) {
@@ -301,6 +315,7 @@
     if (kind === 'full') { qs = pickFull(); title = `Full mock (${S.paper})`; dur = Math.round((180 * 60 * qs.length) / 65); }
     else if (kind === 'quick') { qs = shuffle(allQ()).slice(0, 10); title = `Quick 10 (${S.paper})`; dur = 25 * 60; }
     else if (kind === 'subject') { qs = shuffle(allQ().filter((q) => q.subject === subject)).slice(0, 15); title = `${subjName(subject)} test`; dur = qs.length * 180; }
+    else if (kind === 'predicted') { qs = allQ().filter((q) => q.mock === 'gate2027').sort((a, b) => a.qno - b.qno); title = `GATE 2027 predicted paper (${S.paper})`; dur = 180 * 60; }
     else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${set > 1 || allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = 180 * 60; } // every GATE paper, whatever its length (60, 65 or 85 questions), ran for 3 hours
     if (!qs || !qs.length) { toast('No questions available for this test yet.'); return; }
     S.activeTest = { paper: S.paper, title, qids: qs.map((q) => q.id), dur, startedAt: Date.now(), resp: {}, marked: {}, seen: { 0: true }, cur: 0 };
@@ -426,6 +441,65 @@
     $$('[data-y]').forEach((b) => b.addEventListener('click', () => startTest('pyq', null, +b.dataset.y, +b.dataset.s)));
   };
 
+  /* ================= PATTERNS & TRICKS ================= */
+  const patternById = (id) => (GM.patterns || []).find((p) => p.id === id);
+  const fmtT = (t) => fmt(t).replace(/`([^`<]+)`/g, '<code>$1</code>');
+  function trickHtml(id, compact) {
+    const t = GM.tricks && GM.tricks[id];
+    if (!t) return '';
+    return `<div class="trick"><p><b>Spot it:</b> ${fmtT(t.spot)}</p>
+      <ul>${t.trick.map((b) => `<li>${fmtT(b)}</li>`).join('')}</ul>
+      ${compact ? '' : `<div class="ex"><b>Example.</b> ${fmtT(t.ex.q)}<details><summary>Show the answer</summary><div>${fmtT(t.ex.a)}</div></details></div>`}
+      <p class="trap"><b>Trap:</b> ${fmtT(t.trap)}</p></div>`;
+  }
+  function patternStats(code = S.paper) {
+    const qs = GM.questions.filter((q) => q.source === 'pyq' && q.papers.includes(code));
+    const years = [...new Set(qs.map((q) => q.year))].sort((a, b) => a - b);
+    const last = years.slice(-4);
+    const by = {};
+    for (const q of qs) { const id = GM.patternOf(q); if (id) (by[id] ||= []).push(q); }
+    const pats = (GM.patterns || []).filter((p) => !p.papers || p.papers.includes(code)).map((p) => {
+      const v = by[p.id] || [];
+      const ys = new Set(v.map((q) => q.year));
+      return { p, qs: v, ys, marks: v.reduce((a, q) => a + q.marks, 0), recent: last.filter((y) => ys.has(y)).length, lastYear: v.length ? Math.max(...ys) : 0 };
+    }).filter((x) => x.qs.length);
+    return { years, last, pats, total: qs.length };
+  }
+  routes.patterns = (_, prm) => {
+    const { years, last, pats, total } = patternStats();
+    const subject = prm.subject || '', sort = prm.sort || 'freq';
+    const list = pats.filter((x) => !subject || x.p.subject === subject)
+      .sort(sort === 'recent' ? (a, b) => b.recent - a.recent || b.qs.length - a.qs.length : sort === 'marks' ? (a, b) => b.marks - a.marks : (a, b) => b.qs.length - a.qs.length);
+    const practiceN = (id) => allQ().filter((q) => q.source !== 'pyq' && GM.patternOf(q) === id).length;
+    const hot = (x) => x.recent >= Math.min(3, last.length);
+    const sel = (name, opts, cur) => `<select data-p="${name}">${opts.map(([v, t]) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>`;
+    view.innerHTML = `
+      <h2>Patterns & tricks — GATE ${S.paper}</h2>
+      <p class="muted small">All ${total} previous-year questions (${years[0]}–${years[years.length - 1]}) are grouped into ${pats.length} recurring patterns. Each pattern has a shortcut trick, a worked example, the usual trap, and a button to practise every past question of that pattern. <b>🔥 Hot</b> = asked in at least ${Math.min(3, last.length)} of the last ${last.length} years.</p>
+      <div class="filters">
+        ${sel('subject', [['', 'All subjects'], ...subjects().filter((s) => pats.some((x) => x.p.subject === s.id)).map((s) => [s.id, s.name])], subject)}
+        ${sel('sort', [['freq', 'Most questions first'], ['marks', 'Most marks first'], ['recent', 'Most recent first']], sort)}
+      </div>
+      ${list.map((x) => {
+        const n = practiceN(x.p.id);
+        return `<details class="subject pattern" id="pt-${x.p.id}" ${prm.open === x.p.id ? 'open' : ''}>
+        <summary><span class="name">${esc(x.p.name)}<br><span class="small muted" style="font-weight:500">${esc(subjName(x.p.subject))} · ${x.ys.size} of ${years.length} years · ${x.marks} marks</span></span>
+          ${hot(x) ? '<span class="chip bad">🔥 Hot</span>' : ''}<span class="chip saffron">${x.qs.length} Qs</span></summary>
+        <div class="body">
+          <div class="years" aria-label="Years asked">${years.map((y) => `<i class="${x.ys.has(y) ? 'on' : ''}" title="${y}${x.ys.has(y) ? ': asked' : ''}"></i>`).join('')}</div>
+          <div class="years-lbl small muted"><span>${years[0]}</span><span>last asked ${x.lastYear}</span><span>${years[years.length - 1]}</span></div>
+          ${trickHtml(x.p.id)}
+          <div class="row" style="margin-top:10px"><a class="btn sm primary" href="#/practice?source=pyq&pattern=${x.p.id}">Practise ${x.qs.length} past questions</a>
+          ${n ? `<a class="btn sm" href="#/practice?source=practice&pattern=${x.p.id}">${n} GATE-style questions</a>` : ''}</div>
+        </div></details>`;
+      }).join('') || '<div class="empty">No patterns for this subject.</div>'}`;
+    $$('select[data-p]').forEach((s) => s.addEventListener('change', () => {
+      const n = { subject, sort, [s.dataset.p]: s.value };
+      location.hash = '#/patterns?' + new URLSearchParams(Object.entries(n).filter(([, v]) => v)).toString();
+    }));
+    if (prm.open) setTimeout(() => document.getElementById('pt-' + prm.open)?.scrollIntoView({ block: 'start' }), 50);
+  };
+
   /* ================= SYLLABUS ================= */
   function syllabusPct(code = S.paper) {
     let total = 0, done = 0;
@@ -443,6 +517,7 @@
         const pct = Math.round((done / s.topics.length) * 100);
         return `<details class="subject"><summary><span class="name">${esc(s.name)}</span><span class="chip saffron">~${s.weight} marks</span><span class="chip">${done}/${s.topics.length}</span></summary>
           <div class="body"><div class="progress" style="margin-bottom:8px"><i style="width:${pct}%"></i></div>
+          ${s.note ? `<p class="small muted" style="margin:0 0 8px">${esc(s.note)}</p>` : ''}
           ${s.topics.map((t, i) => { const k = `${S.paper}:${s.id}:${i}`; return `<label class="topic ${S.syl[k] ? 'done' : ''}"><input type="checkbox" data-k="${k}" ${S.syl[k] ? 'checked' : ''}><span>${esc(t)}</span></label>`; }).join('')}
           <div class="row" style="margin-top:10px">${subjQ(s.id) ? `<a class="btn sm primary" href="#/practice?subject=${s.id}">Practice ${subjQ(s.id)} questions</a>` : ''}
           ${cards().some((c) => c.subject === s.id) ? `<a class="btn sm" href="#/cards?subject=${s.id}">Flashcards</a>` : ''}</div></div></details>`;
