@@ -1,0 +1,413 @@
+## 1 | ga | Verbal Aptitude: sentence completion
+K: MCQ C 1
+H: The remarks were casual, so they revealed (gave away) something about him without his meaning to.
+S: To **betray** a quality is to reveal it unintentionally: "His rather casual remarks on politics **betrayed** his lack of seriousness about the subject."
+"Masked" and "suppressed" would mean the remarks hid it, which casual remarks do not do. "Belied" means "contradicted", which would say he was in fact serious → **(C)**.
+
+## 2 | ga | Verbal Aptitude: vocabulary
+K: MCQ B 1
+H: A circuitous route goes round about.
+S: Circuitous = roundabout, not direct. The closest meaning is **indirect** → **(B)**.
+
+## 3 | ga | Verbal Aptitude: sentence completion
+K: MCQ D 1
+H: What do we do to natural resources so they last for our children?
+S: To leave a better planet, we must save resources from waste: **conserve** them → **(D)**.
+
+## 4 | ga | Quantitative Aptitude: sets (inclusion-exclusion)
+K: MCQ D 1
+H: |H ∪ F| = |H| + |F| − |H ∩ F|.
+S: Players of at least one game $= 15 + 17 - 10 = 22$. Neither $= 25 - 22 = 3$ → **(D)**.
+
+## 5 | ga | Verbal Aptitude: analogy
+K: MCQ A_or_B 1
+H: An unemployed worker is a worker who is not being put to work. Which pair has the same relation?
+S: Unemployed describes a worker who is idle. In the same way, **fallow** describes **land** that is left unused → **(A)**.
+Some answer books give (B) unaware : sleeper (a sleeper is unaware, just as the unemployed are not working). Since there is no official key for 2010, both (A) and (B) are accepted here.
+
+## 6 | ga | Quantitative Aptitude: number bases
+K: MCQ C 2
+H: 137 + 276 = 435 is wrong in base 10 but right in some other base. Find it.
+S: Units: 7 + 6 = 13 is written as 5 with a carry, so the base b satisfies $13 = b + 5$, giving $b = 8$. Check the tens: 3 + 7 + 1 = 11 = 8 + 3 ✔. Hundreds: 1 + 2 + 1 = 4 ✔.
+In base 8: 731 + 672. Units: 1 + 2 = 3. Eights: 3 + 7 = 10 = 8 + 2, write 2, carry 1. 64s: 7 + 6 + 1 = 14 = 8 + 6, write 6, carry 1.
+Result **1623** → **(C)**.
+
+## 7 | ga | Logical Reasoning: ordering
+K: MCQ B 2
+H: Gita and Saira differ by 1 year, so with gaps between successive siblings at least 1 year, they must be born one after the other.
+S: Check the options:
+(A) HSIG: I is between S and G, so S and G are not neighbours — impossible.
+(C) IGSH: I > G and S > H, so I + S > G + H — breaks fact (i).
+(D) IHSG: I > H and S > G, so I + S > H + G — breaks fact (i).
+(B) SGHI: S and G are neighbours, G is not the oldest and S is not the youngest. With ages like S = 10, G = 9, H = 7, I = 5: H + G = 16 > I + S = 15 ✔.
+→ **(B)**.
+
+## 8 | ga | Verbal Aptitude: reading comprehension
+K: MCQ D 2
+H: What does the passage say "regretfully"?
+S: The passage regrets that some people in military establishments think chemical agents are useful tools. The best summary: **people in military establishments like to use chemical agents in war** → **(D)**.
+
+## 9 | ga | Quantitative Aptitude: work and time
+K: MCQ D 2
+H: Find each worker's daily rate (fraction of the wall per day) and add.
+S: Skilled: $\frac{1}{5 \times 20} = \frac{1}{100}$. Semi-skilled: $\frac{1}{8 \times 25} = \frac{1}{200}$. Unskilled: $\frac{1}{10 \times 30} = \frac{1}{300}$.
+Team: $\frac{2}{100} + \frac{6}{200} + \frac{5}{300} = \frac{12 + 18 + 10}{600} = \frac{40}{600} = \frac{1}{15}$.
+So **15 days** → **(D)**.
+
+## 10 | ga | Quantitative Aptitude: counting with repeated digits
+K: MCQ B 2
+H: The digits are 2, 2, 3, 3, 3, 4, 4, 4, 4. A number > 3000 must start with 3 or 4. Count the 3-digit tails, then remove the impossible ones.
+S: First digit 3: left are two 2s, two 3s, four 4s. Tails from {2, 3, 4}: $3^3 = 27$, minus 222 (only two 2s) and 333 (only two 3s left) = 25.
+First digit 4: left are two 2s, three 3s, three 4s. $27 - 1$ (222) = 26.
+Total $= 25 + 26 = 51$ → **(B)**.
+
+## 11 | dl | Graph Theory: degree sum of trees
+K: MCQ C 1
+H: $\sum_d i_d \times d$ is just the sum of all degrees.
+S: $ξ(G) = \sum_v \deg(v) = 2|E|$. For trees $|E| = |V| - 1$, so $ξ(S) = ξ(T)$ gives $2(|S| - 1) = 2(|T| - 1)$, i.e. $|S| = |T|$ → **(C)**.
+
+## 12 | em | Numerical Methods: Newton-Raphson
+K: MCQ D 1
+H: $x_1 = x_0 - f(x_0)/f'(x_0)$ with $f(x) = x^2 - 13$.
+S: $f(3.5) = 12.25 - 13 = -0.75$. $f'(3.5) = 7$.
+$x_1 = 3.5 + 0.75/7 = 3.5 + 0.107 = 3.607$ → **(D)**.
+
+## 13 | dl | Relations: counting reflexive relations
+K: MCQ A 1
+H: The diagonal pairs (a, a) are forced in. The other pairs are free.
+S: There are $5^2 = 25$ ordered pairs, 5 of them diagonal (must be in). The remaining 20 can be in or out: $2^{20}$ → **(A)**.
+
+## 14 | dl | Algebraic Structures: group
+K: MCQ A 1
+H: Check closure, identity and inverses for {1, ω, ω²} under multiplication.
+S: Closure: $ω \cdot ω = ω^2$, $ω \cdot ω^2 = ω^3 = 1$, $ω^2 \cdot ω^2 = ω^4 = ω$ ✔. Identity 1. Inverses: $ω^{-1} = ω^2$ ✔. Associative (complex multiplication).
+It is a **group**. It is not a ring or field, since there is no second operation (and 0 is missing) → **(A)**.
+
+## 15 | em | Calculus: standard limit
+K: MCQ B 1
+H: $\lim (1 + a/n)^n = e^a$.
+S: $\left(1 - \frac{1}{n}\right)^{2n} = \left[\left(1 - \frac{1}{n}\right)^{n}\right]^2 \to (e^{-1})^2 = e^{-2}$ → **(B)**.
+
+## 16 | dl | Boolean Algebra: minterm expansion
+K: MCQ A 1
+H: $f = PQ + Q\overline{R} + P\overline{R}$. List the minterms (PQR as a binary number) for each term.
+S: $PQ$: 110, 111 → $m_6, m_7$.
+$Q\overline{R}$: 010, 110 → $m_2, m_6$.
+$P\overline{R}$: 100, 110 → $m_4, m_6$.
+Union: $m_2 + m_4 + m_6 + m_7$ → **(A)**.
+
+## 17 | coa | Memory: DRAM refresh
+K: MCQ B 1
+H: All chips refresh in parallel. Each chip refreshes one row at a time.
+S: 4 MB from 1M × 1-bit chips = 32 chips, all refreshed in parallel.
+Each chip has 1K rows, and each row refresh takes 100 ns. Time $= 1024 \times 100 = 100 \times 2^{10}$ ns → **(B)**.
+
+## 18 | dl | Number Representation: 2's complement shift
+K: MCQ A 1
+H: Multiplying by 8 is a left shift by 3 bits (no overflow here).
+S: $(F87B)_{16}$ = 1111 1000 0111 1011. Shift left by 3: 1100 0011 1101 1000 = $(C3D8)_{16}$.
+Check: P = −(0785)₁₆ = −1925, and 8P = −15400 = −(3C28)₁₆, which is $(C3D8)_{16}$ in 2's complement ✔ → **(A)**.
+
+## 19 | dl | Multiplexers: deriving the function
+K: MCQ B 1
+H: $f = \overline{P}\,\overline{Q}I_0 + \overline{P}QI_1 + P\overline{Q}I_2 + PQI_3$ with $I = R, \overline{R}, \overline{R}, R$.
+S: $f = \overline{P}\,\overline{Q}R + \overline{P}Q\overline{R} + P\overline{Q}\,\overline{R} + PQR$.
+These are exactly the input combinations with an odd number of 1s, so $f = P ⊕ Q ⊕ R$ → **(B)**.
+
+## 20 | pds | Binary Trees: parity of subtree sizes
+K: MCQ A 1
+H: A node with one child: its subtree size = 1 + (the child's subtree size).
+S: Every subtree size is odd. If a node had exactly one child, its size would be 1 + odd = even — a contradiction. So **no** node has exactly one child: 0 → **(A)**.
+
+## 21 | pds | C Programming: pointers as parameters
+K: MCQ D 1
+H: `p = q` changes only the local copy of p.
+S: In `f`, `p` is made to point to j, then `*p = 2` sets **j** = 2. i is unchanged (0).
+The output is **0 2** → **(D)**.
+
+## 22 | algo | Asymptotic Comparison: crossover
+K: MCQ C 1
+H: B is better when $10 n \log_{10} n < 0.0001 n^2$, i.e. $n > 10^5 \log_{10} n$.
+S: Put $n = 10^k$: need $10^k > 10^5 \cdot k$.
+k = 5: $10^5 > 5 \times 10^5$? No. k = 6: $10^6 > 6 \times 10^5$? Yes.
+Smallest k = **6** → **(C)**.
+
+## 23 | cd | Compiler Data Structures: symbol table
+K: MCQ B 1
+H: Which structure records names with their types, scopes and addresses?
+S: The **symbol table** stores each identifier and its attributes (type, scope, storage) → **(B)**.
+
+## 24 | cd | Runtime Environments: heap
+K: MCQ C 1
+H: Which data outlives the call that created it?
+S: Recursion needs only a stack. Dynamic scoping and global variables do not need a heap. Data structures created at run time (malloc, new: linked lists, trees) must live on the **heap** → **(C)**.
+
+## 25 | cn | IP: TTL field
+K: MCQ D 1
+H: TTL drops by 1 at each router.
+S: When TTL reaches 0, the packet is discarded. This stops packets from circling forever in a **routing loop** → **(D)**.
+
+## 26 | cn | Application Layer: client-server
+K: MCQ D 1
+H: Ping uses ICMP directly.
+S: Chat, web browsing and email all have client and server programs. **Ping** sends ICMP echo requests that the network stack answers; no server application is involved → **(D)**.
+
+## 27 | toc | Decidability: closure of r.e. languages
+K: MCQ B 1
+H: $A - B = A ∩ \overline{B}$. The complement of a recursive language is recursive, but the complement of an r.e. (not recursive) language is **not** r.e.
+S: (A) $L2 - L1 = L2 ∩ \overline{L1}$: r.e. ∩ recursive — r.e. ✔.
+(B) $L1 - L3 = L1 ∩ \overline{L3}$: $\overline{L3}$ is not r.e., so this need not be r.e. — **not necessarily true**.
+(C), (D): r.e. languages are closed under ∩ and ∪ ✔.
+→ **(B)**.
+
+## 28 | db | B+ Trees: minimum keys
+K: MCQ B 1
+H: Max 5 keys means order (max children) 6. Non-root nodes are at least half full.
+S: Minimum children $= \lceil 6/2 \rceil = 3$, so the minimum number of keys $= 3 - 1 = 2$ → **(B)**.
+
+## 29 | db | SQL: correlated EXISTS
+K: MCQ C 1
+H: Keep the AC reservations whose passenger is older than 65.
+S: AC rows: pids 0, 1, 5, 3.
+pid 0: age 65 (not > 65) ✘. pid 1: 66 ✔. pid 5: no such passenger ✘. pid 3: 69 ✔.
+Result: **1, 3** → **(C)**.
+
+## 30 | db | Concurrency Control: deadlock freedom
+K: MCQ B 1
+H: Which protocol never makes a transaction wait for a lock?
+S: 2PL ensures conflict serializability but **can deadlock** (two transactions each wait for the other's lock).
+Timestamp ordering never waits — it aborts and restarts instead — so it is conflict-serializable and **deadlock-free**.
+II only → **(B)**.
+
+## 31 | ga | Software Engineering: cyclomatic complexity
+K: MCQ A 1
+H: $V(G) = E - N + 2$. Joining two graphs in sequence adds one edge and merges the end and start.
+S: For each module, $V = E - N + 2 = 10$. In sequence: $E = E_A + E_B + 1$ and $N = N_A + N_B$.
+$V = (E_A + E_B + 1) - (N_A + N_B) + 2 = (10 - 2) + (10 - 2) + 1 + 2 = 19$.
+(In general, $V_A + V_B - 1$.) → **(A)**.
+
+## 32 | ga | Software Engineering: life-cycle activities
+K: MCQ B 1
+H: Match each phase to its typical activity.
+S: Requirements capture → domain analysis (2). Design → structural and behavioural modelling (3). Implementation → module development and integration (1). Maintenance → performance tuning (4).
+P-2, Q-3, R-1, S-4 → **(B)**.
+
+## 33 | os | Synchronization: mutual exclusion and progress
+K: MCQ A 1
+H: P1 enters only when S1 ≠ S2. P2 enters only when S1 = S2. They cannot both be true.
+S: **Mutual exclusion:** at any moment exactly one of "S1 = S2" and "S1 ≠ S2" holds, so only one process can be past its while loop.
+**No progress:** they strictly alternate. If P1 leaves (S1 = S2) and does not want to enter again, and P2 then runs once (making S1 ≠ S2), P2 cannot enter again until P1 goes through its section.
+→ **(A)**.
+
+## 34 | os | Page Replacement: FIFO
+K: MCQ A 1
+H: After the first pass, the 4 frames hold the last 4 pages. Count hits on the way back.
+S: First pass: 100 distinct pages, so 100 faults. The frames now hold pages 97, 98, 99, 100.
+Reverse pass: 100, 99, 98, 97 are hits (4). The other 96 pages are faults.
+Total $= 100 + 96 = 196$ → **(A)**.
+
+## 35 | os | CPU Scheduling: true statements
+K: MCQ D 2
+H: Consider each policy: can a long job keep waiting forever?
+S: I. SRTF: short jobs keep arriving, so a long job can starve — true.
+II. Preemptive (priority) scheduling can starve low-priority jobs — true.
+III. Round robin gives every job a turn quickly, so its response time is better than FCFS — true.
+→ **(D)**.
+
+## 36 | em | Probability: total probability
+K: MCQ A 2
+H: Declared faulty = (faulty and tested correctly) or (not faulty and tested wrongly).
+S: $P = p \cdot q + (1 - p)(1 - q)$ → **(A)**.
+
+## 37 | em | Probability: divisors
+K: MCQ A 2
+H: Divisors of $10^{99} = 2^{99}5^{99}$ are $2^a5^b$ with $0 \le a, b \le 99$.
+S: Total divisors: $100 \times 100 = 10^4$.
+Multiples of $10^{96}$: need $a, b \ge 96$, which gives $4 \times 4 = 16$.
+$P = 16/10^4 = 1/625$ → **(A)**.
+
+## 38 | dl | Graph Theory: degree sequences
+K: MCQ D 2
+H: Use the Havel–Hakimi test: remove the largest degree d and subtract 1 from the next d degrees.
+S: I. 7,6,5,4,4,3,2,1 → 5,4,3,3,2,1,0 → 3,2,2,1,0,0 → 1,1,0,0,0 → 0,0,0,0 ✔ graphic.
+II. 6,6,6,6,3,3,2,2 → 5,5,5,2,2,1,2 → sorted 5,5,5,2,2,2,1 → 4,4,1,1,1,1 → 3,0,0,0,1 → 3,1,0,0,0 → needs 3 positives after it ✘ **not graphic**.
+III. 7,6,6,4,4,3,2,2 → 5,5,3,3,2,1,1 → 4,2,2,1,0,1 → 4,2,2,1,1,0 → 1,1,0,0,0 ✔ graphic.
+IV. 8 vertices, so a degree of 8 is impossible in a simple graph ✘.
+II and IV → **(D)**.
+
+## 39 | em | Linear Algebra: eigenvalues from trace and determinant
+K: MCQ D 2
+H: Sum of eigenvalues = trace. Product = determinant.
+S: $2 + y = 4 + 8 = 12$, so $y = 10$.
+$2y - 3x = 32$, so $20 - 3x = 32$ and $x = -4$ → **(D)**.
+
+## 40 | dl | Predicate Logic: translation
+K: MCQ B 2
+H: Read it as: for every x, there is a y and a time t such that x **cannot** fool y at t.
+S: $∀x∃y∃t\,¬F(x, y, t)$: every person fails to fool somebody at some time. Equivalently: **no one can fool everyone all the time** ($¬∃x∀y∀t\,F$) → **(B)**.
+
+## 41 | dl | Logic Circuits: NOR network
+K: MCQ A 2
+H: All gates are NOR. A NOR of two NORs is the AND of the two ORs.
+S: Top middle gate: $\overline{\overline{P+Q} + \overline{Q+R}} = (P+Q)(Q+R) = Q + PR$.
+Bottom middle gate: $(P+R)(Q+R) = R + PQ$.
+Output: $f = \overline{(Q + PR) + (R + PQ)} = \overline{Q + R}$ (since PR is covered by R and PQ by Q) → **(A)**.
+
+## 42 | dl | Sequential Circuits: ripple counter
+K: MCQ A 2
+H: Both T inputs are 1. The second flip-flop is clocked by $Q_0$ and toggles on its rising edge.
+S: $Q_1Q_0$: 00 → $Q_0$ goes 0 → 1 (rising), so $Q_1$ toggles: **11** → $Q_0$ falls: **10** → $Q_0$ rises, $Q_1$ toggles: **01** → **00**.
+Sequence 11, 10, 01, 00 (a down counter) → **(A)**.
+
+## 43 | coa | Pipelining: multi-cycle stages with forwarding
+K: MCQ B 2
+H: Only one instruction can be in PO at a time. Track when each instruction's PO can start.
+S: $I_0$ MUL: IF 1, ID 2, OF 3, PO 4–6, WO 7.
+$I_1$ DIV: IF 2, ID 3, OF 4, waits for PO, PO 7–12, WO 13.
+$I_2$ ADD needs R5 from DIV (forwarded after PO): PO 13, WO 14.
+$I_3$ SUB needs R2 from ADD: PO 14, WO 15.
+Total **15** cycles → **(B)**.
+
+## 44 | algo | Recurrences: maximum-weight subsequence
+K: MCQ B 2
+H: Either $a_0$ is left out (weight Y), or it is kept and everything after it is halved.
+S: If $a_0$ is not used, the best is Y. If $a_0$ is used, the rest of the chosen subsequence shifts one place to the right, so its weight is halved: $a_0 + Y/2$.
+$X = \max(Y,\ a_0 + Y/2)$ → **(B)**.
+
+## 45 | pds | Recursion: tracing
+K: MCQ C 2
+H: Even elements are added, odd elements subtract the rest of the result.
+S: f(12…) = 12 + f(7…). f(7…) = 7 − f(13…). f(13…) = 13 − f(4…). f(4…) = 4 + f(11…). f(11…) = 11 − f(6…). f(6…) = 6 + 0 = 6.
+Back up: 11 − 6 = 5. 4 + 5 = 9. 13 − 9 = 4. 7 − 4 = 3. 12 + 3 = **15** → **(C)**.
+
+## 46 | pds | Linked Lists: move last to front
+K: MCQ D 2
+H: After the loop, p is the last node and q the second-to-last.
+S: Make q the new end (`q->next = NULL`), link p before the old head (`p->next = head`), and make p the head (`head = p`) → **(D)**.
+
+## 47 | cd | Register Allocation: live variables
+K: MCQ B 2
+H: Find the point where the most values are live (needed later).
+S: After a, b, c are set: {a, b, c} live (3). After d = a + b: {c, d}. After e = c + d: {c, e}. After f = c + e: {c, e, f} (3) — c and e are needed for b = c + e. Then {b, f}, {e, f}, {d, f}.
+At most 3 values are live at once, so **3 registers** → **(B)**.
+
+## 48 | cd | Parsing: LL(1) and LR(1)
+K: MCQ C 2
+H: The three alternatives start with a, b and c: all different.
+S: FIRST sets {a}, {b}, {c} are disjoint and there are no ε-productions, so the grammar is **LL(1)**. Every LL(1) grammar is also **LR(1)** → **(C)**.
+
+## 49 | toc | Regular Expressions: even number of 1s
+K: MCQ B 2
+H: Group the 1s in pairs, with any 0s around them.
+S: $0^*(10^*10^*)^*$: leading 0s, then blocks each with exactly two 1s (and any 0s). Every string with an even number of 1s fits, and nothing else.
+(A) $(0^*10^*1)^*$ misses strings ending with 0 after the last pair, such as "110". (C) and (D) cannot match some valid strings either → **(B)**.
+
+## 50 | toc | Context-Free Languages: counting conditions
+K: MCQ D 2
+H: Each language compares only two counts (i and j): a single stack can do that.
+S: $0^i1^j$ with $i \neq j$, $i = j$, $i = 2j + 1$ or $i \neq 2j$: a PDA pushes for each 0 (or 2 symbols per 1) and compares. All four are context-free → **(D)**.
+
+## 51 | toc | NFA: substrings of a string
+K: MCQ C 2
+H: Make the chain of states for w. Every state is a possible start and a possible end.
+S: Build states $q_0 … q_n$ with $q_{i-1} \xrightarrow{w_i} q_i$. Make every state initial (or add ε from the start) and every state accepting. That accepts exactly the substrings, with **n + 1** states. Fewer cannot work, since w itself needs n transitions in a row → **(C)**.
+
+## 52 | db | Serializability: precedence graph
+K: MCQ A 2
+H: Add an edge Ti → Tj for each conflicting pair where Ti's operation comes first.
+S: T1 R(X) … T3 W(X): T1 → T3. T3 R(Y) … T2 W(Y): T3 → T2. T1 W(X) … T2 R(X): T1 → T2. T3 W(X) … T2 R(X): T3 → T2.
+No cycle. The topological order is **T1 → T3 → T2** → **(A)**.
+
+## 53 | db | Joins: maximum size
+K: MCQ A 2
+H: The join is on B, and in R, B → A → C, so B is a key of R.
+S: Each S tuple matches at most one R tuple (B is a key of R). So $|R ⋈ S| \le |S| = 100$ → **(A)**.
+
+## 54 | ga | Software Testing: statement coverage
+K: MCQ D 2
+H: S1 needs a = b. S2 needs a ≠ b and c = d (then S4 runs). S3 needs a ≠ b and c ≠ d.
+S: T1 (all equal) → S1. T2 (all distinct) → S3. T4 (a ≠ b, c = d) → S2 and S4.
+T1, T2, T4 cover S1–S4 → **(D)**.
+
+## 55 | os | Semaphores: counting executions
+K: MCQ A 2
+H: P1 and P2 each signal S0 once. S0 is binary: two signals before P0 waits count as one.
+S: P0 prints once (S0 = 1 at the start). Then P1 and P2 each do release(S0).
+If P0 waits between the two releases, it prints twice more (3 in all). If both releases happen first, the binary semaphore stays at 1 and P0 prints only once more (2 in all).
+So P0 prints **at least twice** → **(A)**.
+
+## 56 | os | Deadlock: cyclic resource requests
+K: MCQ B 2
+H: Even i takes $R_i$ then $R_{i+2}$. Odd j takes $R_{n-j}$ then $R_{n-j-2}$. A cycle needs the same pair taken in opposite orders.
+S: Deadlock if $n - j - 2 = i$, i.e. $i + j = n - 2$ with i even, j odd, both $< k$.
+(A) n = 40: i + j = 38 is even, but even + odd is odd ✘. (C) n = 20: 18, same problem ✘.
+(D) n = 41: i + j = 39, but $i, j \le 18$ gives at most 35 ✘.
+(B) n = 21: i + j = 19, for example i = 8, j = 11 (both < 12) ✔.
+→ **(B)**.
+
+## 57 | cn | Subnetting: same network
+K: MCQ D 2
+H: Compare the last octets 113 = 0111 0001 and 91 = 0101 1011 under each mask.
+S: /24 and /25 (mask 128): both have first bit 0 — same network.
+/26 (192): both start with 01 — same.
+/27 (224): 011 vs 010 — **different networks**.
+So 255.255.255.224 must not be used → **(D)**.
+
+## 58 | coa | Cache Hierarchy: L2 to L1 transfer
+K: MCQ C 2
+H: An L1 block is 4 words and the bus is 4 words wide: one transfer.
+S: Read from L2 (20 ns) and write into L1 (2 ns): $20 + 2 = 22$ ns → **(C)**.
+
+## 59 | coa | Cache Hierarchy: memory to L2 to L1
+K: MCQ C 2
+H: An L2 block is 16 words, moved 4 words at a time.
+S: Memory → L2: 4 transfers, each $200 + 20 = 220$ ns, so 880 ns.
+Then L2 → L1: 22 ns (previous question).
+Total $= 880 + 22 = 902$ ns → **(C)**.
+
+## 60 | algo | Minimum Spanning Tree: with a leaf constraint
+K: MCQ D 2
+H: Build an MST on vertices 1–4, then attach vertex 0 with its cheapest edge.
+S: Edges among 1–4: (3,4) 2, (2,4) 3, (1,3) 4, (2,3) 7, (1,4) 9, (1,2) 12.
+MST on {1, 2, 3, 4}: 2 + 3 + 4 = 9. Attach 0 by its cheapest edge (0–1 or 0–3, weight 1).
+Total **10** → **(D)**.
+
+## 61 | algo | Shortest Paths: at most 3 edges
+K: MCQ B 2
+H: List the paths from 1 to 2 with 1, 2 or 3 edges.
+S: Direct: 12. Two edges: 1–0–2 = 9, 1–3–2 = 11, 1–4–2 = 12.
+Three edges: 1–0–4–2 = 1 + 4 + 3 = **8**, 1–3–4–2 = 9, 1–0–3–2 = 9, …
+(1–0–3–4–2 = 7 uses 4 edges, so it is not allowed.)
+Minimum **8** → **(B)**.
+
+## 62 | pds | Hashing: linear probing order
+K: MCQ C 2
+H: Home slots: 42→2, 23→3, 34→4, 52→2, 46→6, 33→3. Replay each order.
+S: (C) 46 → 6. 34 → 4. 42 → 2. 23 → 3. 52 → 2, 3, 4 taken → 5. 33 → 3, 4, 5, 6 taken → 7. That gives the table exactly ✔.
+(A) 46, 42, 34, then 52 → slot 3 (23 is not in yet) ✘.
+(B) 34, 42, 23, 52 → 5, then 33 → 6 and 46 → 7 ✘.
+(D) 42, 46, then 33 → slot 3 ✘.
+→ **(C)**.
+
+## 63 | pds | Hashing: counting insertion orders
+K: MCQ C 2
+H: 52 lands at 5 only if 42, 23 and 34 are already in. 33 lands at 7 only if slots 3–6 are full. 46 must take 6 before 33 could.
+S: 42, 23, 34 come first in any order: 3! = 6 ways. Then 52, and 33 comes last.
+46 only needs to come before 33: it can go in any of the 5 gaps before 33.
+Total $= 6 \times 5 = 30$ → **(C)**.
+
+## 64 | cn | Distance Vector Routing: unused links
+K: MCQ C 2
+H: A link is unused if, for its own endpoints, another path is cheaper.
+S: R1–R2 (6): R1–R3–R2 = 3 + 2 = 5 < 6 → unused.
+R4–R6 (8): R4–R5–R6 = 1 + 4 = 5 < 8 → unused.
+R2–R4 (7): the alternative R2–R3–R5–R4 = 12 → used. R3–R5 (9): the alternative R3–R2–R4–R5 = 10 → used. The rest are on shortest paths.
+**2** links unused → **(C)**.
+
+## 65 | cn | Distance Vector Routing: after changing weights
+K: MCQ B 2
+H: Set R1–R2 = 2 and R4–R6 = 2, then check every link again.
+S: R1–R2 (2) is now the best R1→R2 path, and R1–R3 (3) still beats R1–R2–R3 (4).
+R4–R6 (2): now R5→R6 via R4 costs 1 + 2 = 3 < 4, so **R5–R6 becomes unused**.
+R2–R4 (7) and R3–R5 (9) remain the cheapest for their own endpoints (alternatives 12 and 10).
+**1** link unused → **(B)**.
