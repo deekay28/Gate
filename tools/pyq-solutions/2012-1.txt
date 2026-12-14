@@ -1,0 +1,290 @@
+## 1 | ga | Quantitative Aptitude: maximising profit
+H: Profit = revenue − cost = $50q - 5q^2$.
+S: $\frac{d}{dq}(50q - 5q^2) = 50 - 10q = 0 \Rightarrow q$ = **5** → **(A)**.
+
+## 2 | ga | Verbal Aptitude: sentence completion
+H: "Despite …" introduces something that worked against success.
+S: "Despite several **setbacks**, the mission succeeded" → **(B)**.
+
+## 3 | ga | Verbal Aptitude: synonyms
+H: To mitigate a risk is to reduce it.
+S: Mitigate ≈ **diminish** → **(A)**.
+
+## 4 | ga | Verbal Aptitude: grammar
+H: "less" goes with uncountable nouns, but "very less" is never correct English.
+S: "expenditure … is very less" is incorrect; it should be "very low" → **(D)**.
+
+## 5 | ga | Verbal Aptitude: relative pronouns
+H: The relative pronoun refers to the dog.
+S: Both "that" and "which" can refer to an animal, so the question had no single answer. GATE gave **marks to all**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: Does the advertisement exclude any group?
+S: It invites "persons" without restricting gender, so it is **not gender-discriminatory** → **(D)**.
+
+## 7 | ga | Quantitative Aptitude: maxima
+H: $y = 2x - 0.1x^2$; set $y' = 0$.
+S: $2 - 0.2x = 0 \Rightarrow x = 10$, so $y = 20 - 10$ = **10 m** → **(B)**.
+
+## 8 | ga | Quantitative Aptitude: Bayes' theorem
+H: $P(Y\mid R) = \dfrac{P(Y)P(R\mid Y)}{P(R)}$.
+S: $P(R) = 0.6(0.96) + 0.4(0.72) = 0.576 + 0.288 = 0.864$.
+$P(Y\mid R) = 0.288/0.864 \approx$ **0.334** → **(B)**.
+
+## 9 | ga | Quantitative Aptitude: statistics
+H: A shift changes the mean but not the spread; scaling changes both.
+S: P ✔ (the mean shifts by 7). Q ✘ (the SD is unchanged). R ✔ (the mean doubles). S ✘ (the SD doubles) → **(C)**.
+
+## 10 | ga | Analytical Aptitude: letter series
+H: The first letters go A, C, F, J (gaps +2, +3, +4); the second letters go D, G, K, P (+3, +4, +5).
+S: Next: J + 5 = O, P + 6 = V → **OV** → **(A)**.
+
+## 11 | dl | Propositional Logic: valid inference
+H: $(p\to q), \neg q \vdash \neg p$ is modus tollens (valid).
+H: $(p\to q), \neg p \vdash q$ is "denying the antecedent" (invalid).
+S: With p = it rains and r = the match is played, the rule is $p \to \neg r$.
+I₁: r, so ¬p — valid by modus tollens ✔. I₂: ¬p, so r — invalid; the match could be off for another reason ✘ → **(B)**.
+
+## 12 | db | Normal Forms: BCNF vs 3NF
+H: BCNF is stricter than 3NF.
+S: Every BCNF relation is in 3NF, but not every 3NF relation is in BCNF. (B) describes 2NF, and (D) is false → **(C)**.
+
+## 13 | pds | C Programming: switch fall-through
+H: There is no `break` after any case.
+S: The input matches 'A', and execution falls through every case below it: "Choice A", "Choice B", " No Choice" → **(C)**.
+
+## 14 | toc | Complexity Classes: P vs NP-complete
+H: If any NP-complete problem were in P, then P = NP.
+S: Assuming P ≠ NP, no NP-complete problem is in P: NP-complete ∩ P = ∅ → **(B)**.
+
+## 15 | pds | BST: search time
+H: A balanced BST with N nodes has height $\Theta(\log N)$.
+S: $\log(n2^n) = \log n + n = \Theta(n)$, so the intended answer is $\Theta(n)$. GATE awarded **marks to all** for this question in the official key.
+
+## 16 | dl | Boolean Functions: from a truth table
+H: Compare the f column with the X column.
+S: f = 0, 0, 1, 1 — exactly X → **(A)**.
+
+## 17 | coa | Floating Point: representing 0.5
+H: $0.5 = 1.0_2 \times 2^{-1}$.
+S: The hidden 1 means the fraction bits are all 0, and the (unbiased) exponent is −1 → **(B)**.
+
+## 18 | os | Processes: fork
+H: Each fork doubles the number of processes.
+S: After 3 forks there are $2^3 = 8$ processes, of which **7** are children → **(C)**.
+
+## 19 | em | Calculus: local minima on a closed interval
+H: Check interior critical points and both endpoints.
+S: On $[\pi/4, 7\pi/4]$, sin rises from $\pi/4$ to its peak at $\pi/2$, falls to −1 at $3\pi/2$, then rises to $7\pi/4$.
+Local minima: the endpoint $\pi/4$ (f increases just to its right) and $3\pi/2$ → **(D)**.
+
+## 20 | cn | Protocol Stack: PDU names
+H: Transport → segment, network → datagram, link → frame.
+S: At the application layer the PDU is a **message** → **(C)**.
+
+## 21 | em | Linear Algebra: matrix powers
+H: Compute $A^2$ first.
+S: $A = \begin{bmatrix}1&1\\1&-1\end{bmatrix}$ gives $A^2 = 2I$. So $A^{19} = (A^2)^9A = 512A$.
+The eigenvalues of A are $\pm\sqrt2$, so those of $A^{19}$ are $\pm512\sqrt2$ → **(D)**.
+
+## 22 | toc | NFA: complement over a unary alphabet
+H: Trace the NFA: it must read at least one 'a' to reach the accepting state, and ε-moves allow repeats.
+S: It accepts $a^+$. Over Σ = {a}, the complement is $a^* - a^+ = \{\epsilon\}$ → **(B)**.
+
+## 23 | dl | Predicate Logic: "some" statements
+H: "Some A are B" becomes ∃ with ∧, not →.
+S: $\exists x\,(\text{real}(x)\wedge\text{rational}(x))$ → **(C)**.
+
+## 24 | db | Relational Model: atomic values
+H: First normal form: every cell of a relational table holds one atomic value.
+S: ER attributes may be multivalued or composite, but a cell of a relational table can't hold several values → **(C)**.
+
+## 25 | db | SQL: GROUP BY and HAVING
+H: Read each claim against standard SQL and against the official key.
+S: The official key is **(C)** (Q and R), the view taught in many textbooks: HAVING goes with GROUP BY, and the grouped columns are listed in SELECT.
+(Note: standard SQL actually allows HAVING without GROUP BY, and grouping columns need not be selected. Expect such questions to be worded more carefully today.)
+
+## 26 | algo | Recurrences: Towers of Hanoi
+H: Move n−1 discs aside, move the largest disc, then move the n−1 discs back on top.
+S: $T(n) = 2T(n-1) + 1$ → **(D)**.
+
+## 27 | dl | Graph Theory: faces of planar graphs
+H: Euler: $v - e + f = 2$, and one of the faces is unbounded.
+S: $f = 15 - 10 + 2 = 7$, so there are **6** bounded faces → **(D)**.
+
+## 28 | algo | Asymptotic Analysis: worst vs average case
+H: The average case can never exceed the worst case.
+S: $A(n) \le W(n)$ always, so $A(n) = O(W(n))$. The other options can fail (e.g. quicksort, where A = o(W)) → **(C)**.
+
+## 29 | dl | ROM: implementing a multiplier
+H: Two 4-bit inputs give an 8-bit address; the 4×4 product needs 8 output bits.
+S: ROM size = $2^8 \times 8$ = 2048 bits = **2 Kbits** → **(D)**.
+
+## 30 | coa | Pipelining: register renaming
+H: WAR and WAW hazards come from reusing register names.
+S: Register renaming removes these false dependences, i.e. it handles certain kinds of hazards → **(C)**.
+
+## 31 | em | Probability: CDF of a discrete variable
+H: $F(x) = P(X \le x)$.
+S: $F(-1) = P(X = -1) = 0.5$ and $F(1) = 1$ → **(C)**.
+
+## 32 | cn | Transport Layer: email
+H: SMTP needs reliable delivery.
+S: SMTP runs over **TCP** (port 25) → **(C)**.
+
+## 33 | cn | IPv4: classful addressing
+H: A class C address starts with 110, and its network part is 24 bits.
+S: That leaves 24 − 3 = 21 free network bits: $2^{21}$ networks → **(C)**.
+
+## 34 | toc | Decidability: closure questions
+H: "Does a program ever produce output?" is a halting-type question.
+H: CFLs are not closed under complement, and deciding whether a CFL's complement is a CFL is undecidable.
+S: 1 ✘ undecidable. 2 ✘ undecidable. 3 ✔ regular languages are closed under complement (always "yes"). 4 ✔ recursive languages are closed under complement.
+3, 4 → **(D)**.
+
+## 35 | toc | Kleene Star: membership
+H: Parse each string greedily into ab, aa, baa from the left.
+S: 1) ab|aa|baa|ab|aa ✔. 2) aa|aa|baa|aa ✔. 4) baa|aa|baa ✔.
+3) baa|aa|ab|aa leaves "ab" preceded by a single 'a' that cannot be matched ✘.
+1, 2, 4 → **(C)**.
+
+## 36 | dl | Graph Theory: isomorphism
+H: Compare degree sequences and cycle lengths: the given graph has a 5-cycle and its high-degree vertex carries two pendant paths.
+S: Only graph (B) has the same degree sequence, cycle length and arrangement of pendant vertices around the cycle. The official key is **(B)**.
+
+## 37 | db | Concurrency: non-serial interleavings
+H: Each transaction reads both items and writes one that the other one read.
+S: In any interleaving, both reads of one transaction can't all come before the other's write (or vice versa) without creating a cycle: T1→T2 on P and T2→T1 on Q. So every non-serial schedule is not conflict serializable → **(B)**.
+
+## 38 | em | Numerical Methods: bisection
+H: f(1) = −5 < 0 and f(9) > 0; halve the interval each time.
+S: Midpoint 5: f = 471 > 0 → [1, 5]. Midpoint 3: f = 41 > 0 → [1, 3]. Midpoint 2: f = 16 − 8 − 4 − 4 = 0 → the root is found.
+**3** iterations → **(B)**.
+
+## 39 | algo | MST: squaring edge weights
+H: Squaring weights greater than 1 preserves their order, and Kruskal depends only on that order.
+S: So T′ = T. But $t' = \sum w_i^2 < (\sum w_i)^2 = t^2$ when there are several edges. This makes (B) correct; the question was ambiguous as printed, and GATE gave **marks to all**.
+
+## 40 | dl | K-Maps: don't cares
+H: The 1s are at (ab, cd) = (00,00), (10,00), (10,01), (00,10). Use the X cells to make groups bigger.
+S: $\bar b\bar d$ covers (00,00), (10,00), (00,10) and the X at (10,10). $\bar b\bar c$ covers (00,00), (10,00), (10,01) and the X at (00,01).
+$F = \bar b\bar d + \bar b\bar c$ → **(B)**.
+
+## 41 | os | CPU Scheduling: FCFS vs RR
+H: FCFS completes in arrival order. For RR (quantum 2), track the ready queue carefully.
+S: FCFS: P1, P2, P3.
+RR: P1 0–2 | P2 2–4 | P1 4–6 | P3 6–8 | P2 8–10 | P1 10–11 (done) | P3 11–13 (done) | P2 13–16 (done).
+RR completion order: P1, P3, P2 → **(C)**.
+
+## 42 | os | Synchronisation: fetch-and-add lock
+H: Spinning processes keep incrementing L, and then the loop body sets L = 1.
+S: When the holder releases the lock (L = 0), a spinning process that has just failed can still execute `L = 1`. Then L is non-zero although nobody holds the lock → **(B)**.
+
+## 43 | em | Probability: conditional rolls
+H: Only first rolls of 1, 2, 3 trigger a second roll; a 6 already wins; 4 and 5 lose.
+S: $P = \frac16\left[\frac26 + \frac36 + \frac46 + 0 + 0 + 1\right] = \frac16\cdot\frac{15}{6} = \frac{5}{12}$ → **(B)**.
+
+## 44 | cn | CIDR: splitting an address block
+H: Half of a /20 is a /21; a quarter is a /22. Blocks must be aligned.
+S: The /20 spans 128.0 – 143.255. Giving A the /21 at 136.0 (136–143) and B the /22 at 128.0 (128–131) uses aligned, non-overlapping blocks → **(A)**.
+
+## 45 | pds | Queues: circular array conditions
+H: One slot is kept empty so that "full" and "empty" look different.
+S: Empty: REAR == FRONT. Full: the next REAR position would hit FRONT, i.e. (REAR+1) mod n == FRONT → **(A)**.
+
+## 46 | cd | Runtime Environments: access links
+H: An access link points to the frame of the lexically enclosing procedure, not to the caller.
+S: A1 and A2 are nested in Main, so their links point to Main. A21 is nested in A2, so its link points to A2. The second A1 (called from A21) again links to Main.
+Only (D) shows this → **(D)**.
+
+## 47 | dl | Combinatorics: onto functions
+H: Count all functions, then remove the non-onto ones.
+S: There are $2^n$ functions, and 2 of them are constant (not onto): $2^n - 2$ → **(C)**.
+
+## 48 | dl | Graph Theory: counting cycles
+H: Choose 4 vertices, then count the distinct 4-cycles on them.
+S: $\binom64 \times \frac{(4-1)!}{2} = 15 \times 3 = 45$. 45 isn't among the options, so GATE gave **marks to all**.
+
+## 49 | algo | Sorting: merge sort on strings
+H: Comparing two strings of length n costs O(n).
+S: Merge sort makes $O(n\log n)$ comparisons, each $O(n)$: $O(n^2\log n)$ → **(B)**.
+
+## 50 | algo | Shortest Paths: Dijkstra tie-breaking
+H: Run Dijkstra from S; on a tie the earlier path is kept (updates only on strictly smaller distances).
+S: Distances: B 3, A 4, C 5, E 6, D 7. E (6) is finalised before D (7), so T first gets 6 + 4 = 10 via E. D later offers 7 + 3 = 10, which is not strictly smaller.
+The reported path is S–A–C–E–T → **(D)**.
+
+## 51 | os | File Systems: maximum file size
+H: Pointers per block = 128/8 = 16.
+S: Blocks addressable = 8 (direct) + 16 (single indirect) + 16² (double indirect) = 280.
+Maximum size = 280 × 128 B = 35840 B = **35 KB** → **(B)**.
+
+## 52 | os | Page Replacement: comparing policies
+H: Simulate all three with 3 frames on 1,2,3,2,4,1,3,2,4,1.
+S: FIFO: 6 faults. LRU: 9 faults (it evicts exactly the page needed next, again and again). OPTIMAL: 5 faults.
+OPTIMAL < FIFO < LRU → **(B)**.
+
+## 53 | db | Referential Integrity: projections
+H: Every B value in r₁ must appear as a C value in r₂ (B is a foreign key referencing C).
+S: So $\pi_B(r_1) \subseteq \pi_C(r_2)$, i.e. $\pi_B(r_1) - \pi_C(r_2) = \emptyset$ → **(A)**.
+
+## 54 | cn | Store-and-Forward: file transfer time
+H: Each 1000-bit packet takes 1 ms per link; each link adds 1 ms of propagation (100 km at 10⁸ m/s).
+S: With 3 links in a pipeline: (1000 + 3 − 1) × 1 ms + 3 × 1 ms = 1002 + 3 = **1005 ms** → **(A)**.
+
+## 55 | cn | TCP: AIMD congestion window
+H: Slow start doubles cwnd up to the threshold; after a timeout the threshold is halved and cwnd restarts.
+S: The question's data allows more than one reading of when the timeout happens, so GATE gave **marks to all**. Practise the method: slow start 2 → 4 → 8, then +1 per RTT; at the timeout, threshold = cwnd/2 and cwnd restarts at 2.
+
+## 56 | toc | DFA Construction: missing transitions
+H: Each state remembers the last two symbols read; q is the dead state (a third zero inside a window).
+H: For each missing arc ask: after appending this symbol, what are the last two symbols — and does the window of three now hold more than two zeros?
+S: - From 00, reading 0 makes "000" → q; reading 1 → 01.
+- From 01, reading 1 → 11.
+- From 10, reading 0 makes "100": allowed (two zeros) → 00.
+- From 11, reading 0 → 10.
+
+This matches table (D) → **(D)**.
+
+## 57 | pds | Recursion: tree height
+H: An empty tree has height −1 and a leaf has height 0.
+H: Every edge down to a child adds 1.
+S: If there is no left child: the height is 1 + height(right) (B1). Otherwise, with both children it is 1 + max(h1, h2) (B2) → **(A)**.
+
+## 58 | pds | C Programming: static variables
+H: Both `a`s are static: main's starts at 1 and prtFun's at 2. The global b = 0; prtFun's b is a fresh local each call.
+S: Call 1: b = 2, prtFun's a = 4 → prints "4 2". main: a = 2.
+Call 2: b = 2, prtFun's a = 6 → prints "6 2".
+main prints its a = 2 and the global b = 0 → "2 0". Output 4 2, 6 2, 2 0 → **(C)**.
+
+## 59 | pds | C Programming: auto vs register
+H: Now neither `a` is static, so prtFun starts fresh with a = 2 every call.
+S: Each call prints "4 2". main's a goes 1 → 2, and main prints "2 0".
+Output 4 2, 4 2, 2 0 → **(D)**.
+
+## 60 | db | Relational Algebra: union and theta-join
+H: Union removes duplicates: A ∪ B has 5 tuples (ids 12, 15, 99, 25, 98).
+S: Pair each with C. For C.Id = 10, the condition C.Id < 15 holds → all 5 qualify. For C.Id = 99, we need A.Id > 40 → ids 99 and 98 → 2.
+Total **7** tuples → **(A)**.
+
+## 61 | db | SQL: ALL with an empty subquery
+H: B contains no one named Arun.
+S: `> ALL (empty set)` is TRUE for every row, so all **3** tuples of A are returned → **(B)**.
+
+## 62 | cd | LL(1) Parsing: FIRST and FOLLOW
+H: S → aAbB | bAaB | ε, A → S, B → S. So FIRST(S) = {a, b, ε}, and A and B share it.
+H: A is followed by b or a; B appears at the end of S, so FOLLOW(B) = FOLLOW(S).
+S: FIRST(A) = FIRST(B) = {a, b, ε}. FOLLOW(A) = {a, b}. FOLLOW(B) = FOLLOW(S) = {a, b, ＄} → **(A)**.
+
+## 63 | cd | LL(1) Parsing: table entries
+H: E1 = M[S, a], E2 = M[S, b], E3 = M[B, ＄].
+S: On a: S → aAbB, and also S → ε because a ∈ FOLLOW(S). Likewise on b: S → bAaB and S → ε. On ＄, B → S.
+E1: {S → aAbB, S → ε}, E2: {S → bAaB, S → ε}, E3: B → S → **(C)**.
+
+## 64 | coa | Cache Mapping: tag bits
+H: Lines = 256 KB / 32 B = 8192; sets = 8192/4 = 2048.
+S: Offset 5 bits, set index 11 bits, so tag = 32 − 11 − 5 = **16** bits → **(C)**.
+
+## 65 | coa | Cache: tag directory size
+H: Each line stores tag + 2 valid + 1 modified + 1 replacement bits.
+S: (16 + 2 + 1 + 1) × 8192 = 20 × 8192 = 163840 bits = **160 Kbits** → **(A)**.

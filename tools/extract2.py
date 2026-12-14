@@ -22,7 +22,7 @@ os.makedirs(f'img/{key}', exist_ok=True); os.makedirs(f'pages/{key}', exist_ok=T
 if not os.listdir(f'pages/{key}'):
     subprocess.run(['pdftoppm', '-r', str(DPI), '-gray', '-png', '-f', str(p0), '-l', str(p1), pdf, f'pages/{key}/p'], check=True)
 pngs = sorted(os.listdir(f'pages/{key}'))
-STOP = r'carry (one|two) marks?|carry (one|two)|^Q\.? ?\d+ *[–-] *Q\.? ?\d+|^END OF|^GATE ?20\d\d|^General Aptitude|^(GA|CS)[- ]?\w? *\d+ */ *\d+$|^\d+ */ *\d+$|^Page \d+ of \d+|^(CS|GA)\s*$|Organi[sz]ing Institute|Linked Answer|Common Data|Statement for|^CS ?\(Set [A-Z]\)'
+STOP = r'carry (one|two) marks?|carry (one|two)|^Q\.? ?\d+ *[–-] *Q\.? ?\d+|^END OF|^GATE ?20\d\d|^General Aptitude|^(GA|CS)[- ]?\w? *\d+ */ *\d+$|^\d+ */ *\d+$|^Page \d+ of \d+|^(CS|GA)\s*$|Organi[sz]ing Institute|Linked Answer|Common Data|Statement for|^CS ?\(Set [A-Z]\)|COMPUTER SCIENCE & INFORMATION TECH|^20[01]\d\s*$|^CS-[A-D]\s*\d+\s*/\s*\d+'
 anchors = []; stops = {}
 for pi, (W, H, ws) in enumerate(pages):
     ls = lines_of(ws); st = []
@@ -52,6 +52,9 @@ numbered = []
 for r in runs:
     off = 0 if len(r) == 10 else 10 if r[0][0] == 1 else 0   # GA run 1-10; CS run 1-55 -> 11-65
     sec = 'GA' if len(r) == 10 else 'CS'
+    if os.environ.get('MAP') == 'cs55':
+        for (n, pi, y) in r: numbered.append((n + 10, pi, y, f'CS Q.{n}') if n <= 55 else (n - 55, pi, y, f'GA Q.{n}'))
+        continue
     for (n, pi, y) in r: numbered.append((n + off, pi, y, f'{sec} Q.{n}'))
 qs = []
 for i, (n, pi, y, label) in enumerate(numbered):
