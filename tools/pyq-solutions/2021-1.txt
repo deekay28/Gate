@@ -1,0 +1,319 @@
+## 1 | ga | Quantitative Aptitude: ratios
+H: With boys : girls = 7 : 3, the total is 7k + 3k = 10k.
+S: The total number of students must be a multiple of 10. Of the options only **50** works (35 boys, 15 girls) → **(C)**.
+
+## 2 | ga | Spatial Aptitude: convex polygons
+H: Look for a shape with an inward "dent", meaning an interior angle above 180°.
+S: In the dented shape, a segment joining two outer corners passes outside the polygon, so that polygon is **not convex** → **(A)**. The other shapes have every interior angle below 180°.
+
+## 3 | ga | Verbal Aptitude: grammar and ambiguity
+H: "Everybody" takes a singular verb. In (ii), who does "he" refer to?
+S: (i) "Everybody … **is** prepared" is grammatically correct. In (ii), "he" could mean Babu or Danish, so the sentence is **ambiguous** → **(C)**.
+
+## 4 | ga | Spatial Aptitude: paper folding and punching
+H: Unfold one step at a time. Each unfold mirrors the holes across that fold line.
+S: Undoing each fold reflects the punched holes across the fold line. After both unfolds you get the symmetric pattern in **(A)**.
+
+## 5 | ga | Verbal Aptitude: analogy
+H: Who performs a surgery? What does a writer produce?
+S: A **doctor** performs a surgery, just as a writer produces a **book** → **(C) Doctor, book**.
+
+## 6 | ga | Quantitative Aptitude: mensuration
+H: Rolling the 6 cm side into a circle gives circumference 6, so the radius is 3/π and the height is 1.
+H: A 6 × 1 sheet cuts into six 1 × 1 squares, which is exactly one closed unit cube.
+S: Cylinder: $2\pi r = 6 \Rightarrow r = \tfrac{3}{\pi}$ and $h = 1$, so $V = \pi r^2 h = \pi \cdot \tfrac{9}{\pi^2} = \tfrac{9}{\pi}$.
+Cube: the six 1 cm squares form a cube of side 1, so $V = 1$.
+Ratio $= \mathbf{9/\pi}$ → **(C)**.
+
+## 7 | ga | Quantitative Aptitude: profit and discount
+H: Use the ratio 3 : 4 to get Q's cost from P's cost, then apply Q's profit %.
+S: From the table, Q's cost works out to 7200 and its profit % gives selling price 9000. With marked price 10000, the discount is 1000, which is $\tfrac{1000}{10000} = \mathbf{10\%}$ of the marked price → **(C)**.
+
+## 8 | ga | Quantitative Aptitude: probability
+H: Use the complement: the chance that all five chocolates are different.
+S: P(all distinct) $= \dfrac{10 \cdot 9 \cdot 8 \cdot 7 \cdot 6}{10^5} = \dfrac{30240}{100000} = 0.3024$.
+P(at least two identical) $= 1 - 0.3024 = \mathbf{0.6976}$ → **(C)**.
+
+## 9 | ga | Analytical Aptitude: syllogism
+H: Both bacteria and pathogens sit inside "microorganisms", but nothing links them to each other.
+S: Neither conclusion follows on its own, but I ("some pathogens are bacteria") and II (read as "no pathogen is a bacterium") form a complementary pair, so one of them must hold. The official key accepts **(C) or (D)**.
+
+## 10 | ga | Verbal Aptitude: passage summary
+H: "Sidestep the core problems" means the measures don't deal with the root cause.
+S: The passage says AOM ignore the real causes (poverty and inequality), so they treat the problem **superficially** → **(D)**.
+
+## 11 | toc | Closure properties
+H: Context-free languages are closed under intersection with regular languages, concatenation and union, but not under complement.
+S: $L_1 \cap L_2$, $L_1 \cdot L_2$ and $L_1 \cup L_2$ are all context-free.
+$L_1 - L_2 = L_1 \cap \overline{L_2}$, and $\overline{L_2}$ need not be context-free (take $L_1 = \Sigma^∗$). So $L_1 - L_2$ is not necessarily context-free → **(C)**.
+
+## 12 | algo | Finding the minimum and maximum
+H: Process the elements in pairs: compare the two, then the smaller one with the min and the larger one with the max.
+S: Pairwise processing uses 3 comparisons per 2 elements, giving $\lceil 3n/2 \rceil - 2$ comparisons, and this is known to be optimal. So $t = \lceil 3n/2\rceil - 2$, which is the choice in **(C)**.
+
+## 13 | em | Asymptotic growth
+H: Compare $\log$ of each function.
+S: Here $f_1 = 10^n$, $f_2 = n^{\log n}$, $f_3 = n^{\sqrt n}$.
+Taking logs: $\log f_1 = n\log 10$, $\log f_2 = (\log n)^2$, $\log f_3 = \sqrt n \log n$.
+$(\log n)^2 < \sqrt n\log n < n$, so $f_2 < f_3 < f_1$ → **(D)**.
+
+## 14 | cd | Activation trees
+H: A procedure is called before its callees and returns after all of them.
+S: Calls are made in the order a node, then its children left to right, which is a **preorder** traversal. A procedure returns only after all its children return, which is a **postorder** traversal. Both are true → **(C)**.
+
+## 15 | cd | Parsing facts
+H: Can an SLR(1) table have two entries for the same string? What is the running time of CYK?
+S: S1: an SLR(1) parser is deterministic, so an SLR(1) grammar can't be ambiguous, yet some unambiguous grammars (for example, ones that are LR(1) but not SLR) are not SLR(1). True.
+S2: the CYK (or Earley) algorithm parses any CFG in $O(n^3)$. True → **(C)**.
+
+## 16 | dl | Number systems
+H: Convert from base 3 to decimal first.
+S: $210_3 = 2\cdot 9 + 1 \cdot 3 + 0 = 21 = 16 + 5 = \mathbf{15}_{16}$ → **(A)**.
+
+## 17 | em | Propositional logic
+H: Simplify $\lnot p \land (p \lor q)$ first.
+S: $\lnot p \land (p \lor q) = \lnot p \land q$.
+S1: $(\lnot p \land q) \to q$ is always true, so it is a tautology.
+S2: $q \to (\lnot p \land q)$ fails when $p = q = $ T. So it is not a tautology → **(B)**.
+
+## 18 | cn | ARP
+H: Does the requester know whose MAC it is asking for? Does the replier know who asked?
+S: An ARP **request** is broadcast (to FF:FF:FF:FF:FF:FF) because the target's MAC is unknown. The **reply** is unicast to the requester. S1 is false and S2 is true → **(C)**.
+
+## 19 | algo | Sorting a nearly sorted array
+H: The array is almost sorted, with only a few elements out of place.
+S: Insertion sort takes about $n$ comparisons plus one per inversion on an almost sorted array, which is far fewer than quicksort (which degrades on sorted input with a last-element pivot) or merge and selection sort → **(C) Insertion sort**.
+
+## 20 | algo | BST observation
+H: You need *any* element smaller than the maximum, not a specific one.
+S: Look at the root and one of its children (or any two elements). The smaller of the two is certainly not the maximum. That takes constant work: **Θ(1)** → **(D)**.
+
+## 21 | os | Paging
+H: Pages are fixed-size frames: think about external vs internal fragmentation and page tables.
+S: (A) Paging removes external fragmentation. Correct.
+(B) Bigger pages mean more internal fragmentation. False.
+(C) Page tables take up memory. Correct.
+(D) Multi-level paging is for large address spaces, not for different page sizes. False.
+Answer: **A, C**.
+
+## 22 | toc | Decidability
+H: Which of these problems are decidable for DFAs? For PDAs?
+S: DFA emptiness and universality are decidable. PDA (CFG) emptiness is decidable. PDA **universality** ($L(M) = \Sigma^∗$) is undecidable. So only (D) is not recursive → **(D)**.
+
+## 23 | db | Crash recovery
+H: Without checkpoints, recovery always starts from the beginning of the log.
+S: If the system crashes during recovery, it simply restarts recovery from the log. Undo and redo are idempotent, so it builds **the same undo and redo lists** again → **(A)**.
+
+## 24 | os | System calls
+H: Which of these functions can complete entirely in user space?
+S: `exit` must ask the kernel to end the process, and `sleep` must ask the kernel to block it, so both always make a system call. `malloc` can often be served from the existing heap, and `strlen` is pure user-space code. Answer: **A, C**.
+
+## 25 | os | Directory implementation
+H: Which operations must make sure a file name is not already used?
+S: Creating a file or renaming one requires checking that the new name doesn't already exist, so the whole list must be scanned. Deleting or opening an existing file can stop as soon as the name is found. Answer: **A, C**.
+
+## 26 | em | Planar graphs
+H: Use Euler's formula $V - E + F = 2$.
+S: $8 - E + 5 = 2 \Rightarrow E = \mathbf{11}$.
+
+## 27 | algo | Counting MSTs
+H: Take all the cheap 0.1 edges first (Kruskal) and see how many components remain.
+S: The seven 0.1 edges form no cycle and leave exactly two components. Any one 0.9 edge between them completes the MST, and three such edges join the two components. So there are **3** minimum spanning trees.
+
+## 28 | em | Exponential distribution
+H: For an exponential distribution with rate λ, $P(X > t) = e^{-\lambda t}$ and the mean is $1/\lambda$.
+S: $P(X > E[X]) = e^{-\lambda \cdot (1/\lambda)} = e^{-1} \approx \mathbf{0.37}$, whatever λ is.
+
+## 29 | em | Counting assignments
+H: Fix the two forced jobs, then count the ways to place the other 4 so the middle computer gets at least one.
+S: The toughest job goes to the fastest computer and the easiest to the slowest. The remaining 4 jobs can go anywhere: $3^4 = 81$ ways. Subtract the cases where the middle computer gets nothing: $2^4 = 16$.
+Ways $= 81 - 16 = \mathbf{65}$.
+
+## 30 | em | Limits
+H: The form is 0/0, so use L'Hôpital's rule or rationalise.
+S: $\lim_{x\to -3} \dfrac{\sqrt{2x+22} - 4}{x+3} = \dfrac{d}{dx}\sqrt{2x+22}\Big|_{x=-3} = \dfrac{2}{2\sqrt{16}} = \tfrac14 = \mathbf{0.25}$.
+
+## 31 | pds | Stacks and queues
+H: Stack: last in, first out. Queue: first in, first out.
+S: Stack: push 54, push 52, pop (52), push 55, push 62, pop gives $s = 62$.
+Queue: 21, 24 in; dequeue (21); 28, 32 in; dequeue gives $q = 24$.
+$s + q = \mathbf{86}$.
+
+## 32 | coa | Cache address split
+H: Tag = address bits − index bits − offset bits.
+S: Offset $= \log_2 64 = 6$ bits. Lines $= 32\text{K}/64 = 512$, so index $= 9$ bits.
+Tag $= 32 - 9 - 6 = \mathbf{17}$ bits.
+
+## 33 | db | Selectivity estimation
+H: Assume uniform, independent values. A has 15 possible values, of which 10 (11–20) satisfy A > 10.
+H: For OR, use $P(X \lor Y) = P(X) + P(Y) - P(X)P(Y)$.
+S: $P(A > 10) = \tfrac{10}{15} = \tfrac23$ and $P(B = 18) = \tfrac1{20}$.
+$P = \tfrac23 + \tfrac1{20} - \tfrac23\cdot\tfrac1{20} = \tfrac{40 + 3 - 2}{60} = \tfrac{41}{60}$.
+Estimate $= 1200 \cdot \tfrac{41}{60} = \mathbf{820}$. The official key accepts 819 to 820, and also 205.
+
+## 34 | coa | IEEE 754
+H: Value $= (-1)^S \times 1.F \times 2^{E - 127}$.
+S: $S = 1$, $E = 10000001_2 = 129$, so the exponent is $2$. Mantissa $1.1111_2 = 1.9375$.
+Value $= -1.9375 \times 4 = \mathbf{-7.75}$.
+
+## 35 | os | SJF scheduling
+H: Run the shortest job first to minimise the average waiting time.
+S: Order 10, 16, 20. Waiting times are 0, 10, 26.
+Average $= 36/3 = \mathbf{12}$ ms.
+
+## 36 | cd | Syntax-directed translation
+H: Look at the rule $E \to ID$: what type does it give every identifier?
+S: $E \to ID$ always sets the type to int, ignoring the declared type. So integer declarations and expressions type-check correctly, but boolean variables are wrongly treated as int → **(B)**.
+
+## 37 | db | Relational algebra
+H: The join keeps an employee if *some* employee is younger.
+S: The join $\text{age} > \text{age1}$ pairs each employee with every younger employee. An employee appears in the projection exactly when at least one other employee is younger, which means **their age is not the minimum** → **(C)**.
+
+## 38 | dl | Counters with T flip-flops
+H: A T flip-flop toggles when T = 1. Read off each T input from the circuit.
+S: From the circuit, $T_P = R$, $T_Q = P'$, $T_R = Q'$, all on the common clock.
+000: $T = (0, 1, 1)$ → 011.
+011: $T = (1, 1, 0)$ → 101.
+101: $T = (1, 0, 1)$ → 000.
+Next states: **011, 101, 000** → **(A)**.
+
+## 39 | cn | Hamming code
+H: Each check bit $c_i$ covers the positions whose binary index has bit $i$ set.
+S: Under even parity, $c_1$ covers positions 1, 3, 5, 7, 9, 11. Counting the 1s among the given data bits makes $x = 0$. In the same way, the group covered by $c_8$ (positions 8–12) makes $y = 0$ → **(A)**.
+
+## 40 | algo | Recurrences
+H: In the Akra–Bazzi / recursion-tree method, compare $\tfrac12 + \tfrac25$ with 1.
+S: The work per level shrinks by a factor of $\tfrac12 + \tfrac25 = 0.9 < 1$, a geometric series dominated by the root's $7n$. So $T(n) = \Theta(n)$ → **(C)**.
+
+## 41 | cd | LL(1) table
+H: Compute FIRST(S), FIRST(R) and FOLLOW(T).
+S: FIRST(Rf) $= \{c, f\}$, so $S \to Rf$ goes in cells (1) [S, c] and (2) [S, f].
+FOLLOW(T) $= $ FOLLOW(S) $\cup$ FIRST(R) $\cup$ {f} $= \{＄, c, f\}$, so $T \to \varepsilon$ goes in cells (3) [T, c] and (4) [T, ＄].
+This is option **(A)**.
+
+## 42 | db | Conflict serializability
+H: Draw the precedence graph for each schedule.
+S: S1 has conflicts T1 → T2 (on x) and T2 → T1 (on y), so it has a cycle and is not serializable.
+In S2 every conflict goes the same way, so it has no cycle and is serializable → **(B)**.
+
+## 43 | db | Lossless decomposition
+H: Repeatedly join pairs whose common attributes form a key of one side.
+S: The FDs are $PQ \to X$, $P \to YX$, $Q \to Y$, $Y \to ZW$.
+D1: (Y, Z, W) ⋈ (Q, Y) on Y (a key) gives QYZW. Join that with (P, Q, S, T) on Q (Q → Y → ZW). Then join (P, T, X) on PT (P → X). Lossless.
+D2: (T, X) shares no attribute with the rest, so joining it is a cross product. Lossy → **(A)**.
+
+## 44 | em | Group theory
+H: Lagrange: |H| divides 6, and any group of prime order is cyclic.
+S: $|H| \in \{2, 3\}$, both prime, so **H is always cyclic**. G may be $S_3$, which is not cyclic → **(B)**.
+
+## 45 | em | Covariance
+H: Cauchy–Schwarz: $\text{Cov}(X, Y)^2 \le \text{Var}(X)\,\text{Var}(Y)$.
+S: S1 claims the squared covariance can exceed $\text{Var}(X)\text{Var}(Y)$, which contradicts Cauchy–Schwarz. False.
+S2 puts absolute values inside the expectation, which only holds in special cases (for example X, Y with negative covariance break it). False → **(D)**.
+
+## 46 | algo | Graph squaring
+H: In $G_2$, vertices at distance 1 or 2 in G are adjacent.
+S: Every step in $G_2$ covers up to 2 steps of G, so a shortest path of length $d$ shrinks to $\lceil d/2 \rceil$. Hence $\text{diam}(G_2) = \lceil \text{diam}(G)/2 \rceil$, which matches **(A)**.
+
+## 47 | pds | C: short-circuit evaluation
+H: In `(j >= 0) && (i++)`, `i++` runs only when j ≥ 0, and it yields the *old* value of i.
+S: For j = −3, −2, −1 the condition fails and i is unchanged.
+j = 0: `i++` gives 0 (false), i = 1.
+j = 1: gives 1, count = 1, i = 2.
+j = 2: count = 3, i = 3.
+j = 3: count = 6, i = 4.
+Finally count $= 6 + 4 = 10$ → **(B)**.
+
+## 48 | toc | DFA design
+H: Track the longest suffix that matches a prefix of 011: states ε, 0, 01, 011.
+S: The needed transitions are: from 011 on 0 go to state "0", and on 1 go back to start. From 01 on 0 stay in "0". Only automaton **(D)** has all these transitions correct.
+
+## 49 | toc | Decidability with a step bound
+H: Running more than 2021 steps depends only on the first 2021 symbols of the input.
+S: Within 2021 steps M reads at most the first 2021 input symbols. So it is enough to simulate M for 2022 steps on every string of length ≤ 2021 (finitely many) and check. Both $L_1$ and $L_2$ are decidable → **(A)**.
+
+## 50 | algo | Rod cutting
+H: Fill a DP table: $R_n = \max_i (p[i] + R_{n-i})$.
+S: $R_1 = 1, R_2 = 5, R_3 = 8, R_4 = 10, R_5 = 13, R_6 = 17$.
+$R_7 = \max(18, 1 + 17, 5 + 13, 8 + 10, \ldots) = \mathbf{18}$.
+It is reached three ways: {7}, {1, 6} and {2, 2, 3}. The last of these has three pieces, so (D) is false. Answer: **A, C**.
+
+## 51 | algo | DFS and articulation points
+H: The root of a DFS tree is special: think about how many subtrees it has.
+S: (A) is false: the root can be an articulation point.
+(B) is true: the root is an articulation point **iff** it has ≥ 2 children, because there are no cross edges between its subtrees.
+(C) is false: removing a leaf leaves the rest of the DFS tree connected.
+(D) is false: a back edge can bypass u.
+Answer: **(B)**.
+
+## 52 | dl | Boolean algebra
+H: Find $\overline F$ with De Morgan, then simplify.
+S: $\overline F = \bar X\bar Y\bar Z + X\bar Y + Y\bar Z$.
+When Z = 0 every case is covered, so $\overline F = X\bar Y + \bar Z$.
+(B) is exactly this. (C) $= (X + \bar Z)(\bar Y + \bar Z) = X\bar Y + \bar Z$. (D) is the unsimplified form. (A) is not equivalent. Answer: **B, C, D**.
+
+## 53 | em | Relations
+H: Plug $a = b$ or $b = c$ into the circular property.
+S: Reflexive and circular: from $aRb$ and $bRb$ we get $bRa$, so R is symmetric. From $aRb$ and $bRc$ we get $cRa$, and then $aRc$ by symmetry, so R is transitive. R is therefore an equivalence → **(C)**.
+The other combinations fail (for example, the empty relation is circular, symmetric and transitive but not reflexive).
+
+## 54 | cn | TCP after a server crash
+H: After rebooting, the server has no record of the old connection.
+S: (A) Without keepalive, a client that is only waiting to receive never finds out about the crash. Possible.
+(B) The rebooted application can listen on P again. Possible.
+(C) A segment arriving for an unknown connection gets a **RST**. Possible.
+(D) A FIN is never sent in this situation.
+Answer: **A, B, C**.
+
+## 55 | cn | IP fragmentation
+H: Datagram = 1400 + 20 = 1420 bytes. With MTU 820, each fragment carries at most 800 data bytes.
+S: R splits the 1400-byte payload into 800 + 600, so the fragments are 820 and **620** bytes. (A) is correct.
+Routers don't keep fragments, and IP doesn't retransmit, so (B) is false. TCP at P resends the whole segment, so (C) is correct. The TCP header (with the port) is only in the first fragment, so (D) is false. Answer: **A, C**.
+
+## 56 | os | Semaphores and race conditions
+H: S = 5 and each thread needs 2 units, so up to 2 threads can be inside together, and `counter++` is not atomic.
+S: (A) With no interleaving inside, counter = 5. Possible.
+(B) A thread reads 0, the others finish (counter = 4), then it writes 1. Possible.
+(C) Counter = 0 is impossible because the last write is always ≥ 1.
+(D) If all five threads each get one unit, then S = 0 and all block on their second `wait`: deadlock. Possible.
+Answer: **A, B, D**.
+
+## 57 | pds | Dynamic hashing
+H: Find each key's 2 low bits, then its 3rd and 4th bits.
+S: Bucket 01 needs three keys: one with bit3 = 0, one with bits (3, 4) = (1, 0) and one with (1, 1). Those are 9 (1001), 5 (0101) and 13 (1101). Bucket 10 needs 10 (1010) and 6 (0110), bucket 11 needs 7, and 00 must stay empty.
+Sequence (C) 10, 9, 6, 7, 5, 13 fits exactly. (A) has 4 (bucket 00), and (B) and (D) don't fit either → **(C)**.
+
+## 58 | pds | C: Horner's rule
+H: The loop computes $\text{total} = x \cdot \text{total} + Y[i]$, which evaluates a polynomial at x.
+S: With all $Y[i] = 1$ and $x = 2$: total $= 2^9 + 2^8 + \cdots + 1 = 2^{10} - 1 = \mathbf{1023}$.
+
+## 59 | cn | Sliding-window utilization
+H: Utilization $= \dfrac{W \cdot T_f}{T_f + 2T_p + T_a}$.
+S: $T_f = 2000/10^6 = 2$ ms, $T_a = 0.01$ ms, $2T_p = 200$ ms.
+$0.5 = \dfrac{2W}{202.01} \Rightarrow W \approx 50.5$. So **about 50 to 52** frames (key: 50–52).
+
+## 60 | cd | DAG of basic block
+H: Common subexpressions share a node in the DAG.
+S: Nodes: b, c, (b + c) [shared by a and d], 1, (a + 1) [shared by e and f, since a = d], (e + f).
+Total **6** nodes.
+
+## 61 | toc | PDA counting
+H: Each a pushes an A, each b pops one, and $q_2 \to q_3$ needs an A still on the stack.
+S: The accepted strings are $a^n b^m$ with $m < n$ (at least one A left over). With $n + m = 100$ and $m < 50$: $m = 0, 1, \ldots, 49$, giving **50** strings.
+
+## 62 | em | Eigenvalues
+H: The matrix is $J - I$, where J is the all-ones 4 × 4 matrix.
+S: J has eigenvalues 4, 0, 0, 0, so $J - I$ has eigenvalues 3, −1, −1, −1. The largest is **3**.
+
+## 63 | coa | Pipelining
+H: Cycle time = slowest stage + latch delay.
+S: Cycle $= 160 + 5 = 165$ ns. Time $= (k + n - 1)\cdot 165 = (5 + 99)\cdot 165 = \mathbf{17160}$ ns.
+
+## 64 | em | Bayes' theorem
+H: P(H sent | H received) = P(H, H) / P(H received).
+S: $P(\text{rec } H) = 0.1 \cdot 0.3 + 0.9 \cdot 0.8 = 0.03 + 0.72 = 0.75$.
+$P = 0.03/0.75 = \mathbf{0.04}$.
+
+## 65 | coa | Tracing machine code
+H: BNZ jumps to 1004, which is `MOV R2, (R3)`. Which addresses does the loop write to?
+S: The loop runs with R1 = 10 down to 1 and R3 = 3000 up to 3009, writing $M[R3] = M[R3] + R1$ each time. It stops before R3 reaches 3010, so $M[3010]$ is unchanged: **50**.
