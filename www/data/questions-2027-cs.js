@@ -13,11 +13,12 @@ window.GM = window.GM || {};
   hints: ['Try to make each formula false: an implication is false only when its left side is true and its right side false.', 'Option C relates an implication to its inverse.'],
   sol: R`For (C) take $p = F, q = T$: $p \to q = T$, but $\neg p \to \neg q = T \to F = F$. So (C) is false in that row → not a tautology → **(C)**. (A), (B), (D) cannot be made false.` },
 
-{ id: 'p27-cs-12', qno: 12, papers: P, subject: 'em', topic: 'Linear Algebra: eigenvalues', type: 'NAT', marks: 1, ...M,
-  q: R`Let $A = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 3 & 1 \\ 0 & 0 & 4 \end{pmatrix}$. The sum of the eigenvalues of $A^2 + I$ is ________.`,
-  answer: [32, 32],
+{ id: 'p27-cs-12', qno: 12, papers: P, subject: 'em', topic: 'Linear Algebra: eigenvalues', type: 'MCQ', marks: 1, ...M,
+  q: R`Let $A = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 3 & 1 \\ 0 & 0 & 4 \end{pmatrix}$. The sum of the eigenvalues of $A^2 + I$ is`,
+  options: ['32', '29', '38', '12'],
+  answer: 'A',
   hints: ['A is upper triangular: its eigenvalues are its diagonal entries.', R`If $\lambda$ is an eigenvalue of A, then $\lambda^2 + 1$ is an eigenvalue of $A^2 + I$.`],
-  sol: R`Eigenvalues of $A$: 2, 3, 4. Of $A^2 + I$: 5, 10, 17. Sum $= \mathbf{32}$.` },
+  sol: R`Eigenvalues of $A$: 2, 3, 4. Of $A^2 + I$: 5, 10, 17. Sum $= \mathbf{32}$. → **(A)**` },
 
 { id: 'p27-cs-13', qno: 13, papers: P, subject: 'em', topic: 'Probability: drawing without replacement', type: 'NAT', marks: 1, ...M,
   q: R`A box has 4 red and 6 blue balls. Two balls are drawn at random without replacement. The probability that both balls have the same colour is ________ (rounded off to two decimal places).`,
@@ -38,11 +39,12 @@ window.GM = window.GM || {};
   hints: ['Draw the 3-variable K-map (or group minterms by number of 1s, as in the tabular method).', 'Every adjacent pair of 1s here forms a prime implicant; no group of four exists.'],
   sol: R`Adjacent pairs: $(0,1) = \bar a\bar b$, $(0,2) = \bar a \bar c$, $(1,5) = \bar b c$, $(2,6) = b\bar c$, $(5,7) = ac$, $(6,7) = ab$. No group of 4 is all 1s, so each pair is prime: **6** prime implicants (this is the classic cyclic function: none is essential).` },
 
-{ id: 'p27-cs-16', qno: 16, papers: P, subject: 'coa', topic: 'Control unit: microprogrammed (horizontal) control word', type: 'NAT', marks: 1, ...M,
-  q: R`A microprogrammed control unit uses horizontal microinstructions with one bit for each of 48 control signals, a 4-bit condition-select field, and a next-address field. The control memory has 1024 words. The width of a microinstruction (in bits) is ________.`,
-  answer: [62, 62],
+{ id: 'p27-cs-16', qno: 16, papers: P, subject: 'coa', topic: 'Control unit: microprogrammed (horizontal) control word', type: 'MCQ', marks: 1, ...M,
+  q: R`A microprogrammed control unit uses horizontal microinstructions with one bit for each of 48 control signals, a 4-bit condition-select field, and a next-address field. The control memory has 1024 words. The width of a microinstruction (in bits) is`,
+  options: ['58', '52', '62', '1086'],
+  answer: 'C',
   hints: ['Horizontal microcode: one bit per control signal.', 'The next-address field must address 1024 words.'],
-  sol: R`$48 + 4 + \log_2 1024 = 48 + 4 + 10 = \mathbf{62}$ bits.` },
+  sol: R`$48 + 4 + \log_2 1024 = 48 + 4 + 10 = \mathbf{62}$ bits. → **(C)**` },
 
 { id: 'p27-cs-17', qno: 17, papers: P, subject: 'coa', topic: 'Memory interfacing: building memory from chips', type: 'MCQ', marks: 1, ...M,
   q: R`A $16\text{K} \times 8$ memory is built from $2\text{K} \times 4$ RAM chips. The number of chips needed, and the number of address lines connected to each chip, are respectively`,
@@ -80,11 +82,12 @@ int main() {
   hints: ['Push numbers; on an operator, pop two values (the first popped is the right operand).', 'Work left to right.'],
   sol: R`$3 \times 2 = 6$; $5 + 6 = 11$; $4 / 2 = 2$; $11 - 2 = 9$ → **(A)**.` },
 
-{ id: 'p27-cs-21', qno: 21, papers: P, subject: 'pds', topic: 'Binary Trees: leaves and internal nodes', type: 'NAT', marks: 1, ...M,
-  q: R`A binary tree has exactly 15 nodes with two children. The number of leaf nodes in the tree is ________.`,
-  answer: [16, 16],
+{ id: 'p27-cs-21', qno: 21, papers: P, subject: 'pds', topic: 'Binary Trees: leaves and internal nodes', type: 'MCQ', marks: 1, ...M,
+  q: R`A binary tree has exactly 15 nodes with two children. The number of leaf nodes in the tree is`,
+  options: ['14', '15', '16', '17'],
+  answer: 'C',
   hints: ['Count edges two ways.', 'In any binary tree, leaves = (nodes with two children) + 1.'],
-  sol: R`$n_0 = n_2 + 1 = \mathbf{16}$ (nodes with one child do not change this).` },
+  sol: R`$n_0 = n_2 + 1 = \mathbf{16}$ (nodes with one child do not change this). → **(C)**` },
 
 { id: 'p27-cs-22', qno: 22, papers: P, subject: 'pds', topic: 'Heaps: delete-min', type: 'MCQ', marks: 1, ...M,
   q: R`A min-heap is stored in an array as [2, 5, 3, 9, 6, 8, 4]. After one delete-min operation, the array is`,
@@ -113,11 +116,12 @@ int main() {
   hints: ['A stable sort keeps equal keys in their original order.', 'Algorithms that swap distant elements usually break stability.'],
   sol: R`Insertion sort and merge sort (taking from the left half on ties) are stable. Heap sort and quicksort move equal keys past each other → **A, B**.` },
 
-{ id: 'p27-cs-26', qno: 26, papers: P, subject: 'toc', topic: 'DFA: minimum states (two counters)', type: 'NAT', marks: 1, ...M,
-  q: R`The minimum number of states in a DFA over $\{a, b\}$ that accepts exactly the strings in which the number of a's is divisible by 2 and the number of b's is divisible by 3 is ________.`,
-  answer: [6, 6],
+{ id: 'p27-cs-26', qno: 26, papers: P, subject: 'toc', topic: 'DFA: minimum states (two counters)', type: 'MCQ', marks: 1, ...M,
+  q: R`The minimum number of states in a DFA over $\{a, b\}$ that accepts exactly the strings in which the number of a's is divisible by 2 and the number of b's is divisible by 3 is`,
+  options: ['8', '5', '7', '6'],
+  answer: 'D',
   hints: ['Track (number of a\'s mod 2, number of b\'s mod 3).', 'Are all such pairs reachable and distinguishable?'],
-  sol: R`The DFA needs to remember $(i \bmod 2, j \bmod 3)$: $2 \times 3 = \mathbf{6}$ states, all reachable and pairwise distinguishable.` },
+  sol: R`The DFA needs to remember $(i \bmod 2, j \bmod 3)$: $2 \times 3 = \mathbf{6}$ states, all reachable and pairwise distinguishable. → **(D)**` },
 
 { id: 'p27-cs-27', qno: 27, papers: P, subject: 'toc', topic: 'Regular languages: identification', type: 'MCQ', marks: 1, ...M,
   q: R`Which one of the following languages is regular?`,
@@ -126,11 +130,15 @@ int main() {
   hints: ['Does the machine need to compare two unbounded counts, or only remember something finite?', 'For (C) only the parity of the total length matters.'],
   sol: R`(C) needs only the parity of $n + m$ and whether we are still reading a's: a finite automaton suffices → **(C)**. (A), (B) need counting (CFL, not regular); (D) is not even context-free.` },
 
-{ id: 'p27-cs-28', qno: 28, papers: P, subject: 'cd', topic: 'Lexical analysis: counting tokens', type: 'NAT', marks: 1, ...M,
-  q: R`The number of tokens in the C statement int x = a[i] + 10; is ________.`,
-  answer: [10, 10],
-  hints: ['Keywords, identifiers, operators, constants and punctuation are each one token.', 'Brackets and the semicolon count.'],
-  sol: R`int, x, =, a, [, i, ], +, 10, ; → **10** tokens.` },
+{ id: 'p27-cs-28', qno: 28, papers: P, subject: 'cd', topic: 'Lexical analysis: counting tokens', type: 'MSQ', marks: 1, ...M,
+  q: R`A C compiler's lexical analyser processes the statement below. Which of the following is/are TRUE?
+~~~
+int x = a[i] + 10;
+~~~`,
+  options: ['The lexical analyser reports an error because a has not been declared.', 'The statement contains exactly 10 tokens.', 'The whitespace between tokens is passed to the parser as separate tokens.', 'int is returned as a keyword token, not as an identifier.'],
+  answer: ['B', 'D'],
+  hints: ['Keywords, identifiers, operators, constants and punctuation are each one token.', 'Checking declarations is the job of semantic analysis, not the lexer.'],
+  sol: R`Tokens: int, x, =, a, [, i, ], +, 10, ; → 10 (B true). Keywords are recognised by the lexer (D true). Undeclared names are a semantic error (A false); whitespace is discarded (C false) → **B, D**.` },
 
 { id: 'p27-cs-29', qno: 29, papers: P, subject: 'cd', topic: 'Parsing: power of parsers', type: 'MCQ', marks: 1, ...M,
   q: R`Which one of the following statements is TRUE?`,
@@ -183,11 +191,12 @@ for (int i = 0; i < 4; i++)
   sol: R`$2^{10} - 2 = \mathbf{1022}$.` },
 
 /* ---------- 2-mark questions (Q36–65) ---------- */
-{ id: 'p27-cs-36', qno: 36, papers: P, subject: 'em', topic: 'Recurrences: binary strings', type: 'NAT', marks: 2, ...M,
-  q: R`The number of binary strings of length 10 that do **not** contain two consecutive 1s is ________.`,
-  answer: [144, 144],
+{ id: 'p27-cs-36', qno: 36, papers: P, subject: 'em', topic: 'Recurrences: binary strings', type: 'MCQ', marks: 2, ...M,
+  q: R`The number of binary strings of length 10 that do **not** contain two consecutive 1s is`,
+  options: ['89', '144', '233', '512'],
+  answer: 'B',
   hints: ['Let $a_n$ be the count for length $n$. A valid string ends in 0 (any valid prefix) or in 01.', '$a_n = a_{n-1} + a_{n-2}$ with $a_1 = 2$, $a_2 = 3$.'],
-  sol: R`$a_1..a_{10}$: 2, 3, 5, 8, 13, 21, 34, 55, 89, **144**.` },
+  sol: R`$a_1..a_{10}$: 2, 3, 5, 8, 13, 21, 34, 55, 89, **144**. → **(B)**` },
 
 { id: 'p27-cs-37', qno: 37, papers: P, subject: 'em', topic: 'Graph theory: planar graphs', type: 'MSQ', marks: 2, ...M,
   q: R`Let G be a simple connected planar graph with 8 vertices. Which of the following statements is/are necessarily TRUE?`,
@@ -196,11 +205,12 @@ for (int i = 0; i < 4; i++)
   hints: [R`Use $E \le 3V - 6$ and, without triangles, $E \le 2V - 4$.`, 'Is $K_4$ planar? What is its chromatic number?'],
   sol: R`(A) $3 \cdot 8 - 6 = 18$ ✓. (B) $2 \cdot 8 - 4 = 12$ ✓. (C) If every degree were ≥ 6, then $E \ge 24 > 18$ — impossible ✓. (D) False: a planar graph can contain $K_4$, which needs 4 colours → **A, B, C**.` },
 
-{ id: 'p27-cs-38', qno: 38, papers: P, subject: 'em', topic: 'Random variables: Poisson', type: 'NAT', marks: 2, ...M,
-  q: R`X is a Poisson random variable with $P(X = 1) = P(X = 2)$. The value of $E[X^2]$ is ________.`,
-  answer: [6, 6],
+{ id: 'p27-cs-38', qno: 38, papers: P, subject: 'em', topic: 'Random variables: Poisson', type: 'MSQ', marks: 2, ...M,
+  q: R`X is a Poisson random variable with parameter $\lambda$, and $P(X = 1) = P(X = 2)$. Which of the following is/are TRUE?`,
+  options: [R`$\lambda = 2$`, R`$\text{Var}(X) = 4$`, R`$E[X^2] = 6$`, R`$P(X = 0) = e^{-2}$`],
+  answer: ['A', 'C', 'D'],
   hints: [R`$P(X = k) = \frac{e^{-\lambda}\lambda^k}{k!}$. Equate $k = 1$ and $k = 2$.`, 'For a Poisson variable, mean = variance = λ.'],
-  sol: R`$\lambda e^{-\lambda} = \frac{\lambda^2}{2}e^{-\lambda}$ → $\lambda = 2$. $E[X^2] = \text{Var} + (E X)^2 = 2 + 4 = \mathbf{6}$.` },
+  sol: R`$\lambda e^{-\lambda} = \frac{\lambda^2}{2}e^{-\lambda}$ → $\lambda = 2$ (A). Variance $= \lambda = 2$, not 4 (B false). $E[X^2] = 2 + 2^2 = 6$ (C). $P(X = 0) = e^{-2}$ (D) → **A, C, D**.` },
 
 { id: 'p27-cs-39', qno: 39, papers: P, subject: 'em', topic: 'Linear Algebra: consistency of a system', type: 'MCQ', marks: 2, ...M,
   q: R`The system $x + y + z = 6$, $x + 2y + 3z = 10$, $x + 2y + \lambda z = \mu$ has **no** solution when`,
@@ -209,11 +219,12 @@ for (int i = 0; i < 4; i++)
   hints: ['Subtract equations to eliminate x.', R`A row of the form $0 = c$ with $c \ne 0$ means no solution.`],
   sol: R`(2) − (1): $y + 2z = 4$. (3) − (2): $(\lambda - 3)z = \mu - 10$. If $\lambda = 3$ and $\mu \ne 10$ this reads $0 = \text{non-zero}$ → no solution → **(A)**. ($\lambda = 3, \mu = 10$ gives infinitely many; $\lambda \ne 3$ a unique solution.)` },
 
-{ id: 'p27-cs-40', qno: 40, papers: P, subject: 'em', topic: 'Calculus: maxima on an interval', type: 'NAT', marks: 2, ...M,
-  q: R`The maximum value of $f(x) = x^3 - 6x^2 + 9x + 1$ on the interval $[0, 4]$ is ________.`,
-  answer: [5, 5],
-  hints: ['Find the critical points from $f\'(x) = 0$.', 'Also check the endpoints 0 and 4.'],
-  sol: R`$f'(x) = 3x^2 - 12x + 9 = 3(x - 1)(x - 3)$. $f(1) = 5$, $f(3) = 1$, $f(0) = 1$, $f(4) = 5$. Maximum **5**.` },
+{ id: 'p27-cs-40', qno: 40, papers: P, subject: 'em', topic: 'Calculus: maxima on an interval', type: 'MSQ', marks: 2, ...M,
+  q: R`Let $f(x) = x^3 - 6x^2 + 9x + 1$ on the interval $[0, 4]$. Which of the following is/are TRUE?`,
+  options: [R`The maximum value of f on $[0, 4]$ is 5.`, R`The minimum value of f on $[0, 4]$ is 0.`, R`f has a local minimum at $x = 3$.`, R`f is increasing on $(1, 3)$.`],
+  answer: ['A', 'C'],
+  hints: [R`$f'(x) = 3(x - 1)(x - 3)$.`, 'Compare the values at the critical points and at the endpoints.'],
+  sol: R`$f(0) = 1$, $f(1) = 5$, $f(3) = 1$, $f(4) = 5$. Max 5 (A true); min 1 (B false). $f'' (3) = 6 > 0$ → local min (C true). $f' < 0$ on $(1, 3)$, so f decreases there (D false) → **A, C**.` },
 
 { id: 'p27-cs-41', qno: 41, papers: P, subject: 'dl', topic: 'Sequential circuits: Johnson counter', type: 'MCQ', marks: 2, ...M,
   q: R`A 3-bit register $Q_2Q_1Q_0$ is clocked with next-state equations $Q_2^+ = Q_1$, $Q_1^+ = Q_0$, $Q_0^+ = \overline{Q_2}$. Starting from 000, the state after 4 clock pulses is`,
@@ -247,17 +258,18 @@ for (int i = 0; i < 4; i++)
   hints: ['Horizontal: one bit per signal, wide words, no decoding. Vertical: encoded, narrow words.', 'Changing a microprogram means changing memory contents, not wiring.'],
   sol: R`(A) True: edit the control memory. (B) True: no control-memory fetch. (C) False: it is **vertical** microcode that needs decoders. (D) True → **A, B, D**.` },
 
-{ id: 'p27-cs-46', qno: 46, papers: P, subject: 'pds', topic: 'Recursion: return value', type: 'NAT', marks: 2, ...M,
-  q: R`Consider the C function below. The value returned by f(6) is ________.
+{ id: 'p27-cs-46', qno: 46, papers: P, subject: 'pds', topic: 'Recursion: return value', type: 'MCQ', marks: 2, ...M,
+  q: R`Consider the C function below. The value returned by f(6) is
 ~~~
 int f(int n) {
     if (n <= 1) return 1;
     return f(n - 1) + f(n - 2) + 1;
 }
 ~~~`,
-  answer: [25, 25],
+  options: ['13', '21', '41', '25'],
+  answer: 'D',
   hints: ['Compute bottom-up: f(0) = f(1) = 1.', 'f(2) = f(1) + f(0) + 1.'],
-  sol: R`f(0) = 1, f(1) = 1, f(2) = 3, f(3) = 5, f(4) = 9, f(5) = 15, f(6) = 15 + 9 + 1 = **25**.` },
+  sol: R`f(0) = 1, f(1) = 1, f(2) = 3, f(3) = 5, f(4) = 9, f(5) = 15, f(6) = 15 + 9 + 1 = **25**. → **(D)**` },
 
 { id: 'p27-cs-47', qno: 47, papers: P, subject: 'pds', topic: 'C Programming: call by value with pointers', type: 'MCQ', marks: 2, ...M,
   q: R`What does the following program print?
@@ -277,17 +289,19 @@ int main() {
   hints: ['Only changes made through the pointer survive the call.', 'The second call uses the **new** value of a.'],
   sol: R`g(&a, 4): a = 3 + 4 = 7 (changing y has no effect outside). g(&b, 7): b = 4 + 7 = 11. Output **7 11** → **(A)**.` },
 
-{ id: 'p27-cs-48', qno: 48, papers: P, subject: 'pds', topic: 'BST: height after insertions', type: 'NAT', marks: 2, ...M,
-  q: R`The keys 40, 20, 60, 10, 30, 50, 70, 25, 35 are inserted in this order into an initially empty binary search tree. The height of the tree (number of edges on the longest root-to-leaf path) is ________.`,
-  answer: [3, 3],
+{ id: 'p27-cs-48', qno: 48, papers: P, subject: 'pds', topic: 'BST: height after insertions', type: 'MCQ', marks: 2, ...M,
+  q: R`The keys 40, 20, 60, 10, 30, 50, 70, 25, 35 are inserted in this order into an initially empty binary search tree. The height of the tree (number of edges on the longest root-to-leaf path) is`,
+  options: ['3', '2', '4', '5'],
+  answer: 'A',
   hints: ['Draw the tree level by level.', '25 and 35 become children of 30.'],
-  sol: R`40 → (20, 60); 20 → (10, 30); 60 → (50, 70); 30 → (25, 35). Longest path 40–20–30–25 has **3** edges.` },
+  sol: R`40 → (20, 60); 20 → (10, 30); 60 → (50, 70); 30 → (25, 35). Longest path 40–20–30–25 has **3** edges. → **(A)**` },
 
-{ id: 'p27-cs-49', qno: 49, papers: P, subject: 'algo', topic: 'Dynamic Programming: LCS', type: 'NAT', marks: 2, ...M,
-  q: R`The length of the longest common subsequence of the strings ABCBDAB and BDCABA is ________.`,
-  answer: [4, 4],
-  hints: ['Fill the LCS table: match → diagonal + 1, otherwise max(up, left).', 'BCBA is one candidate.'],
-  sol: R`The DP table ends with **4** (for example BCBA or BDAB).` },
+{ id: 'p27-cs-49', qno: 49, papers: P, subject: 'algo', topic: 'Dynamic Programming: LCS', type: 'MSQ', marks: 2, ...M,
+  q: R`Consider the strings X = ABCBDAB and Y = BDCABA. Which of the following is/are TRUE?`,
+  options: ['The length of a longest common subsequence of X and Y is 3.', 'BCBA is a longest common subsequence of X and Y.', 'X and Y have exactly one longest common subsequence.', 'The standard dynamic-programming algorithm computes the LCS length in O(mn) time for strings of lengths m and n.'],
+  answer: ['B', 'D'],
+  hints: ['Fill the LCS table: match → diagonal + 1, otherwise max(up, left).', 'Try to find two different common subsequences of the maximum length.'],
+  sol: R`The table gives length 4 (A false). BCBA is common to both (B true), and so is BDAB, so the LCS is not unique (C false). The table has mn cells, each O(1) (D true) → **B, D**.` },
 
 { id: 'p27-cs-50', qno: 50, papers: P, subject: 'algo', topic: 'Shortest paths: properties', type: 'MSQ', marks: 2, ...M,
   q: R`Which of the following statements is/are TRUE for single-source shortest paths in a directed graph?`,
@@ -296,17 +310,18 @@ int main() {
   hints: ['Adding a constant penalises paths with more edges.', 'Scaling by a positive constant keeps the order of path lengths.'],
   sol: R`(A) True. (B) True (an improvement in the $V$-th round). (C) False: a path with $k$ edges grows by $kc$, so the shortest path can change. (D) True → **A, B, D**.` },
 
-{ id: 'p27-cs-51', qno: 51, papers: P, subject: 'algo', topic: 'Asymptotic analysis: loop counting', type: 'NAT', marks: 2, ...M,
-  q: R`For $n = 1024$, the value of count after the following code runs is ________.
+{ id: 'p27-cs-51', qno: 51, papers: P, subject: 'algo', topic: 'Asymptotic analysis: loop counting', type: 'MSQ', marks: 2, ...M,
+  q: R`Consider the code below, where n is a power of 2. Which of the following is/are TRUE?
 ~~~
 count = 0;
 for (i = 1; i <= n; i = i * 2)
     for (j = 1; j <= i; j++)
         count++;
 ~~~`,
-  answer: [2047, 2047],
-  hints: ['The outer loop runs for i = 1, 2, 4, …, 1024.', 'The inner loop adds i each time: a geometric series.'],
-  sol: R`$1 + 2 + 4 + \dots + 1024 = 2^{11} - 1 = \mathbf{2047}$. (In general $\Theta(n)$, not $\Theta(n \log n)$.)` },
+  options: ['For n = 1024, the final value of count is 2047.', 'For n = 1024, the outer loop runs 10 times.', R`The running time is $\Theta(n)$.`, R`The running time is $\Theta(n \log n)$.`],
+  answer: ['A', 'C'],
+  hints: ['The outer loop runs for i = 1, 2, 4, …, n.', 'The inner loop adds i each time: a geometric series.'],
+  sol: R`i takes 11 values $2^0, \dots, 2^{10}$ (B false). count $= 1 + 2 + \dots + 1024 = 2047$ (A true). In general the sum is $2n - 1 = \Theta(n)$ (C true, D false) → **A, C**.` },
 
 { id: 'p27-cs-52', qno: 52, papers: P, subject: 'toc', topic: 'Closure properties', type: 'MSQ', marks: 2, ...M,
   q: R`Let $L_1$ be a regular language and $L_2$ a context-free language that is not regular. Which of the following is/are always context-free?`,
@@ -322,17 +337,19 @@ for (i = 1; i <= n; i = i * 2)
   hints: ['Almost every question about DFAs is decidable.', 'Equivalence and universality of CFGs are classic undecidable problems.'],
   sol: R`A DFA accepts infinitely many strings iff some cycle is reachable from the start and can reach an accepting state — a graph check → **(C)**. (A) is the halting problem; (B) and (D) are undecidable for CFGs.` },
 
-{ id: 'p27-cs-54', qno: 54, papers: P, subject: 'toc', topic: 'CFG: Chomsky normal form derivations', type: 'NAT', marks: 2, ...M,
-  q: R`A context-free grammar is in Chomsky normal form. The number of steps in any derivation of a string of length 7 is ________.`,
-  answer: [13, 13],
-  hints: [R`Rules are $A \to BC$ or $A \to a$.`, R`Count how many $A \to BC$ steps are needed to get 7 variables, then add one terminal step per symbol.`],
-  sol: R`$n - 1 = 6$ steps of the form $A \to BC$ plus $n = 7$ terminal steps: $2n - 1 = \mathbf{13}$.` },
+{ id: 'p27-cs-54', qno: 54, papers: P, subject: 'toc', topic: 'CFG: Chomsky normal form derivations', type: 'MSQ', marks: 2, ...M,
+  q: R`G is a context-free grammar in Chomsky normal form that does not generate $\varepsilon$. Let w be a string of length 7 in $L(G)$. Which of the following is/are TRUE?`,
+  options: [R`Every derivation of w uses exactly 7 rules of the form $A \to BC$.`, 'Every derivation of w has exactly 13 steps.', 'If G is ambiguous, some derivation of w may have fewer steps.', 'Every parse tree of w has exactly 7 leaves.'],
+  answer: ['B', 'D'],
+  hints: [R`Rules are $A \to BC$ or $A \to a$.`, R`Each $A \to BC$ step adds one variable; each $A \to a$ step turns one variable into a terminal.`],
+  sol: R`To reach 7 variables from 1 takes 6 steps $A \to BC$ (A false), then 7 terminal steps: $2n - 1 = 13$ for every derivation, ambiguous or not (B true, C false). The leaves of a parse tree spell w, so there are 7 (D true) → **B, D**.` },
 
-{ id: 'p27-cs-55', qno: 55, papers: P, subject: 'cd', topic: 'LR(0) items: number of states', type: 'NAT', marks: 2, ...M,
-  q: R`For the grammar $S \to (S) \mid a$, augmented with $S' \to S$, the number of states in the canonical collection of LR(0) items is ________.`,
-  answer: [6, 6],
-  hints: [R`Start with closure of $S' \to \cdot S$ and follow every symbol.`, 'Reading "(" from two different states leads to the same item set.'],
-  sol: R`$I_0$: $S'\to\cdot S$, $S\to\cdot(S)$, $S\to\cdot a$. $I_1$: $S'\to S\cdot$. $I_2$: $S\to(\cdot S)$ (+ closure). $I_3$: $S\to a\cdot$. $I_4$: $S\to(S\cdot)$. $I_5$: $S\to(S)\cdot$. From $I_2$, "(" returns to $I_2$ and "a" to $I_3$. Total **6**.` },
+{ id: 'p27-cs-55', qno: 55, papers: P, subject: 'cd', topic: 'LR(0) items: number of states', type: 'MSQ', marks: 2, ...M,
+  q: R`Consider the grammar $S \to (S) \mid a$, augmented with $S' \to S$. Which of the following is/are TRUE?`,
+  options: ['The canonical collection of LR(0) items has 6 states.', 'The grammar is ambiguous.', 'The grammar is LR(0).', 'The grammar is LL(1).'],
+  answer: ['A', 'C', 'D'],
+  hints: [R`Start with closure of $S' \to \cdot S$ and follow every symbol. Reading "(" from two different states leads to the same item set.`, 'A state with a complete item and any other item would be a conflict.'],
+  sol: R`$I_0$: $S'\to\cdot S$, $S\to\cdot(S)$, $S\to\cdot a$; $I_1$: $S'\to S\cdot$; $I_2$: $S\to(\cdot S)$ + closure; $I_3$: $S\to a\cdot$; $I_4$: $S\to(S\cdot)$; $I_5$: $S\to(S)\cdot$ → 6 states (A). Every completed item is alone in its state, so no conflicts → LR(0) (C). Each string has one parse tree (B false). The two alternatives start with "(" and "a", so LL(1) (D) → **A, C, D**.` },
 
 { id: 'p27-cs-56', qno: 56, papers: P, subject: 'cd', topic: 'Liveness analysis', type: 'MSQ', marks: 2, ...M,
   q: R`Consider the basic block below. Only the variable a is live at the exit of the block.
@@ -353,11 +370,12 @@ Which of the following variables are live at the **entry** of the block?`,
   hints: ['Draw the Gantt chart, keeping the ready queue in a column beside it.', 'Waiting time = completion − arrival − burst.'],
   sol: R`P1 0–2 (P2, P3 arrive; queue P2 P3 P1); P2 2–4; P3 4–5 (done); P1 5–7; P2 7–8 (done); P1 8–9 (done). Waits: P1 $9 - 0 - 5 = 4$, P2 $8 - 1 - 3 = 4$, P3 $5 - 2 - 1 = 2$. Average $\frac{10}{3} = \mathbf{3.33}$.` },
 
-{ id: 'p27-cs-58', qno: 58, papers: P, subject: 'os', topic: 'Deadlock: minimum resources', type: 'NAT', marks: 2, ...M,
-  q: R`Five processes share a resource type. Each process may need up to 3 instances of it at the same time. The minimum number of instances that guarantees deadlock can never occur is ________.`,
-  answer: [11, 11],
+{ id: 'p27-cs-58', qno: 58, papers: P, subject: 'os', topic: 'Deadlock: minimum resources', type: 'MCQ', marks: 2, ...M,
+  q: R`Five processes share a resource type. Each process may need up to 3 instances of it at the same time. The minimum number of instances that guarantees deadlock can never occur is`,
+  options: ['10', '15', '16', '11'],
+  answer: 'D',
   hints: ['Worst case: every process holds one less than it needs.', 'Then one extra instance lets some process finish.'],
-  sol: R`$5 \times (3 - 1) + 1 = \mathbf{11}$.` },
+  sol: R`$5 \times (3 - 1) + 1 = \mathbf{11}$. → **(D)**` },
 
 { id: 'p27-cs-59', qno: 59, papers: P, subject: 'os', topic: 'Page replacement: LRU', type: 'NAT', marks: 2, ...M,
   q: R`A process has 3 page frames, initially empty. For the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, the number of page faults under LRU replacement is ________.`,
@@ -391,11 +409,12 @@ Which of the following variables are live at the **entry** of the block?`,
   hints: [R`Transmission time $T_t = \frac{\text{frame size}}{\text{bandwidth}}$.`, 'Window ≥ $1 + 2a$ with $a = T_p / T_t$.'],
   sol: R`$T_t = \frac{8000}{10^7} = 0.8$ ms. $a = \frac{20}{0.8} = 25$. Window $= 1 + 2 \times 25 = \mathbf{51}$.` },
 
-{ id: 'p27-cs-64', qno: 64, papers: P, subject: 'cn', topic: 'Ethernet: CSMA/CD minimum frame size', type: 'NAT', marks: 2, ...M,
-  q: R`A CSMA/CD network runs at 100 Mbps over a 1 km cable in which signals travel at $2 \times 10^8$ m/s. The minimum frame size (in bytes) for reliable collision detection is ________.`,
-  answer: [125, 125],
-  hints: [R`A sender must still be transmitting when news of a collision returns: $T_t \ge 2T_p$.`, R`$T_p = \frac{1000}{2 \times 10^8}$ s.`],
-  sol: R`$T_p = 5\ \mu s$. Minimum frame $= 2T_p \times B = 10^{-5} \times 10^8 = 1000$ bits $= \mathbf{125}$ bytes.` },
+{ id: 'p27-cs-64', qno: 64, papers: P, subject: 'cn', topic: 'Ethernet: CSMA/CD minimum frame size', type: 'MSQ', marks: 2, ...M,
+  q: R`A CSMA/CD network runs at 100 Mbps over a 1 km cable in which signals travel at $2 \times 10^8$ m/s. Which of the following is/are TRUE?`,
+  options: ['If the bandwidth is doubled (all else unchanged), the minimum frame size doubles.', 'The minimum frame size for reliable collision detection is 125 bytes.', 'If the cable length is doubled (all else unchanged), the minimum frame size halves.', 'The transmission time of a minimum-size frame equals the one-way propagation delay.'],
+  answer: ['A', 'B'],
+  hints: [R`A sender must still be transmitting when news of a collision returns: $T_t \ge 2T_p$.`, R`Minimum frame $= 2T_p \times B$.`],
+  sol: R`$T_p = \frac{1000}{2 \times 10^8} = 5\ \mu s$. Minimum frame $= 2T_p B = 10^{-5} \times 10^8 = 1000$ bits = 125 bytes (B). It grows with both B (A true) and length (C false). The condition uses the round trip, $2T_p$ (D false) → **A, B**.` },
 
 { id: 'p27-cs-65', qno: 65, papers: P, subject: 'cn', topic: 'IP fragmentation: offsets', type: 'NAT', marks: 2, ...M,
   q: R`An IPv4 datagram of total length 2400 bytes (with a 20-byte header and no options) must cross a link with MTU 1000 bytes. The value of the fragment-offset field in the **last** fragment is ________.`,

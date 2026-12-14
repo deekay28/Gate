@@ -5,11 +5,12 @@ window.GM = window.GM || {};
 (GM.questions = GM.questions || []).push(...(() => { const R = String.raw; const P = ['DA']; const M = { source: 'practice', mock: 'gate2027' }; return [
 
 /* ---------- 1-mark questions (Q11–35) ---------- */
-{ id: 'p27-da-11', qno: 11, papers: P, subject: 'ps', topic: 'Distributions: binomial variance', type: 'NAT', marks: 1, ...M,
-  q: R`X follows a binomial distribution with $n = 10$ and $p = 0.3$. The variance of X is ________ (rounded off to one decimal place).`,
-  answer: [2.1, 2.1],
+{ id: 'p27-da-11', qno: 11, papers: P, subject: 'ps', topic: 'Distributions: binomial variance', type: 'MCQ', marks: 1, ...M,
+  q: R`X follows a binomial distribution with $n = 10$ and $p = 0.3$. The variance of X is`,
+  options: ['2.1', '3', '0.21', '7'],
+  answer: 'A',
   hints: [R`$\text{Var}(X) = np(1 - p)$.`, 'Multiply the three numbers.'],
-  sol: R`$10 \times 0.3 \times 0.7 = \mathbf{2.1}$.` },
+  sol: R`$10 \times 0.3 \times 0.7 = \mathbf{2.1}$. → **(A)**` },
 
 { id: 'p27-da-12', qno: 12, papers: P, subject: 'ps', topic: 'Distributions: exponential (memoryless)', type: 'MCQ', marks: 1, ...M,
   q: R`X is exponentially distributed with rate $\lambda = 0.5$. The value of $P(X > 5 \mid X > 3)$ is`,
@@ -18,11 +19,12 @@ window.GM = window.GM || {};
   hints: ['The exponential distribution is memoryless.', R`$P(X > s + t \mid X > s) = P(X > t)$.`],
   sol: R`$P(X > 5 \mid X > 3) = P(X > 2) = e^{-0.5 \times 2} = e^{-1}$ → **(A)**.` },
 
-{ id: 'p27-da-13', qno: 13, papers: P, subject: 'ps', topic: 'Probability: independent events', type: 'NAT', marks: 1, ...M,
-  q: R`A and B are independent events with $P(A) = 0.5$ and $P(B) = 0.4$. The value of $P(A \cup B)$ is ________ (rounded off to one decimal place).`,
-  answer: [0.7, 0.7],
+{ id: 'p27-da-13', qno: 13, papers: P, subject: 'ps', topic: 'Probability: independent events', type: 'MCQ', marks: 1, ...M,
+  q: R`A and B are independent events with $P(A) = 0.5$ and $P(B) = 0.4$. The value of $P(A \cup B)$ is`,
+  options: ['0.9', '0.2', '0.7', '0.5'],
+  answer: 'C',
   hints: [R`$P(A \cup B) = P(A) + P(B) - P(A \cap B)$.`, R`For independent events, $P(A \cap B) = P(A)P(B)$.`],
-  sol: R`$0.5 + 0.4 - 0.2 = \mathbf{0.7}$.` },
+  sol: R`$0.5 + 0.4 - 0.2 = \mathbf{0.7}$. → **(C)**` },
 
 { id: 'p27-da-14', qno: 14, papers: P, subject: 'ps', topic: 'Random variables: correlation', type: 'MSQ', marks: 1, ...M,
   q: R`For random variables X and Y with non-zero, finite variances, which of the following statements is/are TRUE? ($\rho$ denotes the correlation coefficient.)`,
@@ -31,17 +33,19 @@ window.GM = window.GM || {};
   hints: ['Zero correlation only rules out a linear relationship.', 'Correlation does not change under a positive scaling or a shift.'],
   sol: R`(A) True (Cauchy–Schwarz). (B) True. (C) False: take $X \sim U(-1, 1)$, $Y = X^2$: $\rho = 0$ but Y depends on X. (D) True: positive scale and shift cancel → **A, B, D**.` },
 
-{ id: 'p27-da-15', qno: 15, papers: P, subject: 'la', topic: 'Vector spaces: rank', type: 'NAT', marks: 1, ...M,
-  q: R`The rank of the matrix $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 1 & 1 & 1 \end{pmatrix}$ is ________.`,
-  answer: [2, 2],
+{ id: 'p27-da-15', qno: 15, papers: P, subject: 'la', topic: 'Vector spaces: rank', type: 'MCQ', marks: 1, ...M,
+  q: R`The rank of the matrix $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 1 & 1 & 1 \end{pmatrix}$ is`,
+  options: ['1', '3', '0', '2'],
+  answer: 'D',
   hints: ['Look for a row that is a multiple of another.', 'Is row 3 a multiple of row 1?'],
-  sol: R`Row 2 = 2 × row 1. Row 3 is not a multiple of row 1, so rows 1 and 3 are independent → rank **2**.` },
+  sol: R`Row 2 = 2 × row 1. Row 3 is not a multiple of row 1, so rows 1 and 3 are independent → rank **2**. → **(D)**` },
 
-{ id: 'p27-da-16', qno: 16, papers: P, subject: 'la', topic: 'Eigenvalues: idempotent matrices', type: 'NAT', marks: 1, ...M,
-  q: R`A is a $4 \times 4$ real matrix with $A^2 = A$ and $\text{trace}(A) = 2$. The value of $\det(A + I)$ is ________.`,
-  answer: [4, 4],
+{ id: 'p27-da-16', qno: 16, papers: P, subject: 'la', topic: 'Eigenvalues: idempotent matrices', type: 'MCQ', marks: 1, ...M,
+  q: R`A is a $4 \times 4$ real matrix with $A^2 = A$ and $\text{trace}(A) = 2$. The value of $\det(A + I)$ is`,
+  options: ['2', '4', '6', '16'],
+  answer: 'B',
   hints: [R`If $Av = \lambda v$, then $A^2 v = \lambda^2 v$. So $\lambda^2 = \lambda$.`, 'The trace is the sum of the eigenvalues.'],
-  sol: R`Eigenvalues are 0 or 1; trace 2 → two 1s and two 0s. (Idempotent matrices are diagonalizable.) Eigenvalues of $A + I$: 2, 2, 1, 1 → $\det = \mathbf{4}$.` },
+  sol: R`Eigenvalues are 0 or 1; trace 2 → two 1s and two 0s. (Idempotent matrices are diagonalizable.) Eigenvalues of $A + I$: 2, 2, 1, 1 → $\det = \mathbf{4}$. → **(B)**` },
 
 { id: 'p27-da-17', qno: 17, papers: P, subject: 'calc', topic: 'Limits: Taylor series', type: 'NAT', marks: 1, ...M,
   q: R`The value of $\displaystyle\lim_{x \to 0} \frac{\sin x - x}{x^3}$ is ________ (rounded off to two decimal places).`,
@@ -69,23 +73,26 @@ print(len(a), len(b))
   hints: ['Assignment does not copy a list.', 'a and b name the same object.'],
   sol: R`b = a makes both names refer to the same list, so appending through b changes a too → **4 4** → **(A)**.` },
 
-{ id: 'p27-da-20', qno: 20, papers: P, subject: 'pdsa', topic: 'Sorting: inversions and insertion sort', type: 'NAT', marks: 1, ...M,
-  q: R`Insertion sort is run on the array [5, 3, 4, 1, 2]. The number of swaps of adjacent elements it performs is ________.`,
-  answer: [8, 8],
+{ id: 'p27-da-20', qno: 20, papers: P, subject: 'pdsa', topic: 'Sorting: inversions and insertion sort', type: 'MCQ', marks: 1, ...M,
+  q: R`Insertion sort is run on the array [5, 3, 4, 1, 2]. The number of swaps of adjacent elements it performs is`,
+  options: ['6', '7', '8', '10'],
+  answer: 'C',
   hints: ['Each adjacent swap removes exactly one inversion.', 'Count pairs (i < j) with a[i] > a[j].'],
-  sol: R`Inversions: 5 with 3, 4, 1, 2 (4); 3 with 1, 2 (2); 4 with 1, 2 (2) → **8**.` },
+  sol: R`Inversions: 5 with 3, 4, 1, 2 (4); 3 with 1, 2 (2); 4 with 1, 2 (2) → **8**. → **(C)**` },
 
-{ id: 'p27-da-21', qno: 21, papers: P, subject: 'pdsa', topic: 'Searching: binary search comparisons', type: 'NAT', marks: 1, ...M,
-  q: R`Binary search is used on a sorted array of 1000 distinct elements. The maximum number of comparisons (of the key with an array element) needed for a successful search is ________.`,
-  answer: [10, 10],
+{ id: 'p27-da-21', qno: 21, papers: P, subject: 'pdsa', topic: 'Searching: binary search comparisons', type: 'MCQ', marks: 1, ...M,
+  q: R`Binary search is used on a sorted array of 1000 distinct elements. The maximum number of comparisons (of the key with an array element) needed for a successful search is`,
+  options: ['10', '9', '11', '500'],
+  answer: 'A',
   hints: ['Each comparison halves the range.', R`Worst case $= \lfloor \log_2 n \rfloor + 1$.`],
-  sol: R`$\lfloor \log_2 1000 \rfloor + 1 = 9 + 1 = \mathbf{10}$.` },
+  sol: R`$\lfloor \log_2 1000 \rfloor + 1 = 9 + 1 = \mathbf{10}$. → **(A)**` },
 
-{ id: 'p27-da-22', qno: 22, papers: P, subject: 'pdsa', topic: 'Data structures: stack operations', type: 'NAT', marks: 1, ...M,
-  q: R`Starting with an empty stack, the operations push(1), push(2), push(3), pop(), pop(), push(4), push(5), pop() are performed. The sum of the elements left in the stack is ________.`,
-  answer: [5, 5],
+{ id: 'p27-da-22', qno: 22, papers: P, subject: 'pdsa', topic: 'Data structures: stack operations', type: 'MCQ', marks: 1, ...M,
+  q: R`Starting with an empty stack, the operations push(1), push(2), push(3), pop(), pop(), push(4), push(5), pop() are performed. The sum of the elements left in the stack is`,
+  options: ['9', '5', '4', '1'],
+  answer: 'B',
   hints: ['Track the stack after each step.', 'Pop removes the most recently pushed element.'],
-  sol: R`[1, 2, 3] → [1] → [1, 4, 5] → [1, 4]. Sum **5**.` },
+  sol: R`[1, 2, 3] → [1] → [1, 4, 5] → [1, 4]. Sum **5**. → **(B)**` },
 
 { id: 'p27-da-23', qno: 23, papers: P, subject: 'pdsa', topic: 'Graphs: BFS', type: 'MSQ', marks: 1, ...M,
   q: R`Which of the following statements about breadth-first search (BFS) on a graph with V vertices and E edges, stored as adjacency lists, is/are TRUE?`,
@@ -94,17 +101,19 @@ print(len(a), len(b))
   hints: ['BFS explores level by level.', 'If an edge joined levels i and i + 2, the deeper vertex would have been found at level i + 1.'],
   sol: R`(A), (B), (D) are standard facts. (C) False: in an undirected graph, every edge joins vertices whose levels differ by at most 1 → **A, B, D**.` },
 
-{ id: 'p27-da-24', qno: 24, papers: P, subject: 'dbw', topic: 'Data warehousing: data cube cuboids', type: 'NAT', marks: 1, ...M,
-  q: R`A data cube has 4 dimensions, none of which has a concept hierarchy. The total number of cuboids (including the apex and base cuboids) is ________.`,
-  answer: [16, 16],
+{ id: 'p27-da-24', qno: 24, papers: P, subject: 'dbw', topic: 'Data warehousing: data cube cuboids', type: 'MCQ', marks: 1, ...M,
+  q: R`A data cube has 4 dimensions, none of which has a concept hierarchy. The total number of cuboids (including the apex and base cuboids) is`,
+  options: ['8', '4', '24', '16'],
+  answer: 'D',
   hints: ['Each cuboid corresponds to a subset of the dimensions.', 'How many subsets does a 4-element set have?'],
-  sol: R`$2^4 = \mathbf{16}$.` },
+  sol: R`$2^4 = \mathbf{16}$. → **(D)**` },
 
-{ id: 'p27-da-25', qno: 25, papers: P, subject: 'dbw', topic: 'SQL: aggregates and NULL', type: 'NAT', marks: 1, ...M,
-  q: R`Column x of table T holds the values 3, NULL, 5, NULL, 7 (one per row). The result of SELECT COUNT(*) − COUNT(x) FROM T is ________.`,
-  answer: [2, 2],
+{ id: 'p27-da-25', qno: 25, papers: P, subject: 'dbw', topic: 'SQL: aggregates and NULL', type: 'MCQ', marks: 1, ...M,
+  q: R`Column x of table T holds the values 3, NULL, 5, NULL, 7 (one per row). The result of SELECT COUNT(*) − COUNT(x) FROM T is`,
+  options: ['3', '5', '0', '2'],
+  answer: 'D',
   hints: ['COUNT(*) counts rows.', 'COUNT(x) skips NULLs.'],
-  sol: R`$5 - 3 = \mathbf{2}$.` },
+  sol: R`$5 - 3 = \mathbf{2}$. → **(D)**` },
 
 { id: 'p27-da-26', qno: 26, papers: P, subject: 'dbw', topic: 'Data warehousing: OLAP operations', type: 'MCQ', marks: 1, ...M,
   q: R`Moving from a view of sales per city to a view of sales per country is an example of which OLAP operation?`,
@@ -133,11 +142,12 @@ print(len(a), len(b))
   hints: ['Ridge uses the L2 norm; lasso uses the L1 norm.', 'Which norm produces exact zeros?'],
   sol: R`(A), (B), (D) are true. (C) describes lasso (L1), not ridge → **A, B, D**.` },
 
-{ id: 'p27-da-30', qno: 30, papers: P, subject: 'ml', topic: 'PCA: explained variance', type: 'NAT', marks: 1, ...M,
-  q: R`The eigenvalues of the covariance matrix of a 4-dimensional dataset are 5, 3, 1.5 and 0.5. The fraction of the total variance captured by the first two principal components is ________ (rounded off to one decimal place).`,
-  answer: [0.8, 0.8],
+{ id: 'p27-da-30', qno: 30, papers: P, subject: 'ml', topic: 'PCA: explained variance', type: 'MCQ', marks: 1, ...M,
+  q: R`The eigenvalues of the covariance matrix of a 4-dimensional dataset are 5, 3, 1.5 and 0.5. The fraction of the total variance captured by the first two principal components is`,
+  options: ['0.5', '0.8', '0.53', '0.95'],
+  answer: 'B',
   hints: ['Each eigenvalue is the variance along its principal component.', 'Divide by the sum of all eigenvalues.'],
-  sol: R`$\frac{5 + 3}{5 + 3 + 1.5 + 0.5} = \frac{8}{10} = \mathbf{0.8}$.` },
+  sol: R`$\frac{5 + 3}{5 + 3 + 1.5 + 0.5} = \frac{8}{10} = \mathbf{0.8}$. → **(B)**` },
 
 { id: 'p27-da-31', qno: 31, papers: P, subject: 'ml', topic: 'Clustering: supervised vs unsupervised', type: 'MCQ', marks: 1, ...M,
   q: R`Which one of the following is an unsupervised learning algorithm?`,
@@ -166,11 +176,12 @@ print(len(a), len(b))
   hints: ['"ponens" = affirming.', 'Modus tollens works from ¬Q.'],
   sol: R`**Modus ponens** → **(B)**.` },
 
-{ id: 'p27-da-35', qno: 35, papers: P, subject: 'ai', topic: 'Bayesian networks: number of parameters', type: 'NAT', marks: 1, ...M,
-  q: R`A Bayesian network has Boolean variables A, B, C, D with edges A → C, B → C and C → D. The number of independent parameters needed to specify its conditional probability tables is ________.`,
-  answer: [8, 8],
+{ id: 'p27-da-35', qno: 35, papers: P, subject: 'ai', topic: 'Bayesian networks: number of parameters', type: 'MCQ', marks: 1, ...M,
+  q: R`A Bayesian network has Boolean variables A, B, C, D with edges A → C, B → C and C → D. The number of independent parameters needed to specify its conditional probability tables is`,
+  options: ['15', '6', '8', '10'],
+  answer: 'C',
   hints: ['A Boolean node with k Boolean parents needs $2^k$ numbers.', 'Add them up over the nodes.'],
-  sol: R`A: 1, B: 1, C: $2^2 = 4$, D: 2 → **8** (a full joint table would need 15).` },
+  sol: R`A: 1, B: 1, C: $2^2 = 4$, D: 2 → **8** (a full joint table would need 15). → **(C)**` },
 
 /* ---------- 2-mark questions (Q36–65) ---------- */
 { id: 'p27-da-36', qno: 36, papers: P, subject: 'ps', topic: "Probability: Bayes' theorem (medical test)", type: 'NAT', marks: 2, ...M,
@@ -197,11 +208,12 @@ print(len(a), len(b))
   hints: [R`The sample mean has standard error $\sigma/\sqrt n$.`, 'Convert 52 to a z-score.'],
   sol: R`$SE = \frac{10}{10} = 1$. $z = \frac{52 - 50}{1} = 2$. $P = 1 - 0.977 = \mathbf{0.023}$.` },
 
-{ id: 'p27-da-40', qno: 40, papers: P, subject: 'ps', topic: 'Inference: confidence intervals', type: 'NAT', marks: 2, ...M,
-  q: R`A sample of size 25 is drawn from a normal population with known standard deviation 10. The margin of error of a 95% confidence interval for the mean is ________ (rounded off to two decimal places). (Use $z_{0.025} = 1.96$.)`,
-  answer: [3.91, 3.93],
+{ id: 'p27-da-40', qno: 40, papers: P, subject: 'ps', topic: 'Inference: confidence intervals', type: 'MCQ', marks: 2, ...M,
+  q: R`A sample of size 25 is drawn from a normal population with known standard deviation 10. The margin of error of a 95% confidence interval for the mean is (Use $z_{0.025} = 1.96$.)`,
+  options: ['1.96', '3.92', '0.78', '7.84'],
+  answer: 'B',
   hints: [R`Margin $= z \cdot \sigma/\sqrt n$.`, R`$\sqrt{25} = 5$.`],
-  sol: R`$1.96 \times \frac{10}{5} = \mathbf{3.92}$.` },
+  sol: R`$1.96 \times \frac{10}{5} = \mathbf{3.92}$. → **(B)**` },
 
 { id: 'p27-da-41', qno: 41, papers: P, subject: 'ps', topic: 'Inference: hypothesis testing', type: 'MSQ', marks: 2, ...M,
   q: R`Which of the following statements about hypothesis testing is/are TRUE?`,
@@ -228,11 +240,12 @@ print(len(a), len(b))
   hints: [R`$p = \frac{u^\top v}{u^\top u}u$.`, 'The residual v − p is perpendicular to u.'],
   sol: R`$u^\top v = 4$, $u^\top u = 2$ → $p = (2, 2, 0)$. $v - p = (1, -1, 2)$, squared length $1 + 1 + 4 = \mathbf{6}$.` },
 
-{ id: 'p27-da-45', qno: 45, papers: P, subject: 'la', topic: 'SVD: singular values', type: 'NAT', marks: 2, ...M,
-  q: R`The largest singular value of $A = \begin{pmatrix} 3 & 4 \\ 6 & 8 \\ 6 & 8 \end{pmatrix}$ is ________.`,
-  answer: [15, 15],
-  hints: [R`A has rank 1: $A = xy^\top$ with $x = (1, 2, 2)^\top$, $y = (3, 4)^\top$.`, R`For a rank-1 matrix the only non-zero singular value is $\lVert x \rVert\,\lVert y \rVert$.`],
-  sol: R`$\lVert x \rVert = 3$, $\lVert y \rVert = 5$ → $\sigma = \mathbf{15}$. (Check: trace of $A^\top A = 81 + 144 = 225 = \sigma^2$.)` },
+{ id: 'p27-da-45', qno: 45, papers: P, subject: 'la', topic: 'SVD: singular values', type: 'MSQ', marks: 2, ...M,
+  q: R`Let $A = \begin{pmatrix} 3 & 4 \\ 6 & 8 \\ 6 & 8 \end{pmatrix}$. Which of the following is/are TRUE?`,
+  options: ['A has exactly two non-zero singular values.', 'The largest singular value of A is 15.', 'The rank of A is 1.', R`The eigenvalues of $A^\top A$ are 225 and 0.`],
+  answer: ['B', 'C', 'D'],
+  hints: [R`A has rank 1: $A = xy^\top$ with $x = (1, 2, 2)^\top$, $y = (3, 4)^\top$.`, R`Singular values are square roots of the eigenvalues of $A^\top A$.`],
+  sol: R`Rows are multiples of (3, 4) → rank 1 (C), so only one non-zero singular value (A false): $\sigma = \lVert x \rVert \lVert y \rVert = 3 \times 5 = 15$ (B). $A^\top A$ has eigenvalues $\sigma^2 = 225$ and 0 (D) → **B, C, D**.` },
 
 { id: 'p27-da-46', qno: 46, papers: P, subject: 'la', topic: 'Quadratic forms: definiteness', type: 'MSQ', marks: 2, ...M,
   q: R`Consider the quadratic form $q(x_1, x_2) = 2x_1^2 + 2x_2^2 + 2x_1x_2$. Which of the following is/are TRUE?`,
@@ -253,19 +266,18 @@ print(len(a), len(b))
   hints: [R`$f'(x) = e^{-x}(1 - x)$.`, 'Check the sign of f′ on either side of the critical point.'],
   sol: R`$f'(x) = 0$ at $x = 1$ (f rises before, falls after). $f(1) = e^{-1} \approx \mathbf{0.37}$.` },
 
-{ id: 'p27-da-49', qno: 49, papers: P, subject: 'pdsa', topic: 'Python: recursion', type: 'NAT', marks: 2, ...M,
-  q: R`What does the following Python program print?
+{ id: 'p27-da-49', qno: 49, papers: P, subject: 'pdsa', topic: 'Python: recursion', type: 'MSQ', marks: 2, ...M,
+  q: R`Consider the Python function below. Which of the following is/are TRUE?
 ~~~
 def f(n):
     if n <= 2:
         return n
     return f(n - 1) + f(n - 2)
-
-print(f(7))
 ~~~`,
-  answer: [21, 21],
-  hints: ['Compute bottom-up from f(1) = 1, f(2) = 2.', 'Each value is the sum of the previous two.'],
-  sol: R`f(1..7) = 1, 2, 3, 5, 8, 13, **21**.` },
+  options: ['print(f(7)) prints 21.', 'f(5) returns 5.', 'Calling f(4) makes 5 calls to f in total, counting the first call.', 'The total number of calls made by f(n) grows linearly with n.'],
+  answer: ['A', 'C'],
+  hints: ['Compute bottom-up from f(1) = 1, f(2) = 2.', 'Draw the call tree for f(4).'],
+  sol: R`f(1..7) = 1, 2, 3, 5, 8, 13, 21 → (A) true, (B) false (f(5) = 8). f(4) calls f(3) and f(2); f(3) calls f(2) and f(1): 5 calls (C true). The call tree grows like the Fibonacci numbers — exponentially (D false) → **A, C**.` },
 
 { id: 'p27-da-50', qno: 50, papers: P, subject: 'pdsa', topic: 'Python: mutable default arguments', type: 'MCQ', marks: 2, ...M,
   q: R`What does the following Python program print?
@@ -285,17 +297,19 @@ print(len(a), len(b), len(c), len(d))
   hints: ['The default list is created once, when the function is defined.', 'a, b and d all refer to that one shared list.'],
   sol: R`The shared default list becomes [1], then [1, 2], then (after c uses its own list) [1, 2, 3]. a, b, d are that same list (length 3); c is [1] → **3 3 1 3** → **(A)**.` },
 
-{ id: 'p27-da-51', qno: 51, papers: P, subject: 'pdsa', topic: "Graphs: Dijkstra's algorithm", type: 'NAT', marks: 2, ...M,
-  q: R`A directed graph has the weighted edges S→A (2), S→B (5), A→B (1), A→C (6), B→C (2), B→T (6), C→T (1). The shortest distance from S to T is ________.`,
-  answer: [6, 6],
-  hints: ['Run Dijkstra: settle the closest unsettled vertex each time.', 'B is cheaper through A than directly.'],
-  sol: R`d(A) = 2, d(B) = min(5, 2 + 1) = 3, d(C) = min(8, 3 + 2) = 5, d(T) = min(3 + 6, 5 + 1) = **6** (S→A→B→C→T).` },
+{ id: 'p27-da-51', qno: 51, papers: P, subject: 'pdsa', topic: "Graphs: Dijkstra's algorithm", type: 'MSQ', marks: 2, ...M,
+  q: R`A directed graph has the weighted edges S→A (2), S→B (5), A→B (1), A→C (6), B→C (2), B→T (6), C→T (1). Dijkstra's algorithm is run from S. Which of the following is/are TRUE?`,
+  options: ['The shortest distance from S to T is 7.', 'The shortest path from S to T passes through B.', 'The shortest distance from S to C is 5.', 'The edge S→B lies on a shortest path from S to B.'],
+  answer: ['B', 'C'],
+  hints: ['Settle the closest unsettled vertex each time.', 'B is cheaper through A than directly.'],
+  sol: R`d(A) = 2, d(B) = min(5, 3) = 3 via A (D false), d(C) = 5 (C true), d(T) = min(3 + 6, 5 + 1) = 6 (A false) along S→A→B→C→T, which passes through B (B true) → **B, C**.` },
 
-{ id: 'p27-da-52', qno: 52, papers: P, subject: 'pdsa', topic: 'Sorting: quicksort worst case', type: 'NAT', marks: 2, ...M,
-  q: R`Quicksort that always picks the first element as the pivot is run on an already sorted array of 8 distinct elements. The total number of element comparisons is ________.`,
-  answer: [28, 28],
+{ id: 'p27-da-52', qno: 52, papers: P, subject: 'pdsa', topic: 'Sorting: quicksort worst case', type: 'MCQ', marks: 2, ...M,
+  q: R`Quicksort that always picks the first element as the pivot is run on an already sorted array of 8 distinct elements. The total number of element comparisons is`,
+  options: ['28', '36', '24', '56'],
+  answer: 'A',
   hints: ['Each partition peels off only the pivot.', 'Partitioning m elements costs m − 1 comparisons.'],
-  sol: R`$7 + 6 + \dots + 1 = \frac{8 \times 7}{2} = \mathbf{28}$.` },
+  sol: R`$7 + 6 + \dots + 1 = \frac{8 \times 7}{2} = \mathbf{28}$. → **(A)**` },
 
 { id: 'p27-da-53', qno: 53, papers: P, subject: 'pdsa', topic: 'Hashing: separate chaining', type: 'MSQ', marks: 2, ...M,
   q: R`n keys are stored in a hash table with m slots using separate chaining, under simple uniform hashing. Let $\alpha = n/m$. Which of the following is/are TRUE?`,
@@ -304,28 +318,31 @@ print(len(a), len(b), len(c), len(d))
   hints: ['Chains can grow without limit.', 'In the worst case all keys hash to the same slot.'],
   sol: R`(A), (B), (C) are true. (D) False: with chaining, $\alpha$ can exceed 1 (that limit applies to open addressing) → **A, B, C**.` },
 
-{ id: 'p27-da-54', qno: 54, papers: P, subject: 'dbw', topic: 'SQL: GROUP BY and HAVING', type: 'NAT', marks: 2, ...M,
-  q: R`Table Emp(dept, salary) has the rows (A, 10), (A, 20), (B, 30), (B, 40), (B, 50), (C, 60). The number of rows returned by the query below is ________.
+{ id: 'p27-da-54', qno: 54, papers: P, subject: 'dbw', topic: 'SQL: GROUP BY and HAVING', type: 'MSQ', marks: 2, ...M,
+  q: R`Table Emp(dept, salary) has the rows (A, 10), (A, 20), (B, 30), (B, 40), (B, 50), (C, 60). Consider the query below. Which of the following is/are TRUE?
 ~~~
 SELECT dept FROM Emp
 GROUP BY dept
 HAVING COUNT(*) >= 2 AND AVG(salary) > 12;
 ~~~`,
-  answer: [2, 2],
+  options: ['The query returns 2 rows.', 'Department C appears in the result.', 'Without the HAVING clause, the query would return 3 rows.', 'If AVG(salary) > 12 is changed to AVG(salary) > 20, the query returns exactly 1 row.'],
+  answer: ['A', 'C', 'D'],
   hints: ['Form the groups A, B, C first.', 'HAVING filters whole groups.'],
-  sol: R`A: count 2, avg 15 ✓. B: count 3, avg 40 ✓. C: count 1 ✗. → **2** rows.` },
+  sol: R`Groups: A (2 rows, avg 15), B (3, avg 40), C (1, avg 60). A and B pass → 2 rows (A true, B false). With no HAVING there are 3 groups (C true). With > 20, only B passes (D true) → **A, C, D**.` },
 
-{ id: 'p27-da-55', qno: 55, papers: P, subject: 'dbw', topic: 'Functional dependencies: candidate keys', type: 'NAT', marks: 2, ...M,
-  q: R`Relation $R(A, B, C, D)$ has the functional dependencies $A \to C$, $C \to D$, $D \to A$. The number of candidate keys of R is ________.`,
-  answer: [3, 3],
+{ id: 'p27-da-55', qno: 55, papers: P, subject: 'dbw', topic: 'Functional dependencies: candidate keys', type: 'MSQ', marks: 2, ...M,
+  q: R`Relation $R(A, B, C, D)$ has the functional dependencies $A \to C$, $C \to D$, $D \to A$. Which of the following is/are TRUE?`,
+  options: ['AB is a candidate key of R.', 'R has exactly 3 candidate keys.', 'ABC is a candidate key of R.', 'R is in BCNF.'],
+  answer: ['A', 'B'],
   hints: ['B never appears on a right-hand side, so it is in every key.', 'A, C, D determine each other in a cycle.'],
-  sol: R`$B^+ = B$. $AB^+ = \{A, B, C, D\}$, $BC^+ = \{B, C, D, A\}$, $BD^+ = \{B, D, A, C\}$. Keys: AB, BC, BD → **3**.` },
+  sol: R`$AB^+ = BC^+ = BD^+ = \{A, B, C, D\}$ and $B^+ = B$, so the keys are AB, BC, BD (A, B true). ABC is a superkey but not minimal (C false). $A \to C$ has a left side that is not a superkey → not BCNF (D false) → **A, B**.` },
 
-{ id: 'p27-da-56', qno: 56, papers: P, subject: 'dbw', topic: 'Data preprocessing: min–max normalisation', type: 'NAT', marks: 2, ...M,
-  q: R`An attribute takes the values 20, 40, 60 and 100. After min–max normalisation to the range [0, 1], the value 40 becomes ________ (rounded off to two decimal places).`,
-  answer: [0.25, 0.25],
+{ id: 'p27-da-56', qno: 56, papers: P, subject: 'dbw', topic: 'Data preprocessing: min–max normalisation', type: 'MSQ', marks: 2, ...M,
+  q: R`An attribute takes the values 20, 40, 60 and 100. It is min–max normalised to the range [0, 1]. Which of the following is/are TRUE?`,
+  options: ['40 maps to 0.25.', '60 maps to 0.6.', '100 maps to 1.', '20 maps to 0.'],
+  answer: ['A', 'C', 'D'],
   hints: [R`$x' = \frac{x - \min}{\max - \min}$.`, 'min = 20, max = 100.'],
-  sol: R`$\frac{40 - 20}{100 - 20} = \frac{20}{80} = \mathbf{0.25}$.` },
+  sol: R`$x' = \frac{x - 20}{80}$: 40 → 0.25 (A), 60 → 0.5 (B false), 100 → 1 (C), 20 → 0 (D) → **A, C, D**.` },
 
 { id: 'p27-da-57', qno: 57, papers: P, subject: 'dbw', topic: 'Data warehousing: star vs snowflake schema', type: 'MCQ', marks: 2, ...M,
   q: R`Which one of the following statements is TRUE?`,
@@ -346,17 +363,19 @@ HAVING COUNT(*) >= 2 AND AVG(salary) > 12;
   hints: ['Assign each point to its nearest centre, then recompute the means.', 'Repeat until the assignment stops changing.'],
   sol: R`Assignment: {1, 3} (3 is 2 from 1, 3 from 6) and {6, 8, 9}. New centres 2 and $\frac{23}{3} = 7.67$. Reassigning changes nothing → **7.67**.` },
 
-{ id: 'p27-da-60', qno: 60, papers: P, subject: 'ml', topic: 'SVM: margin', type: 'NAT', marks: 2, ...M,
-  q: R`A hard-margin linear SVM has learned the separating hyperplane $w^\top x + b = 0$ with $w = (3, 4)$, and its support vectors satisfy $|w^\top x + b| = 1$. The width of the margin (distance between the two supporting hyperplanes) is ________ (rounded off to one decimal place).`,
-  answer: [0.4, 0.4],
+{ id: 'p27-da-60', qno: 60, papers: P, subject: 'ml', topic: 'SVM: margin', type: 'MCQ', marks: 2, ...M,
+  q: R`A hard-margin linear SVM has learned the separating hyperplane $w^\top x + b = 0$ with $w = (3, 4)$, and its support vectors satisfy $|w^\top x + b| = 1$. The width of the margin (distance between the two supporting hyperplanes) is`,
+  options: ['0.2', '5', '0.4', '2.5'],
+  answer: 'C',
   hints: [R`Margin width $= \frac{2}{\lVert w \rVert}$.`, R`$\lVert (3, 4) \rVert = 5$.`],
-  sol: R`$\frac{2}{5} = \mathbf{0.4}$.` },
+  sol: R`$\frac{2}{5} = \mathbf{0.4}$. → **(C)**` },
 
-{ id: 'p27-da-61', qno: 61, papers: P, subject: 'ml', topic: 'Neural networks: forward pass', type: 'NAT', marks: 2, ...M,
-  q: R`A network has input $x = (1, 2)^\top$, a hidden layer $h = \text{ReLU}(Wx + c)$ with $W = \begin{pmatrix} 1 & -1 \\ 2 & 1 \end{pmatrix}$ and $c = (0, -1)^\top$, and a linear output $y = v^\top h$ with $v = (2, 1)^\top$. The output y is ________.`,
-  answer: [3, 3],
+{ id: 'p27-da-61', qno: 61, papers: P, subject: 'ml', topic: 'Neural networks: forward pass', type: 'MSQ', marks: 2, ...M,
+  q: R`A network has input $x = (1, 2)^\top$, a hidden layer $h = \text{ReLU}(Wx + c)$ with $W = \begin{pmatrix} 1 & -1 \\ 2 & 1 \end{pmatrix}$ and $c = (0, -1)^\top$, and a linear output $y = v^\top h$ with $v = (2, 1)^\top$. Which of the following is/are TRUE?`,
+  options: ['The output y is 3.', 'The first hidden unit outputs 0.', 'The network has 4 weights in total, not counting biases.', 'If ReLU were replaced by the identity function, y would be 1.'],
+  answer: ['A', 'B', 'D'],
   hints: ['Compute Wx + c first.', 'ReLU sets negative entries to 0.'],
-  sol: R`$Wx = (-1, 4)$, plus c: $(-1, 3)$. ReLU: $(0, 3)$. $y = 2 \cdot 0 + 1 \cdot 3 = \mathbf{3}$.` },
+  sol: R`$Wx + c = (-1, 3)$; ReLU gives $(0, 3)$ (B true); $y = 0 + 3 = 3$ (A true). Weights: 4 in W + 2 in v = 6 (C false). With identity, $y = 2(-1) + 3 = 1$ (D true) → **A, B, D**.` },
 
 { id: 'p27-da-62', qno: 62, papers: P, subject: 'ml', topic: 'Model selection: cross-validation', type: 'MSQ', marks: 2, ...M,
   q: R`Which of the following statements about cross-validation is/are TRUE?`,
@@ -365,11 +384,12 @@ HAVING COUNT(*) >= 2 AND AVG(salary) > 12;
   hints: ['Each fold is held out once.', 'Larger k lowers bias but the training sets overlap more.'],
   sol: R`(A), (B), (C) are true. (D) False: larger k lowers bias, but the estimate's variance can rise because the k models are trained on nearly the same data → **A, B, C**.` },
 
-{ id: 'p27-da-63', qno: 63, papers: P, subject: 'ai', topic: 'Adversarial search: alpha–beta pruning', type: 'NAT', marks: 2, ...M,
-  q: R`A game tree has a MAX root with two MIN children. The left MIN node has leaves 3 and 5 (left to right); the right MIN node has leaves 2 and 9. With alpha–beta pruning and left-to-right evaluation, the number of leaves that are **not** evaluated is ________.`,
-  answer: [1, 1],
-  hints: ['After the left subtree, the root knows it can get at least 3 (α = 3).', 'As soon as the right MIN node sees a value ≤ α, MAX will not choose it.'],
-  sol: R`Left MIN = 3 → α = 3. Right MIN sees 2 ≤ 3 → prune the leaf 9. **1** leaf is not evaluated (root value 3).` },
+{ id: 'p27-da-63', qno: 63, papers: P, subject: 'ai', topic: 'Adversarial search: alpha–beta pruning', type: 'MSQ', marks: 2, ...M,
+  q: R`A game tree has a MAX root with two MIN children. The left MIN node has leaves 3 and 5 (left to right); the right MIN node has leaves 2 and 9. Alpha–beta pruning is applied with left-to-right evaluation. Which of the following is/are TRUE?`,
+  options: ['Alpha–beta pruning can change the value computed at the root.', 'The value at the root is 3.', 'If the right MIN node\'s leaves were in the order 9, 2, no leaf would be pruned.', 'Exactly one leaf is not evaluated.'],
+  answer: ['B', 'C', 'D'],
+  hints: ['After the left subtree, the root knows it can get at least 3 (α = 3).', 'The right MIN node is cut off as soon as it sees a value ≤ α.'],
+  sol: R`Left MIN = 3, so α = 3. Right MIN sees 2 ≤ 3 → leaf 9 is pruned (D true); root = 3 (B true). In the order 9, 2, the first leaf 9 > 3 gives no cut-off, so both are evaluated (C true). Pruning never changes the root value (A false) → **B, C, D**.` },
 
 { id: 'p27-da-64', qno: 64, papers: P, subject: 'ai', topic: 'Bayesian networks: d-separation', type: 'MSQ', marks: 2, ...M,
   q: R`A Bayesian network has edges A → C, B → C and C → D. Which of the following independence statements is/are implied by the network structure?`,

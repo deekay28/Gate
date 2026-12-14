@@ -12,7 +12,8 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 | **Timed mock tests** | Full-length mock (GA + subject, GATE proportions), Quick 10, subject-wise tests. Uses a GATE-style question palette with *mark for review*, auto-submit when time runs out, and real GATE marking (−1/3 or −2/3 for wrong MCQs, no negative marks for MSQ/NAT). Results are broken down by subject, with a full review. |
 | **Previous-year papers** | Real GATE papers as timed tests, with the official answer keys and a step-by-step solution for every question. CS: 2007–2026 (31 papers). DA: 2024–2026. Papers from 2011 onwards use the official keys. 2007–2010 have no official key, so their answers are worked out and labelled "worked answers". |
 | **Patterns & tricks** | Every previous-year question is sorted into one of 127 recurring question patterns (GA, Engineering Maths, each CS and DA subject). For each pattern the Tricks tab shows how often it was asked, in which years, the marks it carried, a 🔥 tag if it keeps appearing in recent papers, and a trick card: how to spot it, the shortcut steps, a worked example and the usual trap. One tap practises all past questions of that pattern; on any question, the ⚡ Trick button shows its card. |
-| **GATE 2027 predicted papers** | One full 65-question, 100-mark paper each for CS and DA, written for GATE 2027 (organised by IIT Madras). They follow the real paper's layout and weight the patterns that repeat most, plus the topics added to the 2027 CS syllabus. Every question has hints and a full solution. These are original questions, not leaked or official ones. |
+| **GATE 2027 predicted papers** | Five full 65-question, 100-mark papers written for GATE 2027 (organised by IIT Madras), one per session: CS1, CS2, CS3, DA1 and DA2. Each has the real paper's type mix (30 MCQ, 17 MSQ, 18 NAT), weights the patterns that repeat most, and covers the topics added to the 2027 CS syllabus. Every question has hints and a full solution. These are original questions, not leaked or official ones. |
+| **Print / save as PDF** | Every list can be printed or saved as a PDF: a previous-year paper, a predicted paper, any question-bank filter (subject, topic, type, pattern, got wrong, bookmarked), a single question, a test with your answers, the trick cards, the flashcards and the syllabus. Choose the answer, hints and solution under each question, an answer key at the end, or questions only. In the Android app, Print opens the same page in the phone's browser, where Print → Save as PDF works. |
 | **Syllabus tracker** | The full official CS and DA syllabus (2027 version from IIT Madras, with new topics marked), with approximate marks per subject, topic checkboxes and progress bars. |
 | **Flashcards** | 68 formula and key-fact cards with spaced repetition (Leitner boxes). |
 | **Study timer** | Start/stop timer per subject, today's time, a 7-day chart and all-time totals by subject. |
@@ -22,10 +23,10 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 
 | Paper | Previous-year questions | Practice questions | Flashcards |
 |---|---|---|---|
-| CS | 1985 (31 papers: 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 + 65 predicted (GATE 2027) | 40 |
-| DA | 195 (2024, 2025, 2026) | 78 + 65 predicted (GATE 2027) | 32 |
+| CS | 1985 (31 papers: 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 + 3 predicted papers (CS1–CS3, 195 questions) | 40 |
+| DA | 195 (2024, 2025, 2026) | 78 + 2 predicted papers (DA1–DA2, 130 questions) | 32 |
 
-The 10 General Aptitude questions of the predicted papers are shared by CS and DA.
+The General Aptitude section of predicted set 1 is shared by CS1 and DA1, and set 2's by CS2 and DA2; CS3 has its own. Sets 2 and 3 are generated from compact specs: edit `tools/predicted/setN.py`, then run `python3 tools/gen-predicted.py 2 3` (it also shuffles which letter is the correct MCQ option).
 
 **Previous-year questions** are shown as crops of the official question papers, so diagrams and maths look exactly as in the exam. Answers are checked against the **official answer keys** (including "marks to all" and multiple accepted answers). Hints and step-by-step solutions were written for GateMentor. Where no official key exists (GATE 2010 and earlier), the answers were worked out and the app labels them "worked answers".
 

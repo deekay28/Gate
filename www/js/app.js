@@ -51,6 +51,7 @@
     chart: '<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
     archive: '<svg viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v11h14V9M10 13h4"/></svg>',
     bolt: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+    print: '<svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 18H4v-8h16v8h-3M7 14h10v7H7z"/></svg>',
     star: '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>'
   }[name] || '');
 
@@ -90,7 +91,7 @@
     const name = parts[0] || 'home';
     (routes[name] || routes.home)(parts.slice(1), params);
     document.body.classList.toggle('in-test', name === 'test' && !!S.activeTest);
-    const tab = { home: 'home', practice: 'practice', q: 'practice', tests: 'tests', test: 'tests', result: 'tests', pyq: 'tests', syllabus: 'syllabus', cards: 'cards', timer: 'home', progress: 'home', patterns: 'patterns' }[name] || 'home';
+    const tab = { home: 'home', practice: 'practice', q: 'practice', tests: 'tests', test: 'tests', result: 'tests', pyq: 'tests', syllabus: 'syllabus', cards: 'cards', timer: 'home', progress: 'home', patterns: 'patterns', print: 'home' }[name] || 'home';
     $$('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab));
     $$('.paper-switch button').forEach((b) => b.classList.toggle('on', b.dataset.paper === S.paper));
     math();
@@ -125,7 +126,7 @@
       </div>
       <div class="features">
         ${feature('#/tests', 'test', 'Need exam practice?', 'Take timed GATE-pattern mock tests', lastTest ? `Last: ${lastTest.score.toFixed(2)}/${lastTest.max}` : '')}
-        ${feature('#/tests', 'star', 'What could GATE 2027 ask?', 'Full predicted paper in IIT Madras style', 'New')}
+        ${feature('#/tests', 'star', 'What could GATE 2027 ask?', `${predSets().length} predicted papers in IIT Madras style`, 'New')}
         ${feature('#/patterns', 'bolt', 'Which questions keep repeating?', 'Patterns & shortcut tricks from every past paper')}
         ${feature('#/pyq', 'archive', 'Want past papers?', 'Previous-year questions by year')}
         ${feature('#/syllabus', 'list', 'Lost in the syllabus?', 'Track every topic, with weightage')}
@@ -143,18 +144,25 @@
 
   /* ================= PRACTICE LIST ================= */
   let practiceList = [];
-  routes.practice = (_, p) => {
-    const f = { subject: p.subject || '', type: p.type || '', source: p.source || '', status: p.status || '', topic: p.topic || '', paperset: p.paperset || '', pattern: p.pattern || '' };
+  const FILTER_KEYS = ['subject', 'type', 'source', 'status', 'topic', 'paperset', 'pattern', 'mock'];
+  function filterQs(f) {
     let qs = allQ();
     if (f.subject) qs = qs.filter((q) => q.subject === f.subject);
     if (f.topic) qs = qs.filter((q) => q.topic === f.topic);
     if (f.pattern) qs = qs.filter((q) => GM.patternOf(q) === f.pattern);
     if (f.type) qs = qs.filter((q) => q.type === f.type);
-    if (f.paperset) qs = qs.filter((q) => `${q.year}-${q.set || 1}` === f.paperset).sort((a, b) => a.qno - b.qno);
+    if (f.paperset) qs = qs.filter((q) => q.source === 'pyq' && `${q.year}-${q.set || 1}` === f.paperset).sort((a, b) => a.qno - b.qno);
+    if (f.mock) qs = qs.filter((q) => q.mock === 'gate2027' && String(q.set || 1) === String(f.mock)).sort((a, b) => a.qno - b.qno);
     if (f.source) qs = qs.filter((q) => q.source === f.source);
     if (f.status === 'new') qs = qs.filter((q) => !S.attempts[q.id]);
     if (f.status === 'wrong') qs = qs.filter((q) => S.attempts[q.id] && !S.attempts[q.id].ok);
     if (f.status === 'starred') qs = qs.filter((q) => S.bookmarks.includes(q.id));
+    return qs;
+  }
+  const qsOf = (f) => new URLSearchParams(Object.entries(f).filter(([, v]) => v)).toString();
+  routes.practice = (_, p) => {
+    const f = Object.fromEntries(FILTER_KEYS.map((k) => [k, p[k] || '']));
+    const qs = filterQs(f);
     practiceList = qs.map((q) => q.id);
     const topics = f.subject ? [...new Set(allQ().filter((q) => q.subject === f.subject).map((q) => q.topic))] : [];
     const sel = (name, opts, cur) => `<select data-f="${name}">${opts.map(([v, t]) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>`;
@@ -171,7 +179,7 @@
       </div>
       <div class="row" style="margin-bottom:12px">
         <span class="muted small">${qs.length} question${qs.length === 1 ? '' : 's'}</span><span class="spacer"></span>
-        ${qs.length ? `<a class="btn sm accent" href="#/q/${shuffle(practiceList)[0]}">Random question</a><a class="btn sm primary" href="#/q/${practiceList[0]}">Start</a>` : ''}
+        ${qs.length ? `<a class="btn sm" href="#/print?${qsOf(f)}">${icon('print')} Print</a><a class="btn sm accent" href="#/q/${shuffle(practiceList)[0]}">Random question</a><a class="btn sm primary" href="#/q/${practiceList[0]}">Start</a>` : ''}
       </div>
       <div class="qlist">${qs.map((q) => {
         const a = S.attempts[q.id];
@@ -200,6 +208,7 @@
       view.innerHTML = `
         <div class="row" style="margin-bottom:8px"><a class="btn sm ghost" href="#/practice?subject=${q.subject}">‹ ${esc(subjName(q.subject))}</a><span class="spacer"></span>
           <span class="muted small">${idx + 1} / ${practiceList.length}</span>
+          <a class="btn sm ghost iconbtn" href="#/print?ids=${q.id}" title="Print this question">${icon('print')}</a>
           <button class="star ${S.bookmarks.includes(q.id) ? 'on' : ''}" id="star" title="Bookmark">★</button></div>
         <div class="card">
           ${questionMeta(q)}
@@ -244,9 +253,12 @@
     : `<div class="qtext">${fmt(q.q)}</div>`;
   view.addEventListener('click', (e) => { const box = e.target.closest('.qimgs'); if (box) box.classList.toggle('zoom'); });
   const toggleBookmark = (id) => { const i = S.bookmarks.indexOf(id); i >= 0 ? S.bookmarks.splice(i, 1) : S.bookmarks.push(id); save(); };
+  const predLabel = (set, paper = S.paper) => `${paper}${set}`;
+  const predSets = () => [...new Set(allQ().filter((q) => q.mock === 'gate2027' && q.subject !== 'ga').map((q) => q.set || 1))].sort();
+  const PRED_DATES = { CS: { 1: '6 Feb 2027 (forenoon)', 2: '6 Feb 2027 (afternoon)', 3: '7 Feb 2027' }, DA: { 1: '14 Feb 2027 (forenoon)', 2: '14 Feb 2027 (afternoon)' } };
   const questionMeta = (q) => `<div class="qmeta"><span class="chip navy">${esc(subjName(q.subject))}</span><span class="chip">${esc(q.topic)}</span>
     <span class="chip">${q.type}${q.type === 'MSQ' ? ' · one or more' : q.type === 'NAT' ? ' · type the value' : ''}</span><span class="chip">${q.marks} mark${q.marks > 1 ? 's' : ''}</span>
-    ${q.source === 'pyq' ? `<span class="chip saffron">GATE ${q.year}${q.set ? ' · set ' + q.set : ''}${q.label ? ' · ' + q.label : q.qno ? ' · Q' + q.qno : ''} · ${q.keySource === 'worked' ? 'worked-out answer (no official key)' : 'official key'}</span>` : q.mock === 'gate2027' ? `<span class="chip saffron">GATE 2027 predicted · Q${q.qno} (IIT Madras style, not official)</span>` : '<span class="chip saffron">GATE-style practice</span>'}</div>`;
+    ${q.source === 'pyq' ? `<span class="chip saffron">GATE ${q.year}${q.set ? ' · set ' + q.set : ''}${q.label ? ' · ' + q.label : q.qno ? ' · Q' + q.qno : ''} · ${q.keySource === 'worked' ? 'worked-out answer (no official key)' : 'official key'}</span>` : q.mock === 'gate2027' ? `<span class="chip saffron">GATE 2027 predicted · ${predLabel(q.set || 1)} · Q${q.qno} (IIT Madras style, not official)</span>` : '<span class="chip saffron">GATE-style practice</span>'}</div>`;
 
   function answerInput(q, resp, locked, reveal = locked) {
     if (q.type === 'NAT') {
@@ -283,8 +295,9 @@
       <h2>Mock tests — GATE ${S.paper}</h2>
       <p class="muted small">GATE rules: MCQ wrong answers cost 1/3 (1-mark) or 2/3 (2-mark); no negative marks for MSQ and NAT. The timer runs, and the test submits itself when time is up.</p>
       <div class="card predicted"><h3>${icon('star')} GATE 2027 predicted paper (${S.paper})</h3>
-        <p class="small muted">65 new questions written for GATE 2027, which IIT Madras is organising. Same pattern as the real paper (GA 15 marks + ${S.paper === 'CS' ? 'Engineering Maths and CS 85 marks' : 'DA 85 marks'}; ${(() => { const t = {}; allQ().filter((q) => q.mock === 'gate2027').forEach((q) => { t[q.type] = (t[q.type] || 0) + 1; }); return Object.entries(t).map(([k, v]) => v + ' ' + k).join(', '); })()}), built on the patterns that repeat most and ${S.paper === 'CS' ? 'on topics new to the 2027 syllabus (control-unit design, memory interfacing, tabular minimisation)' : 'on the unchanged DA syllabus'}. 3 hours. These are not official questions.</p>
-        <button class="btn primary" data-start="predicted">Start predicted paper</button></div>
+        <p class="small muted">${predSets().length} full papers (65 questions each) written for GATE 2027, which IIT Madras is organising, one for each ${S.paper} session. Same pattern as the real paper (GA 15 marks + ${S.paper === 'CS' ? 'Engineering Maths and CS 85 marks' : 'DA 85 marks'}; ${(() => { const t = {}; allQ().filter((q) => q.mock === 'gate2027' && (q.set || 1) === 1).forEach((q) => { t[q.type] = (t[q.type] || 0) + 1; }); return Object.entries(t).map(([k, v]) => v + ' ' + k).join(', ') + ' per paper'; })()}), built on the patterns that repeat most and ${S.paper === 'CS' ? 'on topics new to the 2027 syllabus (control-unit design, memory interfacing, tabular minimisation)' : 'on the unchanged DA syllabus'}. 3 hours. These are not official questions.</p>
+        <table class="simple predsets">${predSets().map((st) => `<tr><td><b>${predLabel(st)}</b><br><span class="small muted">like the ${esc(PRED_DATES[S.paper]?.[st] || '')} session</span></td>
+          <td style="white-space:nowrap;text-align:right"><button class="btn sm primary" data-pred="${st}">Start</button> <a class="btn sm" href="#/practice?mock=${st}">Practise</a> <a class="btn sm" href="#/print?mock=${st}">${icon('print')} Print</a></td></tr>`).join('')}</table></div>
       <div class="grid two">
         <div class="card"><h3>Full-length mock</h3><p class="small muted">GA + subject questions in GATE proportion. Time is scaled to the number of questions (GATE gives 180 min for 65).</p>
           <button class="btn primary" data-start="full">Start full mock</button></div>
@@ -300,6 +313,7 @@
         ${hist.map((t) => `<tr><td>${esc(t.title)}</td><td>${new Date(t.finishedAt).toLocaleDateString()}</td><td><b>${t.score.toFixed(2)}</b> / ${t.max}</td><td><a href="#/result/${t.i}">Review</a></td></tr>`).join('')}</table></div>`
         : '<div class="empty card">No tests taken yet. Start one above!</div>'}`;
     $$('[data-start]').forEach((b) => b.addEventListener('click', () => startTest(b.dataset.start, $('#subjSel')?.value)));
+    $$('[data-pred]').forEach((b) => b.addEventListener('click', () => startTest('predicted', null, null, +b.dataset.pred)));
   };
 
   function pickFull() {
@@ -315,7 +329,7 @@
     if (kind === 'full') { qs = pickFull(); title = `Full mock (${S.paper})`; dur = Math.round((180 * 60 * qs.length) / 65); }
     else if (kind === 'quick') { qs = shuffle(allQ()).slice(0, 10); title = `Quick 10 (${S.paper})`; dur = 25 * 60; }
     else if (kind === 'subject') { qs = shuffle(allQ().filter((q) => q.subject === subject)).slice(0, 15); title = `${subjName(subject)} test`; dur = qs.length * 180; }
-    else if (kind === 'predicted') { qs = allQ().filter((q) => q.mock === 'gate2027').sort((a, b) => a.qno - b.qno); title = `GATE 2027 predicted paper (${S.paper})`; dur = 180 * 60; }
+    else if (kind === 'predicted') { qs = filterQs({ mock: set || 1 }); title = `GATE 2027 predicted paper ${predLabel(set || 1)}`; dur = 180 * 60; }
     else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${set > 1 || allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = 180 * 60; } // every GATE paper, whatever its length (60, 65 or 85 questions), ran for 3 hours
     if (!qs || !qs.length) { toast('No questions available for this test yet.'); return; }
     S.activeTest = { paper: S.paper, title, qids: qs.map((q) => q.id), dur, startedAt: Date.now(), resp: {}, marked: {}, seen: { 0: true }, cur: 0 };
@@ -412,7 +426,7 @@
       </div>
       <div class="card"><h3>By subject</h3><table class="simple"><tr><th>Subject</th><th>✓</th><th>✗</th><th>–</th><th>Marks</th></tr>
         ${Object.entries(t.per).map(([s, p]) => `<tr><td>${esc(subjName(s))}</td><td>${p.right}</td><td>${p.wrong}</td><td>${p.skip}</td><td>${(Math.round(p.score * 100) / 100)} / ${p.max}</td></tr>`).join('')}</table></div>
-      <div class="row" style="margin-bottom:10px"><h3 style="margin:0">Review answers</h3><span class="spacer"></span><a class="btn sm" href="#/tests">Back to tests</a></div>
+      <div class="row" style="margin-bottom:10px"><h3 style="margin:0">Review answers</h3><span class="spacer"></span><a class="btn sm" href="#/print?test=${i}">${icon('print')} Print</a><a class="btn sm" href="#/tests">Back to tests</a></div>
       ${qs.map((q, n) => {
         const r = t.resp[q.id]; const ok = isCorrect(q, r); const s = scoreOf(q, r);
         return `<details class="subject"><summary><span class="chip ${ok === null ? '' : ok ? 'ok' : 'bad'}">${ok === null ? '–' : ok ? '✓' : '✗'}</span><span class="name">Q${n + 1}. ${esc(qPlain(q).slice(0, 70))}…</span><span class="chip">${s > 0 ? '+' : ''}${Math.round(s * 100) / 100}</span></summary>
@@ -435,7 +449,7 @@
       ${papersAdded.length ? `<div class="card" style="padding:6px 12px"><table class="simple"><tr><th>Paper</th><th>Qs</th><th></th></tr>
       ${papersAdded.map((k) => { const [y, st] = k.split('-').map(Number); const n = pyqs.filter((q) => q.year === y && (q.set || 1) === st).length;
         const multi = st > 1 || papersAdded.some((o) => o !== k && o.startsWith(y + '-')); const worked = pyqs.some((q) => q.year === y && (q.set || 1) === st && q.keySource === 'worked');
-        return `<tr><td><b>GATE ${y}</b>${multi ? ` · Set ${st}` : ''}${worked ? ' <span class="chip">worked answers</span>' : ''}</td><td>${n}</td><td style="white-space:nowrap"><button class="btn sm primary" data-y="${y}" data-s="${st}">Test</button> <a class="btn sm" href="#/practice?source=pyq&paperset=${k}">Practise</a></td></tr>`; }).join('')}
+        return `<tr><td><b>GATE ${y}</b>${multi ? ` · Set ${st}` : ''}${worked ? ' <span class="chip">worked answers</span>' : ''}</td><td>${n}</td><td style="white-space:nowrap"><button class="btn sm primary" data-y="${y}" data-s="${st}">Test</button> <a class="btn sm" href="#/practice?source=pyq&paperset=${k}">Practise</a> <a class="btn sm" href="#/print?paperset=${k}" title="Print with answers">${icon('print')}</a></td></tr>`; }).join('')}
       </table></div>` : '<div class="card empty">No previous-year papers added yet.</div>'}
       ${missing.length ? `<p class="small muted">Coming next: ${missing.join(', ')}.</p>` : ''}`;
     $$('[data-y]').forEach((b) => b.addEventListener('click', () => startTest('pyq', null, +b.dataset.y, +b.dataset.s)));
@@ -479,6 +493,7 @@
       <div class="filters">
         ${sel('subject', [['', 'All subjects'], ...subjects().filter((s) => pats.some((x) => x.p.subject === s.id)).map((s) => [s.id, s.name])], subject)}
         ${sel('sort', [['freq', 'Most questions first'], ['marks', 'Most marks first'], ['recent', 'Most recent first']], sort)}
+        <a class="btn sm" href="#/print?what=tricks${subject ? '&subject=' + subject : ''}">${icon('print')} Print tricks</a>
       </div>
       ${list.map((x) => {
         const n = practiceN(x.p.id);
@@ -490,7 +505,8 @@
           <div class="years-lbl small muted"><span>${years[0]}</span><span>last asked ${x.lastYear}</span><span>${years[years.length - 1]}</span></div>
           ${trickHtml(x.p.id)}
           <div class="row" style="margin-top:10px"><a class="btn sm primary" href="#/practice?source=pyq&pattern=${x.p.id}">Practise ${x.qs.length} past questions</a>
-          ${n ? `<a class="btn sm" href="#/practice?source=practice&pattern=${x.p.id}">${n} GATE-style questions</a>` : ''}</div>
+          ${n ? `<a class="btn sm" href="#/practice?source=practice&pattern=${x.p.id}">${n} GATE-style questions</a>` : ''}
+          <a class="btn sm" href="#/print?source=pyq&pattern=${x.p.id}">${icon('print')} Print</a></div>
         </div></details>`;
       }).join('') || '<div class="empty">No patterns for this subject.</div>'}`;
     $$('select[data-p]').forEach((s) => s.addEventListener('change', () => {
@@ -498,6 +514,114 @@
       location.hash = '#/patterns?' + new URLSearchParams(Object.entries(n).filter(([, v]) => v)).toString();
     }));
     if (prm.open) setTimeout(() => document.getElementById('pt-' + prm.open)?.scrollIntoView({ block: 'start' }), 50);
+  };
+
+  /* ================= PRINT / SAVE AS PDF ================= */
+  const LIVE_URL = 'https://deekay28.github.io/Gate/';
+  const isNative = () => !!(window.Capacitor && (typeof Capacitor.isNativePlatform === 'function' ? Capacitor.isNativePlatform() : Capacitor.platform && Capacitor.platform !== 'web'));
+  function printTrick(id) {
+    const t = GM.tricks && GM.tricks[id];
+    if (!t) return '';
+    return `<div class="trick"><p><b>Spot it:</b> ${fmtT(t.spot)}</p><ul>${t.trick.map((b) => `<li>${fmtT(b)}</li>`).join('')}</ul>
+      <div class="ex"><b>Example.</b> ${fmtT(t.ex.q)}<p><b>Answer.</b> ${fmtT(t.ex.a)}</p></div><p class="trap"><b>Trap:</b> ${fmtT(t.trap)}</p></div>`;
+  }
+  function printQuestions(p) {
+    let qs, title, test = null;
+    const f = Object.fromEntries(FILTER_KEYS.map((k) => [k, p[k] || '']));
+    if (p.test != null && p.test !== '') {
+      test = S.tests[+p.test];
+      if (!test) return { title: 'Test not found', qs: [] };
+      qs = test.qids.map(qById).filter(Boolean); title = `${test.title} — with your answers (score ${test.score.toFixed(2)} / ${test.max})`;
+    } else if (p.ids) {
+      qs = p.ids.split(',').map(qById).filter(Boolean);
+      title = qs.length === 1 ? `${qs[0].source === 'pyq' ? `GATE ${qs[0].year}${qs[0].set ? ' · Set ' + qs[0].set : ''} · Q${qs[0].qno}` : qs[0].mock ? `GATE 2027 predicted ${predLabel(qs[0].set || 1)} · Q${qs[0].qno}` : 'Practice question'} — ${qs[0].topic}` : `${qs.length} questions`;
+    } else {
+      qs = filterQs(f);
+      if (f.paperset) { const [y, st] = f.paperset.split('-'); title = `GATE ${S.paper} ${y} · Set ${st} — previous-year paper`; }
+      else if (f.mock) title = `GATE 2027 predicted paper ${predLabel(f.mock)} (IIT Madras style, not official)`;
+      else {
+        const bits = [f.pattern && patternById(f.pattern) ? 'Pattern: ' + patternById(f.pattern).name : '', f.subject ? subjName(f.subject) : '', f.topic, f.type,
+          f.source === 'pyq' ? 'previous-year questions' : f.source === 'practice' ? 'GATE-style practice' : '', { new: 'not attempted', wrong: 'got wrong', starred: 'bookmarked' }[f.status] || ''].filter(Boolean);
+        title = `Question bank — GATE ${S.paper}${bits.length ? ' · ' + bits.join(' · ') : ' · all questions'}`;
+      }
+    }
+    return { qs, title, test };
+  }
+  routes.print = (_, p) => {
+    if (p.paper && GM.papers[p.paper] && p.paper !== S.paper) { S.paper = p.paper; save(); }
+    const what = p.what || 'questions';
+    const ans = p.ans || 'below', showHints = p.hints !== '0', showSol = p.sol !== '0';
+    let title = '', body = '', count = 0, marks = 0, imgs = false;
+    if (what === 'tricks') {
+      const { years, pats } = patternStats();
+      const list = pats.filter((x) => !p.subject || x.p.subject === p.subject).sort((a, b) => b.qs.length - a.qs.length);
+      count = list.length; title = `Patterns & tricks — GATE ${S.paper}${p.subject ? ' · ' + subjName(p.subject) : ''}`;
+      body = list.map((x, i) => `<article class="pq"><div class="pq-h"><b>${i + 1}. ${esc(x.p.name)}</b><span class="pq-meta">${esc(subjName(x.p.subject))} · asked in ${x.ys.size} of ${years.length} years (${years[0]}–${years[years.length - 1]}) · ${x.qs.length} questions · ${x.marks} marks · last asked ${x.lastYear}</span></div>${printTrick(x.p.id)}</article>`).join('');
+    } else if (what === 'cards') {
+      const list = cards().filter((c) => !p.subject || c.subject === p.subject);
+      count = list.length; title = `Formula flashcards — GATE ${S.paper}${p.subject ? ' · ' + subjName(p.subject) : ''}`;
+      body = `<table class="pcards"><tr><th>#</th><th>Question / prompt</th><th>Answer</th></tr>${list.map((c, i) => `<tr><td>${i + 1}</td><td>${fmt(c.front)}<div class="small muted">${esc(subjName(c.subject))}</div></td><td>${fmt(c.back)}</td></tr>`).join('')}</table>`;
+    } else if (what === 'syllabus') {
+      title = `Syllabus — GATE ${S.paper} (${esc(paper().name)})`; count = subjects().length;
+      body = subjects().map((sb) => `<article class="pq"><div class="pq-h"><b>${esc(sb.name)}</b><span class="pq-meta">~${sb.weight} marks</span></div>${sb.note ? `<p class="small">${esc(sb.note)}</p>` : ''}
+        <ul class="psyl">${sb.topics.map((t, i) => `<li class="${S.syl[`${S.paper}:${sb.id}:${i}`] ? 'done' : ''}">${esc(t)}</li>`).join('')}</ul></article>`).join('');
+    } else {
+      const r = printQuestions(p); title = r.title; count = r.qs.length; marks = r.qs.reduce((a, q) => a + q.marks, 0);
+      const ansBlock = (q, n) => {
+        const r2 = r.test ? r.test.resp[q.id] : undefined;
+        return `<div class="pa"><p><b>Answer${n ? ' to Q.' + n : ''}:</b> ${esc(answerText(q))}${r.test ? ` &nbsp;·&nbsp; <b>Your answer:</b> ${esc(respText(q, r2))} ${(() => { const ok = isCorrect(q, r2); return ok === null ? '(not attempted)' : ok ? '✓' : '✗'; })()}` : ''}${q.source === 'pyq' && q.keySource === 'worked' ? ' <span class="small">(worked answer — no official key)</span>' : ''}</p>
+          ${showHints ? q.hints.map((h, k) => `<p class="ph"><b>Hint ${k + 1}.</b> ${fmt(h)}</p>`).join('') : ''}
+          ${showSol ? `<div class="ps"><b>Solution.</b> ${fmt(q.sol)}</div>` : ''}</div>`;
+      };
+      body = r.qs.map((q, i) => {
+        const n = i + 1; if (q.imgs && q.imgs.length) imgs = true;
+        const src = q.source === 'pyq' ? `GATE ${q.year}${q.set ? ' set ' + q.set : ''} ${q.label || 'Q' + q.qno}` : q.mock ? `2027 predicted ${predLabel(q.set || 1)} Q${q.qno}` : 'practice';
+        return `<article class="pq"><div class="pq-h"><b>Q.${n}</b><span class="pq-meta">${esc(subjName(q.subject))} · ${esc(q.topic)} · ${q.type} · ${q.marks} mark${q.marks > 1 ? 's' : ''} · ${esc(src)}</span></div>
+          ${q.imgs && q.imgs.length ? q.imgs.map((u) => `<img class="pq-img" src="${esc(u)}" alt="question ${n}">`).join('') : `<div class="qtext">${fmt(q.q)}</div>`}
+          ${q.options && !(q.imgs && q.imgs.length) ? `<ol class="pq-opts">${q.options.map((o, k) => `<li><b>(${L[k]})</b> ${fmt(o)}</li>`).join('')}</ol>` : ''}
+          ${q.type === 'MSQ' ? '<p class="small muted">One or more options may be correct.</p>' : q.type === 'NAT' && !(q.imgs && q.imgs.length) ? '<p class="small muted">Answer: ____________</p>' : ''}
+          ${ans === 'below' ? ansBlock(q) : ''}</article>`;
+      }).join('');
+      if (ans === 'end' && r.qs.length) {
+        body += `<h2 class="pbreak">Answer key</h2><table class="pkey">${r.qs.map((q, i) => `<tr><td>Q.${i + 1}</td><td>${esc(answerText(q))}</td></tr>`).join('')}</table>`;
+        if (showHints || showSol) body += `<h2>Hints and solutions</h2>` + r.qs.map((q, i) => `<article class="pq">${ansBlock(q, i + 1)}</article>`).join('');
+      }
+    }
+    const isQ = what === 'questions';
+    const opt = (k, v) => `#/print?${qsOf({ ...p, [k]: v })}`;
+    const native = isNative();
+    view.innerHTML = `
+      <div class="no-print card printbar">
+        <div class="row"><b>${icon('print')} Print / save as PDF</b><span class="spacer"></span><a class="btn sm ghost" href="javascript:history.back()">‹ Back</a></div>
+        ${isQ ? `<div class="row" style="margin-top:8px">
+          <select id="pAns"><option value="below"${ans === 'below' ? ' selected' : ''}>Answer below each question</option><option value="end"${ans === 'end' ? ' selected' : ''}>Answer key at the end</option><option value="none"${ans === 'none' ? ' selected' : ''}>Questions only (no answers)</option></select>
+          <label class="small"><input type="checkbox" id="pHints" ${showHints ? 'checked' : ''} ${ans === 'none' ? 'disabled' : ''}> Hints</label>
+          <label class="small"><input type="checkbox" id="pSol" ${showSol ? 'checked' : ''} ${ans === 'none' ? 'disabled' : ''}> Solutions</label></div>` : ''}
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="doPrint">${native ? 'Open in browser to print / save PDF' : 'Print / Save as PDF'}</button>
+          <span class="small muted">${native ? 'Opens this page in your phone\'s browser, where Print → Save as PDF works.' : 'In the print dialog, choose <b>Save as PDF</b> as the printer to download a PDF.'}${count > 300 ? ` This is a long document (${count} items), so it can take a while to prepare.` : ''}</span></div>
+      </div>
+      <div class="printdoc">
+        <header class="phead"><div class="small muted">GateMentor · GATE ${S.paper} · ${new Date().toLocaleDateString()}</div><h1>${esc(title)}</h1>
+          <div class="small muted">${count} ${what === 'tricks' ? 'patterns' : what === 'cards' ? 'cards' : what === 'syllabus' ? 'subjects' : 'question' + (count === 1 ? '' : 's')}${isQ && count ? ` · ${marks} marks` : ''}</div></header>
+        ${body || '<div class="empty">Nothing to print for this selection.</div>'}
+      </div>`;
+    $('#pAns')?.addEventListener('change', (e) => { location.hash = opt('ans', e.target.value); });
+    $('#pHints')?.addEventListener('change', (e) => { location.hash = opt('hints', e.target.checked ? '' : '0'); });
+    $('#pSol')?.addEventListener('change', (e) => { location.hash = opt('sol', e.target.checked ? '' : '0'); });
+    $('#doPrint').addEventListener('click', async () => {
+      if (native) {
+        let q2 = { ...p, paper: S.paper };
+        if (what === 'questions' && (p.test != null || p.status)) { // progress lives on the phone: send the exact question list instead
+          q2 = { paper: S.paper, ans: p.ans, hints: p.hints, sol: p.sol, ids: printQuestions(p).qs.map((q) => q.id).join(',') };
+          if (p.test != null) toast('Your own answers stay in the app; the browser copy shows the questions and correct answers.');
+        }
+        location.href = LIVE_URL + '#/print?' + qsOf(q2);
+        return;
+      }
+      const pend = $$('.printdoc img').filter((im) => !im.complete);
+      if (pend.length) { toast(`Loading ${pend.length} images…`); await Promise.all(pend.map((im) => new Promise((res) => { im.onload = im.onerror = res; }))); }
+      window.print();
+    });
   };
 
   /* ================= SYLLABUS ================= */
@@ -510,7 +634,7 @@
     const subjQ = (id) => allQ().filter((q) => q.subject === id).length;
     view.innerHTML = `
       <h2>Syllabus — GATE ${S.paper}</h2>
-      <p class="muted small">${esc(paper().name)}. Tick topics as you finish them. "~marks" is the approximate weightage in recent papers.</p>
+      <div class="row"><p class="muted small" style="margin:0">${esc(paper().name)}. Tick topics as you finish them. "~marks" is the approximate weightage in recent papers.</p><span class="spacer"></span><a class="btn sm" href="#/print?what=syllabus">${icon('print')} Print</a></div>
       <div class="card"><div class="row"><b>Overall</b><span class="spacer"></span><b>${syllabusPct()}%</b></div><div class="progress" style="margin-top:8px"><i style="width:${syllabusPct()}%"></i></div></div>
       ${subjects().map((s) => {
         const done = s.topics.filter((_, i) => S.syl[`${S.paper}:${s.id}:${i}`]).length;
@@ -541,7 +665,7 @@
       view.innerHTML = `
         <h2>Flashcards — GATE ${S.paper}</h2>
         <div class="row" style="margin-bottom:6px"><select id="fsub"><option value="">All subjects (${cards().length})</option>${subjOpts.map((s) => `<option value="${s.id}" ${s.id === subject ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</select>
-          <span class="spacer"></span><span class="chip ok">${mastered}/${pool.length} mastered</span></div>
+          <span class="spacer"></span><a class="btn sm" href="#/print?what=cards${subject ? '&subject=' + subject : ''}">${icon('print')} Print</a><span class="chip ok">${mastered}/${pool.length} mastered</span></div>
         ${c ? `
         <div class="flash ${flipped ? 'flipped' : ''}" id="flash"><div class="inner">
           <div class="face front"><div>${fmt(c.front)}</div><small>${esc(subjName(c.subject))} · tap to flip</small></div>
