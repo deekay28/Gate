@@ -1,0 +1,276 @@
+## 1 | ga | Verbal Aptitude: analogy of intensity
+H: sick → infirm → moribund grows stronger in the same sense (ill → weak → near death).
+H: Find a word between "silly" and "daft" in foolishness.
+S: The chain needs a word for foolishness that sits between silly and daft. Of the options, only **vain** (futile, foolish) relates to foolishness; frown, fawn and vein do not → **(D)**.
+
+## 2 | ga | Spatial Aptitude: map colouring
+H: Look at the circle in the centre: it is split into 3 parts that all touch each other.
+H: Which region touches all three of them?
+S: The three central sectors are pairwise adjacent, so they need 3 colours. The region around them (the inner square) touches all three, so it needs a 4th colour. The remaining parts can be coloured with these 4 colours, alternating around the figure. The minimum is **4** → **(A)**.
+
+## 3 | ga | Quantitative Aptitude: counting with divisibility
+H: A number is divisible by 3 when its digit sum is.
+H: 1 + 3 + 4 + 6 + 7 = 21. Which single digit can you leave out?
+S: Leaving out d gives digit sum 21 − d, which must be divisible by 3, so d = 3 or 6. Each choice gives 4 distinct digits that can be arranged in $4! = 24$ ways. Total = 2 × 24 = **48** → **(B)**.
+
+## 4 | ga | Quantitative Aptitude: geometric series
+H: Separate the powers of 1/2 and the powers of 1/3.
+S: $2 + \left(\tfrac12 + \tfrac14 + \tfrac18 + \dots\right) + \left(\tfrac13 + \tfrac19 + \tfrac1{27} + \dots\right) = 2 + 1 + \tfrac12 = \mathbf{\tfrac72}$ → **(B)**.
+
+## 5 | ga | Data Interpretation: pie chart
+H: Percentages are of VALID votes only.
+S: Valid votes = 115000 − 5000 = 110000. B + C = 25% + 20% = 45%, and 0.45 × 110000 = **49,500** → **(B)**.
+
+## 6 | ga | Analytical Aptitude: inference
+H: The passage links the ability to digest milk to mutations in a gene.
+S: Only (D) follows: digestion of dairy milk came from a mutated gene. (A) and (B) are too strong, and (C) is not stated → **(D)**.
+
+## 7 | ga | Quantitative Aptitude: probability
+H: Choose which of the 3 children is the boy.
+S: $P = \binom31 \left(\tfrac12\right)^3 = \mathbf{\tfrac38}$ → **(A)**.
+
+## 8 | ga | Quantitative Aptitude: rates of return
+H: Write each person's year-end amount using r for fund A.
+S: Person 1: 10000(1 + r) + 40000 × 1.15 = 56000 + 10000r. Person 2: 20000(1 + r) + 30000 × 1.15 = 54500 + 20000r.
+The difference is 1500 − 10000r = 500, so r = 0.1 = **10%** → **(B)**.
+
+## 9 | ga | Spatial Aptitude: dice nets
+H: Faces seen together are adjacent; find the face never seen with 4.
+S: Adjacent to 4: 5, 1, 6, 3, so 2 is opposite 4. Adjacent to 6: 4, 3, 2, 5, so 1 is opposite 6. That leaves 5 opposite 3.
+In net (A) the strip 1-4-6-2 makes 1–6 and 4–2 opposite, and the flaps 5 and 3 on opposite sides make 5–3 opposite. All three pairs match → **(A)**. (B) puts 1 opposite 2, which is wrong.
+
+## 10 | ga | Spatial Aptitude: cross-sections
+H: The plane passes through both apexes, so it contains the common axis.
+S: Each cone is cut into an isosceles triangle, and the two triangles share the diameter of the base. Two congruent triangles joined along their base form a **rhombus** → **(A)**.
+
+## 11 | ps | Distributions: Poisson and normal
+H: Recall the mean and variance of each distribution.
+S: Poisson(λ) has mean = variance = λ. The standard normal has mean 0 and variance 1. Both are true → **(A)**.
+
+## 12 | ps | Probability: events
+H: With only 3 tosses, can there be at least 2 heads AND at least 2 tails?
+S: That would need at least 4 tosses, so $T \cap S = \emptyset$ and $P = \mathbf{0}$ → **(A)**.
+
+## 13 | la | Eigenvalues of a 2×2 matrix
+H: The characteristic polynomial is $\lambda^2 - (\text{trace})\lambda + \det$.
+S: trace = 3 and det = 2 + 3 = 5, so $\lambda^2 - 3\lambda + 5 = 0$. The discriminant is 9 − 20 < 0, so the eigenvalues are a **complex conjugate pair** → **(B)**.
+
+## 14 | pdsa | Graph search: DFS edge types
+H: In DFS of an undirected graph, every edge is either a tree edge or a back edge.
+S: The edge is explored first from u, the vertex closer to s. When DFS scans u's list and meets v for the first time on this edge, v is still unvisited, so v is discovered through u and (u, v) becomes a **tree edge**. Undirected DFS has no cross edges, and "gray" is a vertex colour, not an edge type → **(A)**.
+
+## 15 | calc | Optimization: second-derivative test
+H: f′ = 0 and f″ > 0 mean the curve is flat and bends upward there.
+S: By the second-derivative test, $x^*$ is a **local minimum**. It need not be global, for example when f has another lower valley → **(A)**.
+
+## 16 | pdsa | Data structures: matching
+H: FIFO → queue, LIFO → stack, fast lookup → ?
+S: FIFO ↔ queues, lookup ↔ hash tables, LIFO ↔ stacks: (p)-(ii), (q)-(iii), (r)-(i) → **(A)**.
+
+## 17 | ml | SVM: support vectors
+H: Plot the points: the positives are (1,0), (0,1), (2,2) and the negatives are (0,−1), (−1,0), (−2,−2).
+H: Try the line x + y = 0.
+S: For the positives, x + y = 1, 1, 4; for the negatives, x + y = −1, −1, −4. The maximum-margin boundary is x + y = 0, and the closest points on each side are $x_1, x_2$ (value 1) and $x_3, x_4$ (value −1). These four are the support vectors → **(D)**.
+
+## 18 | ml | Model types
+H: PCA has no labels; Naïve Bayes models P(x | y); logistic regression models P(y | x).
+S: PCA → dimensionality reduction; Naïve Bayes → generative; logistic regression → discriminative: (p)-(ii), (q)-(iii), (r)-(i) → **(C)**.
+
+## 19 | ml | k-means: cluster shapes
+H: Each k-means cluster is the set of points closest to its centroid, which is a convex region.
+S: A convex region that contains (1, 1) and (−1, 1) also contains the segment between them, including the midpoint (0, 1). The other points are not guaranteed → **(D)**.
+
+## 20 | ml | Naïve Bayes: parameter count
+H: You need the class prior plus, for each class, $P(x_i = 1 \mid y)$ for every attribute.
+S: Prior: 1 parameter (two classes). Conditionals: K attributes × 2 classes = 2K. Total **2K + 1** → **(B)**.
+
+## 21 | pdsa | Hashing: open addressing
+H: Inserting means probing until an empty slot is found, which is the same as an unsuccessful search.
+S: So the expected number of probes for an insertion is at most $\frac{1}{1-\alpha}$ → **(B)**.
+
+## 22 | ml | Fisher LDA
+H: Set the gradient of J(u) to zero.
+S: Setting $\nabla J = 0$ gives $S_B u = J(u) S_W u$, the generalized eigenvalue problem. With $S_W$ invertible, $S_W^{-1}S_B u^* = \lambda u^*$ → **(A)**.
+
+## 23 | ai | A* search: admissibility
+H: An admissible heuristic never overestimates the true cost h*.
+S: For non-negative $h_1, h_2 \le h^*$: $|h_1 - h_2| \le \max(h_1, h_2) \le h^*$, so it is admissible. A sum or product can exceed h*, and the ratio is unbounded → **(D)**.
+
+## 24 | ai | Bayesian networks: conditional independence
+H: Draw the network: U → W ← V, W → X, W → Y.
+H: W is a collider for U and V.
+S: Given W, X and Y are independent of each other and of U and V, so (A), (B) and (D) are true. But observing a collider makes its parents dependent (explaining away), so U and V are NOT independent given W. (C) is FALSE → **(C)**.
+
+## 25 | ai | Adversarial search: α–β pruning
+H: α is MAX's best guarantee so far; β is MIN's best guarantee so far.
+S: α = the **highest** value found for MAX along the path, and β = the **lowest** value found for MIN → **(C)**.
+
+## 26 | dbw | Relational algebra: set difference
+H: "Every Team name appears in Defender or Forward" means Team − (Defender ∪ Forward) is empty.
+S: $\Pi_{name}(Team) \setminus (\Pi_{name}(Defender) \cup \Pi_{name}(Forward)) = \phi$ → **(C)**.
+
+## 27 | dbw | Data preprocessing: z-score
+H: z = (x − mean) / standard deviation.
+S: z = (106000 − 96000) / 21000 = 10000 / 21000 ≈ **0.476** → **(B)**.
+
+## 28 | pdsa | Trees: reconstruction from traversals
+H: Inorder fixes left and right; in a full binary tree, every node has 0 or 2 children.
+S: Preorder + inorder and postorder + inorder determine any binary tree. For a **full** binary tree, preorder + postorder is also enough, because every internal node has exactly two children, so the split is never ambiguous. Inorder alone is not enough → **(A), (B), (C)**.
+
+## 29 | ai | Propositional logic: tautologies
+H: Look for an assignment that makes the premise true and the conclusion false.
+S: (A) x = F, y = T makes the premise true but y ⇒ x false, so it is not a tautology.
+(B) The premise forces x = T, so ¬x ⇒ y is true. (C) The premise forces y = T, so ¬x ⇒ y is true. (D) The premise forces x = T, so y ⇒ x is true → **(B), (C), (D)**.
+
+## 30 | pdsa | Quicksort: swaps
+H: The array is already sorted, and each pivot is the largest element left.
+S: With the last element as pivot, every other element is already on the correct side, and no element needs to move. Implementations that skip swapping an element with itself perform **0** swaps.
+
+## 31 | dbw | SQL: join with conditions
+H: Find the Jaipur IDs, then check RaidPoints > 200.
+S: Jaipur has IDs 2, 1 and 6, with RaidPoints 219, 250 and 215, all > 200. **3** rows.
+
+## 32 | pdsa | Deque operations
+H: Track the deque after each operation.
+S: [10] → [10, 32] → remove 10 → [32] → [32, 28] → [32, 28, 17] → remove 32 → [28, 17] → removeLast gives **17**.
+
+## 33 | calc | Derivative of the sigmoid
+H: For the sigmoid, $f'(x) = f(x)(1 - f(x))$.
+S: $f' = 0.4 \times 0.6 = \mathbf{0.24}$.
+
+## 34 | ps | Descriptive statistics: mean update
+H: Total = mean × count.
+S: (50 × 40 + 142) / 51 = 2142 / 51 = **42**.
+
+## 35 | la | Determinants
+H: Factor: $M^2 + 12M = M(M + 12I)$.
+S: $\det M = 1(6 - 9) - 2(18 - 12) + 3(9 - 4) = -3 - 12 + 15 = 0$. So $\det(M^2 + 12M) = \det M \cdot \det(M + 12I) = \mathbf{0}$.
+
+## 36 | ps | Expected waiting time
+H: Each throw is even with p = 1/2. Use states: last throw even or not.
+S: Let E₀ be the expected throws from scratch and E₁ after one even. $E_1 = 1 + \tfrac12 \cdot 0 + \tfrac12 E_0$ and $E_0 = 1 + \tfrac12 E_1 + \tfrac12 E_0$.
+Solving: $E_0 = 2 + E_1$ and $E_1 = 1 + E_0/2$, so $E_0 = \mathbf{6}$ → **(C)**.
+
+## 37 | calc | Continuity and differentiability
+H: Match the values and slopes at x = ±2.
+S: Values: $4a + 2b + c = 2$ and $4a - 2b + c = 2$, so b = 0. Slope at 2: $4a + b = 1$, so $a = \tfrac14$. Then c = 2 − 1 = 1. (At −2 the slope is −4a = −1, which also matches.) → **(A)**.
+
+## 38 | pdsa | Python: recursive tree count
+H: count returns the size of the subtree rooted at i.
+S: Node 0 has children 1 and 2; 1 has 3, 4, 5; 2 has 6, 7, 8. All 9 nodes are counted, so the output is **9** → **(D)**.
+
+## 39 | pdsa | Tracing pseudocode
+H: S[i] grows only when X[i − 1] ≤ X[i].
+S: X = [6, 3, 5, 4, 10]: S = 1; 6 ≤ 3? no → 1; 3 ≤ 5 → 2; 5 ≤ 4? no → 1; 4 ≤ 10 → 2. Result: [1, 1, 2, 1, 2] → **(C)**.
+
+## 40 | pdsa | Binary search: recurrence
+H: One comparison halves the search range.
+S: $F(n) = F(\lfloor n/2 \rfloor) + 1$, which gives $O(\log n)$ → **(A)**.
+
+## 41 | pdsa | Python: recursion
+H: Swap the two ends, then move both pointers inward.
+S: Swapping D[s1] and D[s2] and recursing on (s1 + 1, s2 − 1) **reverses** the slice → **(C)**.
+
+## 42 | ml | Hierarchical clustering: single linkage
+H: Merge the closest pair; the distance between clusters is the minimum over their points.
+S: Merge x1–x2 (1) and x4–x5 (1). Next, x3 joins {x4, x5} at distance 2 (x3–x4). Finally {x1, x2} joins {x3, x4, x5} at min(3, 3, …) = 3. This is the dendrogram in **(A)**.
+
+## 43 | ml | Neural networks: equivalent linear map
+H: All inputs and weights are positive, so every ReLU passes its input through unchanged.
+H: Count the paths from each input to the output and multiply the weights.
+S: Each hidden-layer-1 neuron feeds both layer-2 neurons with weight 2, and each of those feeds the output with weight 3. So each layer-1 neuron contributes 2 × 3 × 2 = 12 per unit.
+x1 connects to all 3 layer-1 neurons, giving p = 3 × 12 = 36. x2 and x3 connect to 2 each, giving q = r = 24 → **(A)**.
+
+## 44 | ai | Uninformed search: BFS vs DFS
+H: The successors of n are n + 1 and n + 2, expanded in ascending order.
+S: BFS expands 1, 2, 3, 4, 5 and then reaches 6. DFS goes 1 → 2 → 3 → 4 → 5 → 6, always taking the smaller child first. Both expand the same number of states → **(C)**.
+
+## 45 | pdsa | Sorting: passes
+H: Simulate two passes of each algorithm on [4, 3, 2, 1, 5].
+S: Selection: [1, 3, 2, 4, 5] → [1, 2, 3, 4, 5], sorted. Bubble: [3, 2, 1, 4, 5] → [2, 1, 3, 4, 5], not sorted. Insertion: [3, 4, 2, 1, 5] → [2, 3, 4, 1, 5], not sorted → **(B)**.
+
+## 46 | dbw | Functional dependencies: closure
+H: Compute $(VW)^+$.
+S: $(VW)^+$: V → X gives VWX; WX → YZ gives VWXYZ. So VW → YZ (A) and VW → Y (D) hold. WX → YZ (B) is given. U is not in the closure, so (C) fails → **(A), (B), (D)**.
+
+## 47 | la | Subspaces
+H: A subspace must contain 0 and be closed under addition and scaling, including by negative numbers.
+S: (A) is a span, so it is a subspace. (B) uses α², β² ≥ 0, so it is not closed under negation. (C) is the solution set of a homogeneous linear system, so it is a subspace. (D) misses 0 because of the +4 → **(A), (C)**.
+
+## 48 | la | Linear systems: solution counts
+H: A unique solution needs a trivial null space.
+S: (A) A unique solution means M is invertible, so every right-hand side has a unique solution: false.
+(B) A singular M gives no solution for some p and infinitely many for p in the column space: true.
+(C) A 2×3 matrix has a non-trivial null space, so a solution is never unique: false.
+(D) A 3×2 matrix with rank 2 gives a unique solution for p in the column space and none outside it: true → **(B), (D)**.
+
+## 49 | la | Projection matrices
+H: A projection satisfies M² = M, and its null space is the orthogonal complement of U.
+S: The null space has dimension 3 − dim U: 2 if dim U = 1, so (A) is false; 1 if dim U = 2, so (B) is true. M² = M (C) and therefore M³ = M (D) → **(B), (C), (D)**.
+
+## 50 | calc | Local extrema
+H: $f'(x) = x^3 - 2x^2 - 3x = x(x - 3)(x + 1)$.
+S: $f''(x) = 3x^2 - 4x - 3$. f″(0) = −3 < 0, so x = 0 is a local max. f″(3) = 12 > 0, so x = 3 is a local min. f″(−1) = 4 > 0, so x = −1 is a local min, not a max → **(A), (B)**.
+
+## 51 | pdsa | Topological sort
+H: Edges: P → Q, R → Q, Q → S, Q → V, S → U, V → T.
+S: (A) and (C) put Q before R, which is not allowed. (B) P R Q V S U T and (D) P R Q S V T U respect every edge → **(B), (D)**.
+
+## 52 | pdsa | Binary tree inequalities
+H: Test the bounds on a path (one child per node) and on a perfect tree.
+S: (A) L ≤ I + 1 holds for binary trees. (B) N is between H + 1 (a path) and $2^{H+1} - 1$ (a perfect tree). (C) H ≤ I ≤ $2^H - 1$: there is at least one internal node per level above the last, and at most a full tree of height H − 1. (D) fails: a path has L = 1 < H → **(A), (B), (C)**.
+
+## 53 | ml | Linear separability
+H: Can a single straight line separate the circles from the squares?
+S: (i) The circles are top-left and the squares bottom-right, so a diagonal line separates them. (ii) A circle sits in the centre surrounded by squares, so no line works. (iii) is an XOR pattern, so no line works. (iv) The squares are upper-left and the circles lower-right, so it is separable → **(A), (D)**.
+
+## 54 | ai | First-order logic: "all except"
+H: "All balls are round except rugby balls" means non-rugby → round AND rugby → not round.
+S: s1 says ¬rugby ⇒ round; s2 is its contrapositive. s3 says rugby ⇒ ¬round; s4 is its contrapositive.
+The assertion needs one of {s1, s2} and one of {s3, s4}: s1 ∧ s3 (A) and s2 ∧ s3 (C). (B) and (D) each state only one half → **(A), (C)**.
+
+## 55 | dbw | Indexing choices
+H: Hash indexes support only equality; B+ trees support ranges too.
+S: CustomerRating > 3.4 is a range condition, so a hash index on it cannot help. B+ trees on everything (A) works, and a hash on Genre.Name (an equality) with B+ trees elsewhere (B) works. (C) and (D) put a hash on CustomerRating → **(A), (B)**.
+
+## 56 | ps | Continuous probability: uniform variables
+H: The joint density is 1/4 on [1, 3] × [2, 4].
+S: X ≥ Y only when both lie in [2, 3] with y ≤ x: a triangle of area ½. P = ½ × ¼ = **0.125**.
+
+## 57 | ps | Exponential distribution
+H: E[X] = 1/λ and Var(X) = 1/λ².
+S: $5/\lambda = 1/\lambda^2 \Rightarrow \lambda = 1/5 = \mathbf{0.2}$.
+
+## 58 | ps | Bayes' theorem
+H: P(T) = 0.4. Find P(S) by total probability.
+S: P(S) = 0.4 × 0.3 + 0.6 × 0.6 = 0.48. P(T | S) = 0.12 / 0.48 = **0.25**.
+
+## 59 | ps | Conditional expectation
+H: Given X = x, the density of Y is proportional to y on (0, x).
+S: $f(y \mid x) = \frac{2y}{x^2}$ on (0, x), so $E[Y \mid X = x] = \frac{2x}{3}$, which is 1 at x = 1.5. However, the stated f integrates to $\int_0^2 x^3\,dx = 4 \ne 1$, so it is not a valid density. For that reason the official key gives **marks to all**.
+
+## 60 | calc | Limits
+H: Split the log: ln(1 + x²) + ln cos x.
+S: $\frac{\ln(1+x^2)}{x^2} \to 1$ and $\frac{\ln\cos x}{x^2} \to -\tfrac12$ (since $\cos x \approx 1 - x^2/2$). The limit is 1 − ½ = **0.5**.
+
+## 61 | la | Singular values of a rank-1 matrix
+H: $uu^T$ has rank 1, so only one singular value is non-zero.
+S: $\sigma_1 = \|u\|^2 = 1 + 4 + 9 + 16 + 25 = 55$ and the rest are 0. The sum is **55**.
+
+## 62 | ml | Decision trees: information gain
+H: Entropy of the target: 4 Green, 6 Blue.
+S: H(C) = H(0.4) ≈ 0.971. Pitch S (matches 1, 2, 4, 7, 10): 3 Green, 2 Blue, H ≈ 0.971. Pitch F: 1 Green, 4 Blue, H(0.2) ≈ 0.722.
+IG = 0.971 − (0.5 × 0.971 + 0.5 × 0.722) ≈ **0.12**.
+
+## 63 | ml | k-nearest neighbours
+H: The diamond is at (2, 1). Compute the distances to all 5 points.
+S: Circles: (1, 1) at 1 and (1, 2) at √2. Squares: (3, 2) at √2, (2, 3) at 2 and (3, 3) at √5.
+k = 1: circle. k = 3: two circles and one square, so circle. k = 5: two circles and three squares, so square. The answer is **5**.
+
+## 64 | ai | Bayesian network: joint probability
+H: Multiply along the network: P(U) P(V | U) P(W | U) P(Z | V, W).
+S: 0.5 × 0.5 × 1 × 0.5 = **0.125**.
+
+## 65 | ps | Covariance
+H: Cov(X, Y) = E[XY] − E[X]E[Y], and X = 1 implies Y = 1.
+S: E[X] = 1/4 and E[Y] = 3/4. XY = X, so E[XY] = 1/4. Cov = 1/4 − 3/16 = 1/16 = **0.0625**.
