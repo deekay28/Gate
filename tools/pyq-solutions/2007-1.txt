@@ -1,0 +1,560 @@
+## 1 | em | Calculus: continuity and differentiability
+K: MCQ A 1
+H: Draw the V-shaped graph of |x| and look at x = 0.
+S: $|x|$ has no breaks, so it is continuous everywhere: P is true.
+At $x = 0$ the left derivative is $-1$ and the right derivative is $+1$. They differ, so $|x|$ is not differentiable at 0: Q is false → **(A)**.
+
+## 2 | dl | Relations: equivalence relations
+K: MCQ B 1
+H: The largest relation contains every pair. The smallest must still be reflexive.
+S: The largest equivalence relation is $S \times S$, with $n^2$ ordered pairs.
+The smallest must contain every $(a, a)$ to be reflexive. The identity relation alone is also symmetric and transitive, so it has $n$ pairs → **(B)** $n^2$ and $n$.
+
+## 3 | dl | Boolean Algebra: counting functions
+K: MCQ C 1
+H: Count the rows of the truth table first, then the ways to fill the output column.
+S: $n$ variables give $2^n$ rows. Each row's output can be 0 or 1 independently.
+So there are $2^{2^n}$ functions → **(C)**.
+
+## 4 | dl | Graph Theory: smallest non-planar graph
+K: MCQ B 1
+H: By Kuratowski, every non-planar graph contains $K_5$ or $K_{3,3}$. Compare their sizes.
+S: $K_5$ has 5 vertices and 10 edges. $K_{3,3}$ has 6 vertices and 9 edges.
+Any graph with at most 8 edges is planar, so the minimum is $K_{3,3}$: 9 edges and 6 vertices → **(B)**.
+
+## 5 | algo | Graphs: topological order
+K: MCQ D 1
+H: Vertex 1 has edges to 2 and 3, so 1 must come before both.
+S: The edges are 1→2, 1→3, 2→5, 2→4, 3→4, 3→6, 4→5 and 4→6.
+Option (D) starts with 3, before 1, which breaks the edge 1→3. Options (A), (B) and (C) respect every edge → **(D)**.
+
+## 6 | toc | Decidability
+K: MCQ B 1
+H: Recall which questions about CFGs have algorithms: membership (CYK) and finiteness (pumping/cycle check) do.
+S: CFG membership is decidable (CYK). CFG finiteness is decidable (check the grammar graph for cycles). FSA equivalence is decidable (minimise and compare).
+Whether a CFG is ambiguous is undecidable → **(B)**.
+
+## 7 | toc | Regular Languages: closure
+K: MCQ B 1
+H: Every finite language is regular.
+S: (A) is false: $\{0^n1^n\} \subseteq \{0,1\}^*$, and the subset is not regular.
+(B) is true: a finite subset of anything is a finite set, and finite sets are regular.
+(C) is false: e.g. $L \cup \overline{L} = Σ^*$ is regular.
+(D) is false: every language is an infinite union of finite singletons.
+So **(B)**.
+
+## 8 | dl | Combinational Circuits: decoder tree
+K: MCQ C 1
+H: The 6 input bits split into 3 + 3. One decoder drives the enables of the others.
+S: 64 outputs need $64/8 = 8$ decoders on the last level. They are fed by the low 3 bits.
+One more 3-to-8 decoder takes the high 3 bits and drives the 8 enable lines.
+Total $8 + 1 = 9$ → **(C)**.
+
+## 9 | dl | K-map: minimising a function
+K: MCQ B 1
+H: Write the minterms in binary and look for which bits never matter.
+S: The minterms (wxyz) are 0001, 0011, 0100, 0110, 1001, 1011, 1100, 1110.
+In every one, x and z differ: $x = 0, z = 1$ or $x = 1, z = 0$. Both w and y take all values.
+So $f = \overline{x}z + x\overline{z} = x \oplus z$, which does not depend on w or y → **(B)**.
+
+## 10 | coa | Cache: address split
+K: MCQ D 1
+H: Lines ÷ ways = sets. Then word bits = log₂(line size).
+S: $128 / 4 = 32$ sets, so the set (LINE) field is $\log_2 32 = 5$ bits.
+64 words per line gives a WORD field of 6 bits.
+TAG $= 20 - 5 - 6 = 9$ bits. So the fields are 9, 5, 6 → **(D)**.
+
+## 11 | coa | Disk: capacity and addressing
+K: MCQ A 1
+H: Multiply everything as powers of 2.
+S: Capacity $= 16 \times 128 \times 256 \times 512 = 2^4 \cdot 2^7 \cdot 2^8 \cdot 2^9 = 2^{28}$ bytes = 256 MB.
+The number of sectors is $2^4 \cdot 2^7 \cdot 2^8 = 2^{19}$, so 19 bits identify a sector → **(A)**.
+
+## 12 | pds | Binary Trees: maximum nodes
+K: MCQ C 1
+H: A full tree has $2^i$ nodes at level $i$ (root = level 0).
+S: Height $h$ means levels $0 \ldots h$. The maximum is $1 + 2 + \cdots + 2^h = 2^{h+1} - 1$ → **(C)**.
+
+## 13 | pds | Binary Trees: counting shapes
+K: MCQ B 1
+H: The number of binary-tree shapes on $n$ nodes is the Catalan number.
+S: $C_3 = \frac{1}{4}\binom{6}{3} = 5$ → **(B)**.
+
+## 14 | algo | Sorting: worst case
+K: MCQ A 1
+H: Which of these is $O(n \log n)$ even in the worst case?
+S: Merge sort is $Θ(n \log n)$ in the worst case. Bubble, quick and selection sort are $Θ(n^2)$ in the worst case → **(A)**.
+
+## 15 | pds | Loops: counting comparisons
+K: MCQ MTA 1
+H: Trace small n: list the values of j and count every test of `j <= n`, including the last one that fails.
+S: j takes the values $1, 2, 4, \ldots, 2^k$ with $2^k \le n$, where $k = \lfloor \log_2 n \rfloor$. That is $k + 1$ true comparisons.
+Then one more comparison fails and ends the loop. So the count is $\lfloor \log_2 n \rfloor + 2$.
+Check $n = 1$: the tests are $1 \le 1$ (true) and $2 \le 1$ (false), which is 2 comparisons. Every option gives 1 for $n = 1$.
+No option matches. Option (D) $\lfloor \log_2 n \rfloor + 1$ counts only the successful comparisons. So this question is graded as marks to all here.
+
+## 16 | os | CPU Scheduling: matching
+K: MCQ A 1
+H: Rate-monotonic is a classic real-time algorithm.
+S: Gang scheduling schedules related threads together, so it is thread scheduling (P-3).
+Rate monotonic is for real-time systems (Q-2).
+Fair-share scheduling guarantees each user/group a share (R-1) → **(A)**.
+
+## 17 | os | Threads: user vs kernel
+K: MCQ D 1
+H: Kernel threads are scheduled separately by the OS.
+S: (A) is true: a kernel thread switch needs a trap into the kernel.
+(B) is true: user threads are managed by a library.
+(C) is true: the kernel can place related kernel threads on different processors.
+(D) is false: blocking one kernel thread does not block the others. That is the main advantage of kernel threads → **(D)**.
+
+## 18 | cd | Parsing: top-down
+K: MCQ A 1
+H: LR, LALR and operator-precedence parsers all reduce (bottom-up).
+S: Recursive descent expands from the start symbol downwards, so it is top-down → **(A)**.
+
+## 19 | cn | Physical Layer: Manchester encoding
+K: MCQ A 1
+H: Manchester has a transition in the middle of every bit.
+S: Each bit uses two signal levels, so the signal changes twice per bit. Baud rate = 2 × bit rate.
+So the bit rate is half the baud rate → **(A)**.
+
+## 20 | cn | Application Layer: UDP
+K: MCQ C 1
+H: Which of these sends short queries where a lost reply is simply retried?
+S: HTTP, Telnet and SMTP run over TCP. DNS queries use UDP (port 53) → **(C)**.
+
+## 21 | dl | Groups: abelian groups of order 4
+K: MCQ A 1
+H: Use the classification: write 4 as products of prime powers.
+S: $4 = 2^2$. Its partitions 2 and 1+1 give $\mathbb{Z}_4$ and $\mathbb{Z}_2 \times \mathbb{Z}_2$.
+So there are 2 → **(A)**.
+
+## 22 | dl | First-order Logic: negation
+K: MCQ D 2
+H: "Not every graph is connected" = "some graph is not connected".
+S: $\neg \forall x (G(x) \Rightarrow C(x)) \equiv \exists x (G(x) \wedge \neg C(x))$. So (A) and (B) are correct.
+(C) is $\neg \forall x (\neg G(x) \vee C(x))$, which is the same as (A).
+(D) says "no graph is connected". That is a different (stronger) statement → **(D)**.
+
+## 23 | dl | Graph Theory: Eulerian circuits
+K: MCQ C 2
+H: A connected graph has an Eulerian circuit iff every degree is even.
+S: (A) fails because a k-regular graph need not be connected.
+(B) fails because in $K_{90}$ every degree is 89, which is odd.
+(C) works. The complement of $C_{25}$ is 22-regular, which is even. It is connected, since any two vertices share a common neighbour → **(C)**.
+
+## 24 | dl | Probability: random permutation
+K: MCQ B 2
+H: Only the relative order of the 10 even numbers matters.
+S: Among $2, 4, \ldots, 20$, each of the 10 is equally likely to come first.
+So $P(2 \text{ comes first}) = \frac{1}{10}$ → **(B)**.
+
+## 25 | em | Linear Algebra: block matrix eigenvalues
+K: MCQ C 2
+H: Try eigenvectors of the form $\begin{pmatrix} v \\ \pm v \end{pmatrix}$.
+S: If $Av = λv$, then $\begin{pmatrix}A&I\\I&A\end{pmatrix}\begin{pmatrix}v\\v\end{pmatrix} = (λ+1)\begin{pmatrix}v\\v\end{pmatrix}$, and with $-v$ the eigenvalue is $λ - 1$.
+So the eigenvalues are $λ \pm 1$: $-4, -6, -1, -3, 2, 0, 5, 3$.
+Of the options only 2 appears → **(C)**.
+
+## 26 | dl | Posets: partitions ordered by refinement
+K: MCQ C 2
+H: The partition into singletons refines every partition. The one-block partition is refined by every partition.
+S: $π_4$ (singletons) refines all of them, so it is at the bottom. Everything refines $π_1 = \{abcd\}$, so it is at the top.
+$π_2 = \{ab, cd\}$ and $π_3 = \{abc, d\}$: $ab, cd$ are not inside blocks of $π_3$ in a compatible way, since $cd$ is split. And $abc$ is not inside a block of $π_2$. So they are incomparable.
+That is the diamond → **(C)**.
+
+## 27 | em | Linear Algebra: basis of a subspace
+K: MCQ A 2
+H: X is the null space of one non-zero row, so its dimension is $3 - 1 = 2$.
+S: Both vectors satisfy $x_1 + x_2 + x_3 = 0$, and neither is a multiple of the other.
+Two independent vectors in a 2-dimensional space form a basis → **(A)**.
+
+## 28 | em | Numerical Methods: Newton–Raphson
+K: MCQ A 2
+H: At convergence, $x_{n+1} = x_n = x$.
+S: $x = \frac{x}{2} + \frac{9}{8x}$ gives $\frac{x}{2} = \frac{9}{8x}$, so $x^2 = \frac{9}{4}$.
+Starting from $0.5 > 0$, the iterates stay positive, so $x = 1.5$ → **(A)**.
+
+## 29 | toc | DFA: minimum states
+K: MCQ A 2
+H: Track (number of 0s mod 3, number of 1s mod 5).
+S: The DFA needs the pair $(i \bmod 3, j \bmod 5)$. All $3 \times 5 = 15$ pairs are reachable and pairwise distinguishable.
+So 15 states → **(A)**.
+
+## 30 | toc | Language class
+K: MCQ B 2
+H: The 2 marks the middle, so a deterministic PDA knows when to switch from pushing to popping.
+S: Push for each 0. On reading 2, switch modes. Pop one for each 1. Accept on an empty stack.
+This is deterministic, so L is a DCFL, and therefore recursive. It is not regular (it needs counting) → **(B)**.
+
+## 31 | toc | Regular Languages: patterns
+K: MCQ C 2
+H: In (C), $x$ can absorb everything except the first and last symbol of $w$.
+S: In $wxw^R$ with $w, x$ non-empty, take $|w| = 1$. Then the language is exactly the strings of length ≥ 3 that start and end with the same symbol: $0(0+1)^+0 + 1(0+1)^+1$. That is regular.
+(A) and (B) need matching a whole reversed string, so they are not regular. (D) $xww^R$ contains an even palindrome as a suffix, which is not regular either → **(C)**.
+
+## 32 | dl | Boolean Algebra: equivalent expressions
+K: MCQ D 2
+H: Expand each expression into minterms and compare with {0,4,5,7,8,9,13,15}.
+S: P: $x'y'z' → \{0, 8\}$, $w'xy' → \{4, 5\}$, $wy'z → \{9, 13\}$, $xz → \{5, 7, 13, 15\}$. The union is f ✔.
+Q: $w'y'z' → \{0, 4\}$, $wx'y' → \{8, 9\}$, $xz → \{5, 7, 13, 15\}$. That is f ✔.
+R: $w'y'z' → \{0, 4\}$, $wx'y' → \{8, 9\}$, $xyz → \{7, 15\}$, $xy'z → \{5, 13\}$. That is f ✔.
+S: $w'y → \{2, 3, 6, 7\}$ includes minterm 2, which is not in f ✘.
+Only S is not equivalent → **(D)**.
+
+## 33 | dl | Boolean Algebra: XNOR identities
+K: MCQ D 2
+H: $X * Y = XY + X'Y'$ is XNOR. XNOR is associative, and $A * A = 1$, $A * 1 = A$.
+S: P: $Y * Z = Y * (X * Y) = X * (Y * Y) = X * 1 = X$ ✔.
+Q: $X * Z = X * (X * Y) = Y$ ✔.
+R: $X * Y * Z = Z * Z = 1$ ✔.
+All three are valid → **(D)**.
+
+## 34 | dl | Multiplexers: implementing any function
+K: MCQ B 2
+H: Use $n-1$ variables on the select lines and feed the last variable (or its complement, or 0/1) to the data inputs.
+S: With $n - 1$ select lines, each data input needs one of $0, 1, x_n, \overline{x_n}$. The inverter provides $\overline{x_n}$.
+So a $2^{n-1}$-to-1 multiplexer is enough → **(B)**.
+
+## 35 | dl | Adders: carry look-ahead gate count
+K: MCQ B 2
+H: Expand $C_1 \ldots C_4$ in terms of $G_i$, $P_i$ and $C_0$, and count the product terms.
+S: $C_1 = G_0 + P_0C_0$ needs 1 AND term.
+$C_2 = G_1 + P_1G_0 + P_1P_0C_0$ needs 2 AND terms.
+$C_3$ needs 3 AND terms and $C_4$ needs 4.
+$S_1, S_2, S_3$ need $C_1, C_2, C_3$, and $C_4$ is itself an output. So the generator produces $C_1 \ldots C_4$.
+AND gates $= 1 + 2 + 3 + 4 = 10$. There is one OR gate per carry, so 4 → **(B)**.
+
+## 36 | dl | Counters: asynchronous clear
+K: MCQ C 2
+H: Find which outputs feed the AND gate, and at which count both are 1.
+S: The AND gate takes $A_3$ and $A_1$. They are first both 1 at count $0101 = 5$.
+Clear is asynchronous (clock X), so the counter resets as soon as it reaches 5, and 5 never lasts.
+The sequence is 0, 1, 2, 3, 4 → **(C)**.
+
+## 37 | coa | Pipelining: multi-cycle EX
+K: MCQ B 2
+H: Draw the timing chart. With forwarding, a dependent EX can start right after the previous EX ends.
+S: ADD: IF 1, ID 2, EX 3, WB 4.
+MUL: IF 2, ID 3, EX 4–6, WB 7 (uses R2 from ADD, forwarded).
+SUB: IF 3, ID 4, waits for the EX unit and for R4, EX 7, WB 8.
+Total 8 cycles → **(B)**.
+
+## 38 | pds | Stacks: postfix evaluation
+K: MCQ A 2
+H: Push operands. On an operator, pop two and push the result. Stop right after the first `*`.
+S: 8, 2, 3 → `^` gives $2^3 = 8$ → stack 8, 8.
+`/` gives $8/8 = 1$ → stack 1.
+2, 3 → `*` gives 6 → stack 1, 6.
+The top two are 6, 1 → **(A)**.
+
+## 39 | pds | Binary Trees: traversals
+K: MCQ A 2
+H: The first preorder element is the root. Split the inorder sequence around it.
+S: Root a. Inorder left = d b e and right = f c g.
+Left subtree: preorder b d e, so the root is b, with left d and right e.
+Right subtree: preorder c f g, so the root is c, with left f and right g.
+Postorder: d e b f g c a → **(A)**.
+
+## 40 | pds | Hashing: linear probing
+K: MCQ B 2
+H: Compute $(3x+4) \bmod 7$ for each key. On a collision, move to the next slot.
+S: 1 → 7 mod 7 = 0, so slot 0.
+3 → 13 mod 7 = 6, so slot 6.
+8 → 28 mod 7 = 0, which is taken, so slot 1.
+10 → 34 mod 7 = 6, which is taken. 0 and 1 are taken too, so slot 2.
+The table is 1, 8, 10, –, –, –, 3 → **(B)**.
+
+## 41 | algo | Graphs: unweighted shortest paths
+K: MCQ D 2
+H: Without weights, every edge has cost 1.
+S: BFS visits vertices in order of distance and runs in $O(V + E)$.
+Dijkstra adds a priority-queue log factor, and Warshall is $O(V^3)$ → **(D)**.
+
+## 42 | pds | Recursion: static variable
+K: MCQ D 2
+H: `r` is static, so it keeps its value across calls. It is set only when n > 3.
+S: f(5): r = 5, return f(3) + 2.
+f(3) = f(2) + r; f(2) = f(1) + r; f(1) = f(0) + r = 1 + 5 = 6.
+f(2) = 11, f(3) = 16, f(5) = 18 → **(D)**.
+
+## 43 | pds | Trees: complete n-ary tree
+K: MCQ C 2
+H: Every internal node has n children. Count edges two ways.
+S: Edges $= nI = (I + L) - 1$, so $L = (n-1)I + 1$.
+$41 = 10(n-1) + 1$ gives $n = 5$ → **(C)**.
+
+## 44 | algo | Recursion: Euclid's GCD
+K: MCQ A 2
+H: After two steps of Euclid's algorithm, the larger number at least halves.
+S: In each pair of calls, $n \bmod m < n/2$. So the number of calls is $O(\log n)$. Consecutive Fibonacci numbers show it is also $Ω(\log n)$.
+So $Θ(\log n)$ → **(A)**.
+
+## 45 | algo | Recurrences: square-root recursion
+K: MCQ D 2
+H: The "+ n" is one addition, so it costs $O(1)$ time. Write $T(n) = T(\sqrt{n}) + 1$.
+S: Let $n = 2^m$ and $S(m) = T(2^m)$. Then $S(m) = S(m/2) + 1$, so $S(m) = Θ(\log m)$.
+So $T(n) = Θ(\log \log n)$ → **(D)**.
+
+## 46 | pds | Binary Trees: recursive count
+K: MCQ C 2
+H: Which nodes return 1, and what does an internal node return?
+S: A node with no children returns 1. An internal node returns the sum over its subtrees and adds nothing for itself.
+So the result is the number of leaves → **(C)**.
+
+## 47 | pds | Heaps: insertion with binary search
+K: MCQ B 2
+H: The path from a leaf to the root has about $\log_2 n$ nodes and is sorted.
+S: Binary search over a sorted path of length $\log n$ uses $Θ(\log \log n)$ comparisons. (Moving the elements is still $\log n$, but the question asks about comparisons.) → **(B)**.
+
+## 48 | dl | Logic: CNF clauses
+K: MCQ A 2
+H: Compare a random assignment with its complement.
+S: Take any assignment and its complement. Each clause has at least one literal, so the clause is true under at least one of the two assignments.
+So the two satisfy at least m clauses between them, and one of them satisfies at least $m/2$.
+(B) fails because unsatisfiable formulas exist. (C) contradicts (A) → **(A)**.
+
+## 49 | algo | MST: minimum-weight edge
+K: MCQ D 2
+H: Think of a graph in which several edges have weight w.
+S: (A) is true: some MST contains any given minimum-weight edge, by the cut property.
+(B) is true: if e is in no MST, then every edge on the cycle e closes must weigh ≤ w. They are also ≥ w, so all equal w.
+(C) is true.
+(D) is false: in a triangle with all weights equal, each edge is missing from some MST → **(D)**.
+
+## 50 | algo | Min and max together
+K: MCQ B 2
+H: Compare elements in pairs first.
+S: Compare the $n/2$ pairs: $n/2$ comparisons. The max of the winners takes $n/2 - 1$, and the min of the losers takes $n/2 - 1$.
+That is $\frac{3n}{2} - 2$ in total, so (B) is true. (A) and (C) claim more is needed, which is false → **(B)**.
+
+## 51 | algo | Loop count: primality test
+K: MCQ B 2
+H: The loop can stop early when a factor is found.
+S: For even n, the loop stops at i = 2, so it runs once: $Ω(1)$ is tight there. For a prime n, it runs about $\sqrt{n}$ times.
+So $T(n) = O(\sqrt{n})$ and $T(n) = Ω(1)$ → **(B)**.
+
+## 52 | cd | LL(1): dangling else
+K: MCQ C 2
+H: This is the if–then–else grammar. Try `i b i b a e a`.
+S: For `ibtibtaea` (with $S_1 → eS$ or $ε$), the `e` can attach to either `i`. That gives two parse trees.
+An ambiguous grammar cannot be LL(1). The grammar is not left recursive → **(C)**.
+
+## 53 | cd | Grammars: LL(1) and LR(1)
+K: MCQ C 2
+H: Regular grammars can have productions like $A → aB \mid aC$.
+S: P is false. $S → aA \mid aB$ is regular, but both productions start with $a$, so it is not LL(1).
+Q is true. Every regular language is a DCFL, and every DCFL has an LR(1) grammar → **(C)**.
+
+## 54 | cd | Code Generation: minimum MOVs
+K: MCQ B 2
+H: Use `OP m, R` to bring memory operands straight into the arithmetic. Only load once per register, and store once at the end.
+S: `MOV a, R1`; `ADD b, R1` gives R1 = t1.
+`MOV c, R2`; `ADD d, R2` gives R2 = t2.
+`SUB e, R2` gives R2 = e − t2 = t3.
+`SUB R1, R2` gives R2 = R1 − R2 = t4.
+`MOV R2, m` stores the result.
+That is 3 MOVs → **(B)**.
+
+## 55 | os | Scheduling: SRTF
+K: MCQ B 2
+H: Draw the Gantt chart. Preempt only when a new arrival has a shorter remaining time.
+S: 0–20 P1. P2 arrives at 15 with 25 left, which is more than P1's 5, so P1 keeps the CPU.
+20–30 P2 (15 left). At 30 P3 arrives with 10 < 15, so it preempts.
+30–40 P3. 40–55 P2. P4 arrives at 45 with 15, which is more than P2's 10 left.
+P2 waits $55 - 15 - 25 = 15$ → **(B)**.
+
+## 56 | os | Page Replacement: Belady's anomaly
+K: MCQ B 2
+H: Belady's anomaly comes from how FIFO behaves, not from the program.
+S: P is true: with FIFO, more frames can cause more faults (Belady's anomaly).
+Q is true: some programs, such as ones that jump around, show no locality.
+But the anomaly happens because FIFO is not a stack algorithm, not because of locality → **(B)**.
+
+## 57 | os | Deadlock: Banker's check
+K: MCQ C 2
+H: Available = 5 − (column sums of alloc). Then find a process whose request fits.
+S: Alloc sums (X, Y, Z) = (5, 4, 3), so Available = (0, 1, 2).
+P1 requests (0, 1, 2), which fits. It finishes and frees (2, 0, 1), giving (2, 1, 3).
+P0 requests (1, 0, 3), which fits. It frees (1, 2, 1), giving (3, 3, 4).
+P2 requests (1, 2, 0), which fits.
+So P2 finishes last → **(C)**.
+
+## 58 | os | Synchronisation: flag-only protocol
+K: MCQ D 2
+H: What if both set their flag before either checks the other's?
+S: A process enters only when the other's flag is false, and it sets its own flag first. So both cannot be inside together: mutual exclusion holds.
+If both set their flags at the same time, both spin forever: deadlock → **(D)**.
+
+## 59 | db | Relational Algebra: set difference
+K: MCQ B 2
+H: The cross product lists every (female, course) pair. Removing `enroll` leaves the pairs that did not happen.
+S: The result is courses that some female student did not take.
+Every course has at least one female, so in those courses only a proper subset of the females is enrolled → **(B)**.
+
+## 60 | db | Tuple Relational Calculus
+K: MCQ C 2
+H: Read $\neg A \vee \neg B \vee C$ as "if A and B then C".
+S: For every x: if x is an employee whose supervisor is e, then x is male.
+So all of e's direct subordinates are male: e has no immediate female subordinates → **(C)**.
+
+## 61 | db | SQL: comparison with a group
+K: MCQ A 2
+H: "> ANY" means greater than at least one value, not all of them.
+S: Q1 keeps e only if no one in dept 5 has salary ≥ e.salary. That means e earns more than everyone in dept 5 ✔.
+Q2 with `> ANY` only needs e to beat the lowest dept-5 salary ✘. (`> ALL` would be correct.) → **(A)**.
+
+## 62 | db | Normal Forms
+K: MCQ D 2
+H: BCNF requires every determinant to be a superkey.
+S: (A) is true: every two-attribute relation is in BCNF.
+(B) is true: with single-attribute keys, no partial dependency is possible.
+(C) is true: 3NF allows a dependency into a prime attribute.
+(D) is false: in BCNF no attribute, prime or not, can depend transitively on a key → **(D)**.
+
+## 63 | db | B+ Tree: leaf order
+K: MCQ A 2
+H: A leaf holds n (value, record pointer) pairs plus one pointer to the next leaf.
+S: $n(9 + 7) + 6 \le 1024$, so $16n \le 1018$, and $n \le 63.6$.
+So the order is 63 → **(A)**.
+
+## 64 | db | Conflict serializability
+K: MCQ C 2
+H: Draw the precedence graph from conflicting pairs (same item, at least one write).
+S: S1: $r_1(Y) … w_2(Y)$ gives T1→T2. $r_2(X) … w_1(X)$ gives T2→T1. That is a cycle, so not conflict serializable.
+S2: $r_2(X) … w_1(X)$ gives T2→T1. $w_2(Y) … r_1(Y)$ gives T2→T1. No cycle, so conflict serializable → **(C)**.
+
+## 65 | cn | Slotted ALOHA: one transmission
+K: MCQ A 2
+H: Choose which station transmits, then multiply the probabilities.
+S: P(a specific station sends and the other n−1 don't) = $p(1-p)^{n-1}$.
+There are n choices of station, so $np(1-p)^{n-1}$ → **(A)**.
+
+## 66 | cn | Token Ring: bit delay
+K: MCQ C 2
+H: How far does the signal travel during one bit time?
+S: Bit time $= 1/10^7$ s $= 0.1\,μs$. Distance $= 200$ m/μs × 0.1 μs $= 20$ m → **(C)**.
+
+## 67 | cn | Subnetting: class B
+K: MCQ C 2
+H: Class B has 16 host bits. Borrow 6 for the subnet.
+S: Subnets: $2^6 - 2 = 62$ (the 2007-era convention excludes all-0 and all-1 subnets).
+Hosts: $2^{10} - 2 = 1022$ → **(C)**.
+
+## 68 | cn | CRC: computing the check bits
+K: MCQ B 2
+H: The generator $x^3 + 1$ = 1001 has degree 3, so append three 0s and divide using XOR.
+S: Dividing 11001001000 by 1001 (mod-2) leaves the remainder 011.
+The transmitted frame is 11001001 011 → **(B)**.
+
+## 69 | cn | Sliding Window: sequence-number bits
+K: MCQ C 2
+H: For full utilisation, the window must cover one frame time plus the round trip.
+S: One-way propagation $= Lt$ s. The sender must keep sending for $K/R + 2Lt$ s, so it needs a window of $\frac{K/R + 2Lt}{K/R} = \frac{2LtR + K}{K}$ frames.
+Bits $= \left\lceil \log_2 \frac{2LtR + K}{K} \right\rceil$ → **(C)**.
+
+## 70 | cn | Protocols and layers
+K: MCQ B 2
+H: TCP is transport and PPP is data link. GATE places BGP (a routing protocol) at the network layer.
+S: SMTP is application (1), BGP is network (4), TCP is transport (2) and PPP is data link (3) → **(B)**.
+
+## 71 | coa | Data memory references
+K: MCQ D 2
+H: Count only data accesses, not instruction fetches. How many times does the loop run?
+S: `MOV R1,(3000)` reads once, and R1 = 10.
+The loop runs 10 times (DEC R1 from 10 to 0). Each pass has one read `MOV R2,(R3)` and one write `MOV (R3),R2`.
+Total $1 + 10 \times 2 = 21$ → **(D)**.
+
+## 72 | coa | Memory contents after the loop
+K: MCQ A 2
+H: Which addresses does R3 visit in the 10 iterations?
+S: R3 runs from 2000 to 2009, then becomes 2010 when the loop exits. Location 2010 is never written.
+It stays 100 → **(A)**.
+
+## 73 | coa | Interrupts: return address
+K: MCQ C 2
+H: With 4-byte words, list the start address of each instruction from 1000.
+S: MOV R1 (2 words): 1000–1007. MOV R2: 1008. ADD: 1012. MOV (R3): 1016. INC R3: 1020. DEC R1: 1024.
+An interrupt during INC R3 is serviced after it completes, so the return address is 1024 → **(C)**.
+
+## 74 | toc | Finite Automata: regular expression
+K: MCQ C 2
+H: Find the accepting states. Notice that once you leave $q_0$, you never return to a rejecting state.
+S: $q_0$ loops on b, and on a it goes to $q_1$. Both $q_1$ and $q_2$ are accepting, and they move only between each other.
+$q_3$ only has outgoing edges, so it is unreachable.
+So the accepted strings are $b^*a$ followed by anything: $b^*a(a+b)^*$ → **(C)**.
+
+## 75 | toc | DFA minimisation
+K: MCQ B 2
+H: Merge the equivalent accepting states and drop the unreachable one.
+S: $q_1$ and $q_2$ are both accepting, and on every input they stay within {q1, q2}. So they are equivalent. $q_3$ is unreachable.
+That leaves $q_0$ and one accepting state: 2 states → **(B)**.
+
+## 76 | algo | Huffman coding
+K: MCQ A 2
+H: Repeatedly merge the two smallest probabilities: 1/32 + 1/32 first.
+S: Merge e (1/32) and f (1/32) into 1/16. Then with d (1/16) into 1/8. Then with c into 1/4. Then with b into 1/2. Then with a.
+The tree is a "chain": a = 0, b = 10, c = 110, d = 1110, e = 11110, f = 11111 → **(A)**.
+
+## 77 | algo | Huffman: average length
+K: MCQ D 2
+H: Sum probability × code length.
+S: $\frac12 \cdot 1 + \frac14 \cdot 2 + \frac18 \cdot 3 + \frac1{16} \cdot 4 + \frac1{32} \cdot 5 + \frac1{32} \cdot 5$
+$= 0.5 + 0.5 + 0.375 + 0.25 + 0.15625 + 0.15625 = 1.9375$ → **(D)**.
+
+## 78 | toc | CFG: generated strings
+K: MCQ C 2
+H: This classic grammar generates exactly the non-empty strings with equal numbers of a and b.
+S: A produces one more a than b, and B one more b than a. So S gives equal counts.
+(A) has 4 a's and 2 b's, (B) 2 and 4, (D) 2 and 4. Only (C) aabbab has 3 and 3.
+A derivation: $S ⇒ aB ⇒ aaBB ⇒ aabB ⇒ aabbS ⇒ aabbaB ⇒ aabbab$ → **(C)**.
+
+## 79 | toc | CFG: ambiguity count
+K: MCQ B 2
+H: After "aa", the two B's can split "bbab" in different ways.
+S: Each B derives a string with one more b than a. Start with $S ⇒ aB ⇒ aaBB$. Now the two B's must split "bbab".
+Split 1: b | bab. The first $B ⇒ b$. The second $B ⇒ bS ⇒ baB ⇒ bab$.
+Split 2: bba | b. The first $B ⇒ bS ⇒ bbA ⇒ bba$. The second $B ⇒ b$.
+No other start works ($S ⇒ bA$ starts with b). So there are exactly 2 parse trees → **(B)**.
+
+## 80 | coa | Cache: misses for a 2-D array
+K: MCQ C 2
+H: Find the block numbers the array covers, and which of them share a cache line.
+S: Start 1100H = 4352 = 68 × 64, so the array starts at block 68. It has 2500 bytes, which is 40 blocks (68–107).
+First pass: 40 compulsory misses. Blocks 100–107 map to lines 4–11 and evict blocks 68–75.
+Second pass: blocks 68–75 miss (8). Loading them evicts 100–107, which then miss again (8).
+Total $40 + 16 = 56$ → **(C)**.
+
+## 81 | coa | Cache: lines replaced
+K: MCQ A 2
+H: Block b goes to line b mod 32.
+S: Blocks 68–75 → lines 4–11, and blocks 100–107 → lines 4–11 too. Those are the lines replaced during the second access.
+Line 4 to line 11 → **(A)**.
+
+## 82 | os | Optimal page replacement
+K: MCQ A 2
+H: On a fault, evict the page whose next use is furthest away (or never).
+S: 1 F, 2 F, 1 hit, 3 F → {1, 2, 3}.
+7 F, evict 2 (never used again) → {1, 3, 7}.
+4 F, evict 7 → {1, 3, 4}. 5 F, evict 4 → {1, 3, 5}. 6 F, evict 5 → {1, 3, 6}.
+3 hit, 1 hit.
+That is 7 faults → **(A)**.
+
+## 83 | os | LRU vs optimal
+K: MCQ C 2
+H: Simulate LRU, evicting the page that was used longest ago.
+S: 1 F, 2 F, 1 hit, 3 F → {1, 2, 3}.
+7 F (evict 2), 4 F (evict 1), 5 F (evict 3), 6 F (evict 7), 3 F (evict 4), 1 F (evict 5).
+LRU gives 9 faults against 7 for optimal: 2 more → **(C)**.
+
+## 84 | dl | Combinatorics: lattice paths
+K: MCQ A 2
+H: Every path is a string of 10 R's and 10 U's.
+S: Choose the positions of the 10 R moves among 20 steps: $\binom{20}{10}$ → **(A)**.
+
+## 85 | dl | Combinatorics: paths avoiding an edge
+K: MCQ D 2
+H: Count the paths that use the forbidden step, and subtract.
+S: Paths through the step (4,4)→(5,4): reach (4,4) in $\binom{8}{4}$ ways. From (5,4) to (10,10) needs 5 R and 6 U, so $\binom{11}{5}$ ways.
+Allowed $= \binom{20}{10} - \binom{8}{4}\binom{11}{5}$ → **(D)**.

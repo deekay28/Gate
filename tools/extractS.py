@@ -14,7 +14,7 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
     if not rows: continue
     lines = {}
     for r in rows: lines.setdefault((r['block_num'], r['par_num'], r['line_num']), []).append(r)
-    top, bot, left, hy, fy = 130, 1540, 2000, 100, 1550
+    top, bot, left, hy, fy = 130, 1540, 2000, (0 if os.environ.get('NOHDR') else 100), 1550
     first = True
     for l in sorted(lines.values(), key=lambda l: int(l[0]['top'])):
         w = min(l, key=lambda r: int(r['left'])); x, y = int(w['left']), int(w['top'])
@@ -22,11 +22,11 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
         if x >= col - 40: continue
         left = min(left, x)
         t = w['text']
-        if first and y < 115 and not re.match(r'^Q[.,]?[\dlsoOGIL]', t): first = False; hy = y; top = y + 30; continue
+        if first and not os.environ.get('NOHDR') and y < 115 and not re.match(r'^Q[.,]?[\dlsoOGIL]', t): first = False; hy = y; top = y + 30; continue
         first = False
         if y > 1495: fy = y; bot = y - 12; continue
-        if re.search(r'(?i)carry|\bto Q|Q\.\s*\d+\s*[-—–]\s*Q', txt) or re.match(r'^Q\.?\d*\s*[-—–]', t): marks.append((p, y, 'stop', 0)); continue
-        if re.match(r'^[QO0-9][.,]?[\dlsoOGILiSI.]{0,4}[._—-]*$', t) and re.search(r'[Q\d]', t): marks.append((p, y, 'q', t)); continue
+        if re.search(r'(?i)^(?!Q\.?\s*\d+\s+\w).*(carry|\bto Q)|Q\.\s*\d+\s*[-—–]\s*Q', txt) or re.match(r'^Q\.?\d*\s*[-—–]', t): marks.append((p, y, 'stop', 0)); continue
+        if re.match(r'^[QO0-9][.,]?[\dlsoOGILiSIF.]{0,4}[._—-]*$', t) and re.search(r'[Q\d]|^OF$', t) and len(re.sub(r'\D','',t)) <= 2: marks.append((p, y, 'q', t)); continue
         if re.match(r'(?i)^(common data for|statement for)', txt): marks.append((p, y, 'cd', max(2, len(re.findall(r'\b\d{1,2}\b', txt))))); continue
         if t in ('Q.', 'General', 'Common', 'Linked'): marks.append((p, y, 'stop', 0))
     im = Image.open(f'{pdir}/p-{p:02d}.png').convert('L'); arr = np.array(im)

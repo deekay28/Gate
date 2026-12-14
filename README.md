@@ -10,7 +10,7 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 |---|---|
 | **Hint-first practice** | MCQ / MSQ / NAT questions with answer checking, 2 hints each and a full solution. Filter by subject, topic, type, PYQ/practice, and "got wrong" or "bookmarked". |
 | **Timed mock tests** | Full-length mock (GA + subject, GATE proportions), Quick 10, subject-wise tests. Uses a GATE-style question palette with *mark for review*, auto-submit when time runs out, and real GATE marking (−1/3 or −2/3 for wrong MCQs, no negative marks for MSQ/NAT). Results are broken down by subject, with a full review. |
-| **Previous-year papers** | Real GATE papers as timed tests, with the official answer keys and a step-by-step solution for every question. CS: 2012, 2014–2026 (24 papers). DA: 2024–2026. |
+| **Previous-year papers** | Real GATE papers as timed tests, with the official answer keys and a step-by-step solution for every question. CS: 2007–2026 (31 papers). DA: 2024–2026. Papers from 2011 onwards use the official keys. 2007–2010 have no official key, so their answers are worked out and labelled "worked answers". |
 | **Syllabus tracker** | The full official CS and DA syllabus, with approximate marks per subject, topic checkboxes and progress bars. |
 | **Flashcards** | 68 formula and key-fact cards with spaced repetition (Leitner boxes). |
 | **Study timer** | Start/stop timer per subject, today's time, a 7-day chart and all-time totals by subject. |
@@ -20,7 +20,7 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 
 | Paper | Previous-year questions | Practice questions | Flashcards |
 |---|---|---|---|
-| CS | 1560 (24 papers: 2012, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 | 40 |
+| CS | 1985 (31 papers: 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 | 40 |
 | DA | 195 (2024, 2025, 2026) | 78 | 32 |
 
 **Previous-year questions** are shown as crops of the official question papers, so diagrams and maths look exactly as in the exam. Answers are checked against the **official answer keys** (including "marks to all" and multiple accepted answers). Hints and step-by-step solutions were written for GateMentor. Where no official key exists (GATE 2010 and earlier), the answers were worked out and the app labels them "worked answers".
@@ -80,6 +80,7 @@ The official question papers and answer keys are published by the organising IIT
    - `tools/extract5.py`: scanned papers in a table layout (2021). Clean up with `tools/trimblank.py`.
    - `tools/extract20.py`: the 2020 web-print layout (`Q.No. n`).
    - `tools/extract19.py`: scanned plain layout with labels in the margin (2019). Needs `tesseract`.
+   - `tools/extractS.py` (via `tools/runS.sh`): scanned papers with shifting margins (2007–2010; 2011 uses `tools/extract11b.py`). Deskew pages first with `tools/deskew.py`; env `NQ` = number of questions, `NOREMAP=1` for papers without a separate GA section, `NOHDR=1` for pages without a header line. `tools/commondata.py`, `tools/cleanfrag.py` and `tools/trimlast.py` tidy common-data statements and stray fragments.
    Each writes `q-<paper>.json` and `img/<paper>/qNN.webp` into a work folder (internal numbering: GA 1–10, subject questions 11–65).
 2. **Answer keys.** `tools/keys3.py <paper> <key.pdf>` reads the official key table into `keys.json`. Alternatives such as `C or D` or `2 to 2 OR 4 to 4` are kept, and the app accepts any of them (`answerAlt`). `MTA` means marks to all.
 3. **Solutions.** Write `sol/<paper>.txt` (examples in `tools/pyq-solutions/`):
@@ -90,6 +91,7 @@ The official question papers and answer keys are published by the organising IIT
    S: step-by-step solution, ending with the answer
    K: 12 to 12        (only when there is no official key)
    ```
+   For a paper without an official key, put `K: MCQ <answer> <marks>` (or `K: 12 to 12` for a numerical answer) under each heading: `A_or_B` for two accepted answers, `MTA` for marks to all. The paper is then shown as "worked answers".
 4. **Build.** `python3 tools/build-pyq.py <work-folder>` writes `www/data/questions-pyq.js` and copies the images, then run `npm run validate`.
 
 For a quick manual addition you can also use the CSV importer: fill in [`tools/samples/pyq-template.csv`](tools/samples/pyq-template.csv) and run `npm run import -- my-file.csv`.
@@ -110,7 +112,6 @@ Run `npm run validate` after editing.
 
 ## Roadmap ideas
 
-- Import GATE CS and DA papers for 2016–2026 (DA: 2024–2026).
 - "Snap a question" (photo → AI hint), using an LLM API through a small backend.
 - Hinglish explanations.
 - Accounts and cloud sync of progress.
