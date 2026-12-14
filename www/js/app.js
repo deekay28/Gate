@@ -280,7 +280,7 @@
       <div class="card"><h3>Subject-wise test</h3><p class="small muted">Up to 15 questions from one subject · 3 min per question.</p>
         <div class="row"><select id="subjSel">${subjects().filter((s) => subjCount(s.id)).map((s) => `<option value="${s.id}">${esc(s.name)} (${subjCount(s.id)})</option>`).join('')}</select>
         <button class="btn primary" data-start="subject">Start</button></div></div>
-      <a class="card feature" href="#/pyq" style="padding:16px"><span class="ico">${icon('archive')}</span><span><small>Previous-year papers</small><strong>Year-wise PYQ tests (2016 – 2026)</strong></span><span class="arrow">›</span></a>
+      <a class="card feature" href="#/pyq" style="padding:16px"><span class="ico">${icon('archive')}</span><span><small>Previous-year papers</small><strong>Year-wise PYQ tests (${(() => { const ys = GM.questions.filter((q) => q.source === 'pyq' && q.papers.includes(S.paper)).map((q) => q.year); return ys.length ? Math.min(...ys) + ' – ' + Math.max(...ys) : 'coming soon'; })()})</strong></span><span class="arrow">›</span></a>
       <h3 style="margin-top:20px">Your attempts</h3>
       ${hist.length ? `<div class="card" style="padding:6px 12px"><table class="simple"><tr><th>Test</th><th>Date</th><th>Score</th><th></th></tr>
         ${hist.map((t) => `<tr><td>${esc(t.title)}</td><td>${new Date(t.finishedAt).toLocaleDateString()}</td><td><b>${t.score.toFixed(2)}</b> / ${t.max}</td><td><a href="#/result/${t.i}">Review</a></td></tr>`).join('')}</table></div>`
