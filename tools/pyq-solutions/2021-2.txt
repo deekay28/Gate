@@ -1,0 +1,327 @@
+## 1 | ga | Verbal Aptitude: comparisons
+H: The idiom for "equally well" is "as … as".
+S: "She can play the keyboard **as well as** her sister." The other options ("as better as", "as nicest as", "as worse as") are ungrammatical → **(A)**.
+
+## 2 | ga | Spatial Aptitude: folding a transparent sheet
+H: The sheet is transparent: after folding, the right half is mirrored onto the left half, and both drawings show.
+S: Folding along the dotted line reflects the right-hand curve onto the left half, so the two curves overlap to make a closed "leaf" shape, with the small tick marks from both halves visible. This matches **(B)**.
+
+## 3 | ga | Quantitative Aptitude: geometry of a cube
+H: Use the dot product of the vector (1, 1, 1) with an edge vector (1, 0, 0).
+S: $\cos\theta = \dfrac{(1,1,1)\cdot(1,0,0)}{\sqrt3 \cdot 1} = \mathbf{\tfrac{1}{\sqrt3}}$ → **(B)**.
+
+## 4 | ga | Quantitative Aptitude: algebra
+H: Use $a^2 - b^2 = (a - b)(a + b)$.
+S: $\left(x - \tfrac12\right)^2 - \left(x - \tfrac32\right)^2 = (1)(2x - 2) = 2x - 2$.
+$2x - 2 = x + 2 \Rightarrow x = \mathbf{4}$ → **(B)**.
+
+## 5 | ga | Verbal Aptitude: analogy
+H: A pen is the tool used to write. What is a knife used for?
+S: Pen : write (tool : function), so knife : **cut** → **(C)**.
+
+## 6 | ga | Analytical Aptitude: inference
+H: The music-during-study result was mixed: it depended on the student.
+S: Music clearly helps exercise. For learning, it helped only the students who didn't need external stimulation → **(C)**.
+
+## 7 | ga | Spatial Aptitude: jigsaw
+H: Match each notch of the given piece with a tab of the same depth and width, after rotating the option piece.
+S: Rotate the given piece so its notched edge faces down. Only the steps in **(A)** fill every notch exactly and leave straight outer edges, forming a rectangle.
+
+## 8 | ga | Quantitative Aptitude: ratios
+H: Write the classes as 3k, 13k, 6k and use the first two terms of the new ratio.
+S: $\dfrac{3k + 18}{13k + 18} = \dfrac{15}{35} = \dfrac37 \Rightarrow 21k + 126 = 39k + 54 \Rightarrow k = 4$.
+The classes are 12, 52, 24, so the total is **88**. Check: $30 : 70 : 42 = 15 : 35 : 21$ ✓ → **(C)**.
+
+## 9 | ga | Data Interpretation: profit and taxes
+H: Net profit $= \text{SP} - \text{cost} - \text{tax}\%\cdot\text{SP}$, so $\text{SP} = \dfrac{\text{profit} + \text{cost}}{1 - \text{tax}}$.
+S: Cost per unit: Year 3 = ₹1, Year 2 = ₹2.
+Year 2: $\text{SP} = \dfrac{296 + 200\cdot 2}{0.87} = \dfrac{696}{0.87} = 800$.
+Year 3: $\text{SP} = \dfrac{210 + 300 \cdot 1}{0.85} = \dfrac{510}{0.85} = 600$.
+Ratio $= 800 : 600 = \mathbf{4 : 3}$ → **(A)**.
+
+## 10 | ga | Analytical Aptitude: ordering
+H: Place Q and U first (the bottom two), then use T > S > R.
+S: Q is shortest, U is second shortest, and T > S > R with T not the tallest, so P is tallest.
+Order: P > T > S > R > U > Q.
+Three people (P, T, S) are taller than R, and three (R, U, Q) are shorter than **S** → **(C)**.
+
+## 11 | algo | Minimum spanning trees
+H: Try a triangle with all edge weights equal.
+S: S1 is false: in a triangle with equal weights, each edge is left out of some MST.
+S2 is true: distinct weights give a unique MST (the cut property always picks one edge) → **(C)**.
+
+## 12 | pds | Heaps
+H: Where can the maximum of a min-heap be?
+S: The maximum must be a leaf, and there are about $n/2$ leaves with no order among them. Every leaf has to be checked: **Θ(n)** → **(C)**.
+
+## 13 | cd | Compiler phases
+H: Is "Integer" a valid token? Is `Integer x;` syntactically a declaration?
+S: `Integer` is a valid identifier token, and `Integer x;` has the form of a declaration (type-name identifier), so lexing and parsing succeed. The **semantic analyzer** finds that `Integer` is not a declared type → **(C)**.
+
+## 14 | coa | IEEE 754
+H: Exponent 00000000 is reserved for zero and denormals.
+S: The smallest normalized positive number has the smallest valid exponent field (00000001) and an all-zero mantissa: $1.0 \times 2^{-126}$ → **(C)**.
+
+## 15 | dl | Multiplexer implementation
+H: Use y, z as the select lines and find the data input for each yz value in terms of x.
+S: yz = 00: $m_0$ (x = 0), $m_4$ (x = 1), both 1, so input = 1.
+yz = 01: $m_1$, $m_5$, input = 1.
+yz = 10: $m_2$ is absent and $m_6$ is present, so input = x.
+yz = 11: $m_3$ is present and $m_7$ is absent, so input = x′.
+Inputs (1, 1, x, x′) → **(A)**.
+
+## 16 | db | Foreign keys
+H: Think of an employee table that has a "manager" column.
+S: S1 is false: a relation can have several foreign keys.
+S2 is false: a foreign key can refer to the same relation (for example, `managerId` → `empId`) → **(D)**.
+
+## 17 | cn | TCP three-way handshake
+H: The reply is a SYN-ACK that acknowledges the client's SYN.
+S: Q replies with SYN = 1, its own sequence number Y, ACK = 1 and ACK number X + 1 (the SYN uses one sequence number) → **(C)**.
+
+## 18 | algo | Binary search
+H: How many times does the recursion halve the array?
+S: The recursion depth is $\log_2 n$, with a constant number of arithmetic operations (such as computing mid) per call: **Θ(log n)** → **(B)**.
+
+## 19 | toc | Minimal DFA size
+H: Which operation just swaps final and non-final states?
+S: The complement $\Sigma^∗ - L$ uses the same DFA with final and non-final states swapped. It is still minimal with exactly k states. The other operations can change the number of states → **(C)**.
+
+## 20 | pds | C: 2-D arrays and pointers
+H: `arr[1] + 9` moves 9 ints past the start of row 1, and rows are stored one after another.
+S: `arr[1]` points to element 5 of the flat array, so `arr[1] + 9` points to element 14, which is `arr[2][4]`.
+`arr[2][4] = 10·2 + 4 = ` **24** → **(C)**.
+
+## 21 | em | Cardinality and functions
+H: Count both sets.
+S: $|S_1| = 3^{n^2}$ (each of the $n^2$ entries has 3 choices). $|S_2| = 3^{n^2}$ (each of the $n^2$ inputs maps to 3 values).
+They have the same finite size, so a bijection exists, and hence a surjection too. Answer: **B, C**.
+
+## 22 | toc | Closure properties
+H: Context-free languages are closed under union and under intersection with regular languages, but not under complement.
+S: (A) $L_1 \cap \overline{L_2}$ needs the complement of a CFL, so it is not necessarily CF.
+(B) $\overline{L_1 \cup \overline{L_2}} = \overline{L_1} \cap L_2$ is regular ∩ CFL, so it is CF.
+(C) $L_1 \cup (L_2 \cup \overline{L_2}) = \Sigma^∗$, which is CF.
+(D) $(L_1 \cap L_2) \cup (\overline{L_1} \cap L_2) = L_2$, which is CF.
+Answer: **B, C, D**.
+
+## 23 | cd | Intermediate representations
+H: Which one describes the program's code, and which one only describes names?
+S: Three-address code, ASTs and control flow graphs are all intermediate representations of the program. The symbol table only stores information about identifiers → **(D)**.
+
+## 24 | os | CPU scheduling
+H: Turnaround = completion − arrival.
+S: (A) Turnaround time includes waiting time. True.
+(B) The goal is to *maximize* throughput, so this is false.
+(C) Round robin needs no burst-time knowledge. True.
+(D) Preemption needs a timer interrupt, which is hardware support. True.
+Answer: **A, C, D**.
+
+## 25 | em | Propositional logic
+H: Simplify $(P\land Q) \to (Q \to R)$.
+S: $(P \land Q) \to (Q \to R) \equiv \lnot P \lor \lnot Q \lor \lnot Q \lor R \equiv (P \land Q) \to R$.
+So the antecedent and the consequent are equivalent, and $X \to X$ is a tautology. Answer: **B, D**.
+
+## 26 | pds | BFS vs DFS
+H: BFS visits the root's two children next. DFS goes deeper first.
+S: A = {root, left, right} and B = {root, left, left-left}.
+$A - B = \{\text{right}\}$, so $|A - B| = \mathbf{1}$.
+
+## 27 | toc | Counting accepted strings
+H: Trace any string of length 3.
+S: From the start state, any first symbol leads to a middle-left state, any second symbol to a middle-right state, and any third symbol to the accepting state, which loops on 0 and 1. So every string of length ≥ 3 is accepted, which gives $2^8 = \mathbf{256}$.
+
+## 28 | dl | Binary fractions
+H: Add up place values 1/2, 1/4, 1/8, 1/16.
+S: $(0.1101)_2 = 0.5 + 0.25 + 0.0625 = 0.8125$, so $x = 1$ and $y = 2$, and $x + y = \mathbf{3}$.
+
+## 29 | coa | Set-associative cache
+H: Offset bits + set bits + tag = 32.
+S: Offset $= 6$ bits, so set bits $= 32 - 22 - 6 = 4$, which means 16 sets.
+Lines $= 2048/64 = 32$, so associativity $= 32/16 = \mathbf{2}$.
+
+## 30 | coa | DMA cycle stealing
+H: Every stolen cycle moves 8 bits.
+S: Stolen cycles per second $= 0.005 \times 2\times 10^6 = 10^4$.
+Rate $= 10^4 \times 8 = \mathbf{80000}$ bits per second.
+
+## 31 | db | Index file size
+H: A secondary index (on ANum) needs one entry per record.
+S: Entry size $= 12 + 7 = 19$ bytes, so $\lfloor 4096/19 \rfloor = 215$ entries fit per block.
+Blocks $= \lceil 150000/215 \rceil = \mathbf{698}$.
+
+## 32 | em | Binomial distribution
+H: $\sigma = \sqrt{np(1 - p)}$.
+S: $\sigma = \sqrt{1000 \cdot 0.4 \cdot 0.6} = \sqrt{240} \approx \mathbf{15.49}$.
+
+## 33 | pds | C: recursion (GCD)
+H: Repeated subtraction is Euclid's algorithm.
+S: The function computes $\gcd(15, 255) = \mathbf{15}$ (because 255 = 17 × 15).
+
+## 34 | em | Rank–nullity
+H: The solution space of Px = 0 is one-dimensional.
+S: Nullity $= 1$, so rank $= 5 - 1 = \mathbf{4}$.
+
+## 35 | em | Mean value theorem
+H: $f(3) - f(-3) = f'(c) \cdot 6$ for some c in (−3, 3).
+S: With $f'(x) \le 2$: $f(3) \le 7 + 2 \cdot 6 = \mathbf{19}$.
+
+## 36 | algo | Huffman coding with a tie rule
+H: Frequencies: a 1, b 2, c 2, d 2, e 3. Use Huffman, but break ties so that earlier letters get codes that are no longer.
+S: Merge a(1) with d(2) to get 3, then b(2) + c(2) to get 4, then (ad)(3) + e(3) to get 6, then 4 + 6 to get 10.
+Code lengths: b, c, e = 2 and a, d = 3. This respects the tie rule (b, c ≤ d).
+Encoded length $= 1\cdot3 + 2\cdot2 + 2\cdot2 + 2\cdot3 + 3\cdot2 = \mathbf{23}$, which matches the Huffman optimum (3 + 4 + 6 + 10) → **(B)**.
+
+## 37 | coa | Cache write policies
+H: A write-through L1 never holds dirty lines.
+S: S1 is true: with write-through, L1 has no dirty lines, so a read miss never writes back.
+S2 is false: the usual pairs are write-back with write-allocate and write-through with no-write-allocate → **(A)**.
+
+## 38 | dl | Mealy machine
+H: The state remembers the previous input bit. The output is 1 only for a 1 that follows a 1.
+S: Next state $t = b$ (store the current bit). Output $y = s \cdot b$ (the bit is 1 and the previous bit was 1) → **(B)**.
+
+## 39 | em | Expected value
+H: Compute the expected marks for both orders.
+S: A first: $0.8(10 + 0.5 \cdot 20) = 0.8 \cdot 20 = 16$.
+B first: $0.5(20 + 0.8\cdot 10) = 0.5 \cdot 28 = 14$.
+Best: **QuesA first, expected 16** → **(D)**.
+
+## 40 | cd | Common subexpression elimination
+H: `x+3`, `y->f1` and `y->f2` are loop-invariant and computed once before the loop.
+S: Before the loop: $t_1 = x + 3$ and the two dereferences, then $z = t_1 + t_2 + t_3$: 3 additions and 2 dereferences.
+Loop: 100 iterations, each with 2 additions (p and q) plus 1 (`i = i + 2`), which is 300.
+Total: **303 additions and 2 dereferences** → **(D)**.
+
+## 41 | db | SQL subqueries
+H: Is the subquery correlated with the outer row?
+S: `select avg(salary) from emp` is not correlated, so it is the company-wide average. The query counts, per department, the female employees earning more than the average salary of **employees in the company** → **(B)**.
+
+## 42 | db | Serializability and recoverability
+H: Draw the precedence graph, then check which reads are dirty.
+S: The conflicts give T1 → T2 (on Y), T1 → T3 (on X) and T2 → T3 (on Z). There is no cycle, so S is conflict-serializable and P is true.
+T3 reads X written by T1, so recoverability needs T1 to commit before T3 commits. The ordering in Q doesn't guarantee this, so Q is false → **(B)**.
+
+## 43 | em | Pólya urn
+H: Symmetry: what happens to the chance of red over the trials?
+S: In a Pólya urn, the probability of red is the same on every draw. By induction, $P(\text{red on draw } k) = \dfrac{r}{r + b}$ → **(A)**.
+
+## 44 | cn | CRC
+H: Append 3 zeros (the generator has degree 3) and divide modulo 2 by 1011.
+S: $11000\,000 \div 1011$: 1100 ⊕ 1011 = 0111 → 1110 ⊕ 1011 = 0101 → 1010 ⊕ 1011 = 0001 → bring down the remaining bits to get remainder **100** → **(C)**.
+
+## 45 | pds | C: linked lists
+H: The last node's `next` is never set.
+S: The list has 4 nodes (values 0–3). In the second loop, when index = 3, `head` moves to node3->next, which is uninitialized, and dereferencing it is undefined behaviour → **(D)**.
+
+## 46 | toc | Regular languages
+H: How many subsets does an infinite set have? How many decidable languages are there?
+S: S1 is true: an infinite language has uncountably many subsets, but there are only countably many Turing machines, so some subset is undecidable.
+S2 is true: a finite set of strings is a union of single strings, which is regular → **(C)**.
+
+## 47 | em | Orthogonal vectors
+H: Non-zero, pairwise orthogonal vectors are linearly independent.
+S: $s(P,Q)$ is the dot product, so the set is a set of non-zero orthogonal vectors, which are linearly independent. In $\mathbb R^{10}$ there can be at most **10** of them → **(B)**.
+
+## 48 | cd | Liveness analysis
+H: Within a basic block there is no branching between S1 and S2.
+S: The only successor of $S_1$ is $S_2$, so $\text{OUT}(S_1) = \text{IN}(S_2)$ → **(A)**.
+
+## 49 | algo | Master theorem
+H: Compare f(n) with $n^{\log_b a}$.
+S: Case 1: if $f(n) = O(n^{\log_b a - \varepsilon})$, the leaves dominate and $T(n) = \Theta(n^{\log_b a})$ → **(C)**.
+
+## 50 | db | Functional dependencies
+H: Use decomposition, augmentation and pseudo-transitivity.
+S: From $P \to QR$: $P \to Q$ and $P \to R$, so (C) holds.
+$PS \to RS$ and $RS \to T$ give $PS \to T$, so (A) holds.
+$PS \to Q$ by augmentation, so (D) holds.
+$R \to T$ can't be derived. Answer: **A, C, D**.
+
+## 51 | toc | Context-free languages
+H: A PDA can match nested pairs, but not crossed pairs.
+S: (A) $w x w^R x^R$ has crossing pairs, so it is not CF.
+(B) $w w^R x x^R$ is two palindromes back to back, so it is CF.
+(C) $w x w^R$ is a palindrome with an arbitrary middle, so it is CF.
+(D) $w x x^R w^R$ is fully nested, so it is CF.
+Answer: **B, C, D**.
+
+## 52 | os | Threads vs processes
+H: Separate processes do not share globals. Each thread has its own stack variable y.
+S: Each process has its own x, and its two threads add 1 each under the lock, so **both P1 and P2 print 2**.
+y is local, so each thread prints **1**. Answer: **A, D**.
+
+## 53 | os | Deadlock handling
+H: Taking a resource from its owner breaks the "no preemption" condition.
+S: (A) Preemption (terminating the owner) prevents deadlock. Correct.
+(B) Processes can keep killing and restarting each other, which is livelock. Correct.
+(C) A process may be terminated again and again, which is starvation. Correct.
+(D) Only one process owns R at a time, so mutual exclusion holds.
+Answer: **A, B, C**.
+
+## 54 | coa | Endianness
+H: For bytes (h, l), the two machines read the values $256h + l$ and $256l + h$.
+S: The difference is $255(h - l) = 255$, so $h = l + 1$.
+0x6665 (h = 0x66, l = 0x65) ✓ and 0x0100 (h = 1, l = 0) ✓. Answer: **A, D**.
+
+## 55 | cn | Distance vector routing
+H: Bellman–Ford: $D(R, P) = \min_v \big(c(R, v) + D_v(P)\big)$.
+S: To P: X gives 3 + 7 = 10, Y gives 2 + 6 = **8**, Z gives 5 + 5 = 10. So the distance is 8 with next hop **Y**.
+To Q: X gives 3 + 4 = **7**, Y gives 8, Z gives 13. So the distance is 7 with next hop X.
+Answer: **B, C**.
+
+## 56 | algo | Directed graphs and DFS
+H: Look for directed cycles in the grid.
+S: The graph has directed cycles, so there is no topological order: (A) is true. A DFS from S finds three back edges, one for each cycle: (B) is true.
+Every graph has strongly connected components (at least single vertices), so (C) is false. Not every pair of vertices is mutually reachable, so (D) is false.
+Answer: **A, B**.
+
+## 57 | toc | Divisibility by 3
+H: Build the 3-state remainder DFA: reading bit b in state r moves to $(2r + b) \bmod 3$.
+S: Transitions: 0 –0→ 0, 0 –1→ 1, 1 –0→ 2, 1 –1→ 0, 2 –0→ 1, 2 –1→ 2. State 0 is both start and accept.
+(A) Eliminate state 2 (loop $1^∗$ between two 0s), then state 1: $(0 + 1(01^∗0)^∗1)^∗$. Correct.
+(B) Eliminating in the other order gives $(0 + 11 + 10(1 + 00)^∗01)^∗$, which is equivalent. Correct.
+(C) $(0^∗(1(01^∗0)^∗1)^∗)^∗$ is just a rearrangement of (A), since $(a + b)^∗ = (a^∗b^∗)^∗$. Correct.
+(D) can't generate 1001 (= 9), so it is wrong. Answer: **A, B, C**.
+
+## 58 | os | Multi-level page tables
+H: Count the tables needed at each level for $2^{19}$ pages.
+S: Pages $= 2^{31}/2^{12} = 2^{19}$. Each table holds $2^9$ entries (4 KB / 8 B).
+Level 3: $2^{19}/2^9 = 1024$ tables. Level 2: $1024/512 = 2$ tables. Level 1: 1 table.
+Memory $= (1024 + 2 + 1) \times 4\text{ KB} = \mathbf{4108}$ KB.
+
+## 59 | pds | C: recursion tracing
+H: Each call that reaches both arguments ≤ 0 returns q = 10. Count those leaf calls.
+S: Write $f(x, y)$ for `foo(x, y, 10)`.
+$f(15,15) = f(15,5) + f(5,15)$.
+$f(15,5) = f(15,-5) + f(5,5)$. Here $f(15,-5) \to f(5,-5) \to f(-5,-5)$ is 1 leaf, and $f(5,5) = f(5,-5) + f(-5,5)$ is 2 leaves, so $f(15, 5)$ has 3 leaves.
+By symmetry $f(5,15)$ also has 3 leaves. That makes 6 leaves, so the output is $6 \times 10 = \mathbf{60}$.
+
+## 60 | em | Counting subsets
+H: Each element has 3 choices: not in B, in B but not in A, or in A.
+S: Number of pairs $= 3^{10} = \mathbf{59049}$.
+
+## 61 | cd | LR(0) items
+H: After a '<', the item is $S \to <\bullet S>$, followed by the closure on S.
+S: GOTO($I_0$, <) $= \{S \to <\bullet S>\}$ plus all 7 items $S \to \bullet\ldots$, which is 8 items. Applying GOTO on < again gives the same set: **8**.
+
+## 62 | dl | K-map minimization
+H: Write down the 1-cells from each condition, then group them.
+S: The conditions give $f = 1$ at 0000, 0001, 1000, 1001 ($x'y'$), at 0110, 0111, 1110, 1111 ($xy$), and at 1011, 1101 (covered by $wz$).
+Minimal SOP: $f = x'y' + xy + wz$, which has **6** literals.
+
+## 63 | coa | Pipelining with forwarding
+H: Find the cycle in which each dependent instruction's EX can start, with and without forwarding.
+S: With forwarding, each instruction's EX starts right after its producer's EX. The EX stages take 3, 4–5, 6, 7–8, 9, 10–11, 12, 13–14, so the last WB is in cycle 16.
+Without forwarding (registers are read in EX), each EX waits until after the producer's WB, so the total stretches to 30 cycles.
+Speedup $= 30/16 = \mathbf{1.875}$ (key: 1.87–1.88).
+
+## 64 | cn | Pure ALOHA
+H: $G$ = attempts per frame time. Pure ALOHA throughput is $S = G e^{-2G}$.
+S: Frame time = 1 ms, so $G = 1000 \times 10^{-3} = 1$.
+$S = e^{-2} \approx 0.135$ frames per frame time, which is $0.135 \times 1000 \approx \mathbf{135}$ frames/s (key: 130–140).
+
+## 65 | algo | DAG longest product path
+H: Process the vertices in topological order and keep the maximum product into each.
+S: s = 1, c = 1, a = 9, f = 9, b = 9, d = max(1, 9) = 9, g = max(9, 81) = 81, e = max(81, 9) = 81, t = max(81, 729) = 729.
+Sum $= 1 + 1 + 9 + 9 + 9 + 9 + 81 + 81 + 729 = \mathbf{929}$.
