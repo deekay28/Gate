@@ -8,7 +8,7 @@ for x in q:
     n = x['n']; m = nn(n)
     new = []
     for f in x['imgs']:
-        g = re.sub(r'^q\d+', f'q{m:02d}', f); os.rename(f'{d}/tmp_{f}', f'{d}/{g}'); new.append(g)
+        g = re.sub(r'^q\d+', f'q{m:02d}', f); (os.rename(f'{d}/tmp_{f}', f'{d}/{g}') if os.path.exists(f'{d}/tmp_{f}') else None); new.append(g)
     x['imgs'] = new; x['n'] = m; x['label'] = f'GA Q.{n}' if n > 55 else f'CS Q.{n}'
 q.sort(key=lambda x: x['n'])
 json.dump(q, open(f'q-{key}.json', 'w'), ensure_ascii=False, indent=1)

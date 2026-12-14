@@ -1,0 +1,339 @@
+## 1 | ga | Verbal Aptitude: vocabulary
+H: "Inexplicable" = cannot be explained.
+S: Something inexplicable cannot be explained or understood. The closest option is **Incomprehensible** (cannot be understood) → **(A)**.
+(Indelible = cannot be erased. Inextricable = cannot be separated. Infallible = never wrong.)
+
+## 2 | ga | Quantitative Aptitude: logarithms
+H: Set all three expressions equal to a common value k.
+S: $\log P = k$, $\log Q = 2k$, $\log R = 3k$.
+Then $\log(Q^2) = 4k$ and $\log(PR) = k + 3k = 4k$. So $Q^2 = PR$ → **(B)**.
+Check the others: $\log(P^2) = 2k$ but $\log(Q^3R^2) = 6k + 6k$. $\log(Q^2) = 4k \neq \log(R^3P) = 10k$.
+
+## 3 | ga | Verbal Aptitude: gerunds
+H: "Contemplate" is followed by a gerund (-ing form).
+S: "I contemplated **visiting** Singapore for my vacation but decided against it" → **(C)**.
+
+## 4 | ga | Verbal Aptitude: sentence completion
+H: The blank lists a quality that weakens an impression, along with "understated" and "tentative".
+S: Understated, tentative, **restrained**: all mean holding back. That is the opposite of making a strong impression → **(B)**.
+
+## 5 | ga | Verbal Aptitude: antonyms
+H: Amalgamate = combine or merge.
+S: The opposite of combining is **separate** → **(D)**.
+("Split" is close, but "separate" is the standard antonym given for amalgamate.)
+
+## 6 | ga | Verbal Aptitude: reading comprehension
+H: The unit is about dealing with bereavement and grief: loss and how to cope with it.
+S: Condolence letters (A), stages of grief (B) and supporting a grieving friend (D) all fit a unit on bereavement. **The leading causes of death** is medical or statistical information, not about dealing with grief → **(C)**.
+
+## 7 | ga | Data Interpretation: bubble chart
+H: Danger grows with toxicity, potency and growth. Note that a lower y-value means **more** toxic (less microbe needed to kill).
+S: The y-axis is the amount of microbe needed to destroy half the body mass, so **lower = more toxic**.
+S: the lowest y (≈ 200, most toxic), the highest potency (0.8). Its growth (20 mm) is smallest, but it dominates on the other two factors.
+P and Q need 600–800 mg (much less toxic) at potency 0.4–0.5.
+Target **S** first → **(D)**.
+
+## 8 | ga | Quantitative Aptitude: minimising a sum
+H: Minimise $4q + 100/q$ (by AM-GM or by differentiating).
+S: Total cost $T = 4q + \frac{100}{q}$. $T' = 4 - \frac{100}{q^2} = 0$ gives $q^2 = 25$, so $q = 5$.
+(AM-GM: $4q + 100/q \ge 2\sqrt{400} = 40$, with equality when $4q = 100/q$.) → **(A)**.
+
+## 9 | ga | Quantitative Aptitude: work and time
+H: Let each truck carry c orders/day, n new orders arrive each day, and the backlog be B. Write two equations.
+S: 7 trucks, 4 days: $B + 4n = 28c$. 3 trucks, 10 days: $B + 10n = 30c$.
+Subtracting: $6n = 2c$, so $c = 3n$ and $B = 84n - 4n = 80n$.
+In 5 days with x trucks: $B + 5n = 85n \le 5x \cdot 3n = 15xn$, so $x \ge 5.67$.
+The minimum is **6** trucks → **(C)**.
+
+## 10 | ga | Quantitative Aptitude: repeated replacement
+H: Each replacement keeps a fraction $(1 - 1/10)$ of the spirit.
+S: After 3 replacements (the original one, then "again", then "repeated one more time"):
+$10 \times (0.9)^3 = 10 \times 0.729 = 7.29$ litres → **(D)**.
+
+## 11 | cd | Lexical Analysis: keywords
+H: Which phase turns characters into tokens?
+S: Keywords are recognised when the source is split into tokens (keywords, identifiers, literals). That is **lexical analysis** → **(C)**.
+
+## 12 | cn | Firewalls: what layer 4 can see
+H: A layer-4 firewall sees IP addresses, ports and protocol fields, but not which **user** sent a packet.
+S: (A) HTTP traffic: port 80 at chosen times — possible. (B) ICMP: protocol field — possible. (C) Allow outgoing but block incoming for one IP — possible (TCP flags/state).
+(D) Blocking TCP from **a specific user** on a multi-user system needs user identity, which is not in any layer-3/4 header. This **cannot** be done → **(D)**.
+
+## 13 | em | Probability: conditional probability
+H: Restrict the sample space to outcomes with at least one head.
+S: Outcomes with at least one head: HH, HT, TH (3 equally likely). Both heads: HH (1).
+$P = 1/3$ → **(A)**.
+
+## 14 | cn | Application Layer: email protocols
+H: Sending uses SMTP. Downloading to a client uses POP (or IMAP). Webmail uses HTTP.
+S: m1 (client → server): **SMTP**. m2 (download to a mail client): **POP**. m3 (check email in a browser): **HTTP** → **(C)**.
+
+## 15 | ga | Software Engineering: cost comparison
+H: Let L1 need x LOC, so L2 needs 2x. Write development cost + 5 years of maintenance for each.
+S: L1: $\frac{x}{10000} \times 10{,}00{,}000 + 5 \times 1{,}00{,}000 = 100x + 5{,}00{,}000$.
+L2: $\frac{2x}{10000} \times 7{,}50{,}000 + 5 \times 50{,}000 = 150x + 2{,}50{,}000$.
+Equal: $50x = 2{,}50{,}000$, so $x = 5000$ → **(B)**.
+
+## 16 | os | Context Switching: mode switch vs process switch
+H: A user/kernel mode switch changes only the privilege level. A process switch saves and restores a whole context.
+S: A mode switch needs no change of address space, page tables or TLB. A process switch saves and restores registers, switches the address space and often flushes the TLB. So $t_1 < t_2$ → **(C)**.
+
+## 17 | ga | Software Engineering: basic COCOMO
+H: Effort = a × (KLOC)^b with a = 2.8 and b = 1.20.
+S: KLOC = 40. $40^{1.2} = e^{1.2 \ln 40} = e^{1.2 \times 3.689} = e^{4.427} ≈ 83.7$.
+Effort $= 2.8 \times 83.7 ≈ 234.25$ person-months → **(A)**.
+
+## 18 | toc | Automata: expressive power
+H: For which machine type does adding nondeterminism add power?
+S: DFA = NFA (subset construction). Deterministic TM = nondeterministic TM. Single-tape TM = multi-tape TM.
+But **DPDA ⊊ NPDA**: for example, even-length palindromes $ww^R$ need nondeterminism → **(B)**.
+
+## 19 | cn | Web: what plain HTML can do
+H: Without scripts, HTML is static: it cannot compute anything at the client.
+S: (A) Embedding objects from other sites: `<img>`/`<iframe>` — yes. (B) Refresh after an interval: `<meta http-equiv="refresh">` — yes. (C) Redirect on load: meta refresh with a URL — yes.
+(D) Showing the **client's current time** needs code running in the browser (JavaScript), so pure HTML cannot do it → **(D)**.
+
+## 20 | ga | Software Engineering: SRS contents
+H: An SRS says **what** the system must do, not **how** to build it.
+S: Functional requirements, non-functional requirements and goals of implementation belong in an SRS. **Algorithms for implementation** are design decisions and should not be in it → **(D)**.
+
+## 21 | coa | Interrupts: priority
+H: Which event, if not handled at once, could damage the hardware?
+S: CPU overheating can permanently damage the processor, so the temperature-sensor interrupt gets the **highest** priority. The disk, mouse and keyboard can wait a little → **(D)**.
+
+## 22 | db | Keys: candidate keys and superkeys
+H: A candidate key must uniquely identify every student record.
+S: (A) A student can have several accounts, and joint accounts are shared by several students, so BankAccount_Num does **not** identify one student — **incorrect**.
+(B) Registration_Num is unique for each student — it can be the primary key.
+(C) UID is unique within one country, so it is a candidate key if all students are from that country.
+(D) S is a superkey, so S ∪ UID is still a superkey.
+→ **(A)**.
+
+## 23 | dl | Logic Gates: XNOR equivalents
+H: Write each circuit as a Boolean expression.
+S: (A) $\overline{x ⊕ y}$ = XNOR.
+(B) $\overline{x' ⊕ y'} = \overline{x ⊕ y}$ = XNOR.
+(C) $x' ⊕ y = \overline{x ⊕ y}$ = XNOR.
+(D) The top AND gives $xy'$, inverted to $(xy')' = x' + y$. The OR gives $x + y'$. Their AND is $(x' + y)(x + y') = xy + x'y'$ = XNOR, and the final inverter makes it **XOR**.
+So (D) is not XNOR → **(D)**.
+
+## 24 | dl | Boolean Algebra: simplification
+H: Product-of-sums: combine pairs of terms with $(A + B)(A + B') = A$.
+S: $(P + Q' + R')(P + Q' + R) = P + Q'$. $(P + Q' + R')(P + Q + R') = P + R'$.
+So the product is $(P + Q')(P + R') = P + Q'R'$ → **(B)**.
+
+## 25 | dl | Counters: flip-flops needed
+H: A mod-N counter needs $\lceil \log_2 N \rceil$ flip-flops.
+S: $2^8 = 256 < 258 \le 512 = 2^9$. So **9** flip-flops → **(A)**.
+
+## 26 | os | Threads: per-thread state
+H: Threads in a process share the address space but have their own registers and stack.
+S: Each thread has its own CPU registers (PC, SP) and stack, plus scheduling information. The **virtual memory state (address space) is shared** by all threads in the process, so the OS does not keep it per thread → **(C)**.
+
+## 27 | dl | Graph Theory: planarity
+H: Try to redraw each graph with no crossing edges.
+S: $K_4$: move one diagonal outside the square and it is planar.
+$Q_3$ (cube): draw the inner square inside the outer square with 4 connecting edges and it is planar.
+Both are planar → **(B)**.
+
+## 28 | em | Probability: variance
+H: $E[X^2] - (E[X])^2$ is the variance.
+S: $R = \text{Var}(X) = E[(X - μ)^2] \ge 0$ → **(C)**.
+
+## 29 | toc | Lexical Analysis: required machine
+H: Tokens (identifiers, numbers, keywords) are described by regular expressions.
+S: Token patterns are regular languages, so a **finite state automaton** is both necessary and sufficient for lexical analysis → **(A)**.
+
+## 30 | os | Virtual Memory: effective access time with page faults
+H: Add the average page-fault cost per access to the normal access time.
+S: Page fault cost per access $= \frac{10\ \text{ms}}{10^6} = 10$ ns.
+Effective access time $= 20 + 10 = 30$ ns → **(B)**.
+
+## 31 | coa | Addressing Modes: displacement
+H: Address = constant + contents of a register.
+S: `LW R1, 20(R2)`: effective address = 20 + [R2], then a memory read. A constant offset added to a base register is **base (indexed/displacement) addressing** → **(D)**.
+
+## 32 | pds | C Programming: pointer arithmetic
+H: `p[3]` and `p[1]` are characters. Their difference is an integer offset.
+S: c = "GATE2011". p[3] = 'E' and p[1] = 'A', so p[3] − p[1] = 4.
+`p + 4` points to "2011", so it prints **2011** → **(C)**.
+
+## 33 | pds | Heaps: max-heap check
+H: A max-heap must be a complete binary tree, and every parent must be ≥ its children.
+S: (A) is not complete (node 1 is placed below 5 while level 2 is not full on the left).
+(B) is complete: 10 → 8, 6 → 4, 5, 1, 2, and every parent ≥ its children ✔.
+(C) 5 < 8 (child): violates the heap order.
+(D) 5 at the root is smaller than its child 8: violates the heap order.
+→ **(B)**.
+
+## 34 | toc | Closure Properties: regular and CF languages
+H: Complement of a regular language is regular. Combining with a CFL can leave the regular class.
+S: (A) $P ∩ Q$ can be $Q$ itself (for example $p^nq^n$), which is not regular.
+(B) $P - Q = P ∩ \overline{Q}$. CFLs are not closed under complement, so this can be non-regular.
+(C) $Σ^* - P = \overline{P}$ is **always regular**.
+(D) $Σ^* - Q$ can be non-regular.
+→ **(C)**.
+
+## 35 | algo | Algorithm Design: dynamic programming
+H: $L_i$ is computed from the already-stored value $L_{i+1}$.
+S: Each $L_i$ reuses the stored answer of a smaller subproblem $L_{i+1}$, filled in from right to left: this is **dynamic programming**. It runs in linear time. There is no branch and bound and no divide and conquer → **(A)**.
+
+## 36 | toc | Language Classes: counting with stacks
+H: One stack can compare two counts, but not three.
+S: $L_1 = 0^p1^q$ is regular. $L_2 = 0^p1^p$ is a CFL. $L_3 = 0^p1^p0^p$ is **not** context-free (pumping lemma).
+So (A), (B) and (D) are true, and "All three languages are context free" is **not true** → **(C)**.
+
+## 37 | cd | Operator Precedence and Associativity: parse trees
+H: ↑ binds tighter and is right-associative. ↓ binds looser and is left-associative.
+S: First group the ↑'s, right-associative: $3↑4↑3 = 3↑(4↑3)$.
+Then the ↓'s, left-associative: $(7 ↓ (3↑(4↑3))) ↓ 2$.
+The root is ↓ with right child 2. Its left child is ↓ with children 7 and ↑(3, ↑(4, 3)). That matches tree **(B)**.
+
+## 38 | coa | DMA vs Interrupt-Driven I/O: speedup
+H: Count the clock cycles per byte for the program loop, then for DMA.
+S: Program: two initialisation instructions (1 + 1 = 2 cycles). Each byte: load (2) + store (2) + increment (1) + decrement (1) + branch (1) = 7 cycles.
+Total $= 2 + 500 \times 7 = 3502$ cycles.
+DMA: $20 + 500 \times 2 = 1020$ cycles.
+Speedup $= 3502/1020 ≈ 3.4$ → **(A)**.
+
+## 39 | pds | Binary Search Trees: counting
+H: The shape is fixed, and in-order traversal of a BST must give the sorted order.
+S: Fill the given tree in in-order (left, root, right) with the sorted values. Exactly **one** assignment works → **(B)**.
+
+## 40 | dl | Predicate Logic: reading a formula
+H: Read it as: x ≠ 1, and every y that divides x is either x or 1.
+S: $∃z(x = y \cdot z)$ means "y divides x". The formula says that every divisor y of x is 1 or x, and x ≠ 1. That is the definition of a **prime number** → **(A)**.
+
+## 41 | em | Calculus: complex integrand
+H: $\frac{\cos x + i\sin x}{\cos x - i\sin x} = \frac{e^{ix}}{e^{-ix}} = e^{2ix}$.
+S: $\int_0^{π/2} e^{2ix}\,dx = \left[\frac{e^{2ix}}{2i}\right]_0^{π/2} = \frac{e^{iπ} - 1}{2i} = \frac{-2}{2i} = -\frac{1}{i} = i$ → **(D)**.
+
+## 42 | db | SQL: tracing inserts
+H: Track the pattern of (X, Y) as rows are added.
+S: Start (1, 1). Each insert adds (MX + 1, 2·MY + 1): (2, 3), (3, 7), (4, 15), … So the row with X = k has $Y = 2^k - 1$.
+128 inserts reach X = 129, so X = 7 exists, with $Y = 2^7 - 1 = 127$ → **(A)**.
+
+## 43 | em | Statistics: linear transformation
+H: Under $y = ax + b$: the mean becomes $aμ + b$, but the standard deviation becomes $|a|σ$.
+S: (A) and (B): a linear map keeps the relative order (or reverses it if a < 0). The mode is the same element, and for the median the index position is the same.
+(C) $μ_y = aμ_x + b$ — correct.
+(D) $σ_y = aσ_x + b$ is **incorrect**. The correct formula is $σ_y = |a|σ_x$ (b does not change the spread) → **(D)**.
+
+## 44 | em | Probability: drawing cards
+H: Count ordered pairs (first, second) with first = second + 1.
+S: Ordered pairs of distinct cards: $5 \times 4 = 20$. Favourable: (2, 1), (3, 2), (4, 3), (5, 4) = 4.
+$P = 4/20 = 1/5$ → **(A)**.
+
+## 45 | os | CPU Scheduling: preemptive SJF (SRTF)
+H: Re-check at every arrival: run the job with the least remaining time.
+S: t = 0: P0 runs (9). t = 1: P1 arrives (4 < 8 remaining), so P1 runs and finishes at 5. t = 2: P2 arrives (9), but P1 keeps running.
+t = 5: P0 (8 left) and P2 (9), so P0 runs until 13, then P2 runs until 22.
+Waiting: P0 = 13 − 9 − 0 = 4. P1 = 0. P2 = 22 − 9 − 2 = 11.
+Average $= 15/3 = 5.0$ ms → **(A)**.
+
+## 46 | cd | Register Allocation: expression tree (Sethi-Ullman)
+H: In a load-store machine every leaf is loaded into a register. Label each node: equal child labels mean +1, otherwise take the larger.
+S: The tree is $(a - b) + (e - (c - d))$.
+$a - b$: both leaves need 1, so the node needs 2. $c - d$: 2.
+$e - (c - d)$: children need 1 and 2, so the node needs 2.
+Root: children 2 and 2, so it needs **3** → **(D)**.
+
+## 47 | algo | Asymptotics: ordering functions
+H: Compare logarithms: $\log f$ for each function.
+S: $\log f_3 = \log n + \log\log n$. $\log f_2 = 1.5\log n$. $\log f_4 = (\log n)^2$. $\log f_1 = n$.
+Increasing order: $f_3 < f_2 < f_4 < f_1$ → **(A)**.
+
+## 48 | algo | Dynamic Programming: matrix-chain multiplication
+H: Dimensions are 10×100, 100×20, 20×5, 5×80. Try putting the small dimension 5 at the middle of the split.
+S: $M_2M_3$: $100 \cdot 20 \cdot 5 = 10000$ → 100×5.
+$M_1(M_2M_3)$: $10 \cdot 100 \cdot 5 = 5000$ → 10×5.
+Times $M_4$: $10 \cdot 5 \cdot 80 = 4000$.
+Total $= 19000$, and the DP table confirms no order is cheaper → **(C)**.
+
+## 49 | db | Indexing: ordered index vs hashing
+H: Hashing suits equality searches. Range conditions need an ordered index.
+S: Q1 uses an equality condition ($A_p = c$): hashing finds it directly and beats an ordered index.
+Q2 uses a range ($c_1 \le A_p \le c_2$): a hash index cannot do ranges, so the ordered index wins.
+→ **(C)**.
+
+## 50 | em | Linear Algebra: eigenvalues
+H: The eigenvalues of a triangular matrix are its diagonal entries.
+S: The matrix is upper triangular with diagonal 1, 4, 3. So the eigenvalues are **1, 4, 3** → **(A)**.
+
+## 51 | coa | Pipelining: speedup
+H: Pipelined cycle = the slowest stage + register delay. Non-pipelined time = the sum of the stage delays.
+S: Non-pipelined: $5 + 6 + 11 + 8 = 30$ ns per instruction.
+Pipelined cycle: $11 + 1 = 12$ ns, one instruction per cycle in steady state.
+Speedup $= 30/12 = 2.5$ → **(B)**.
+
+## 52 | toc | Finite Automata: minimum states
+H: $L = \{a^{nk} : k > 0\}$: non-empty multiples of n. The empty string is **not** in L.
+S: You need to count modulo n (n states), and also tell apart "nothing read yet" (ε, reject) from "a positive multiple of n read" (accept). So **n + 1** states → **(B)**.
+
+## 53 | coa | Cache: tag memory size
+H: Find the number of lines and the tag width, then add the valid and modified bits.
+S: Lines $= 8\text{ KB}/32\text{ B} = 256$, so the index is 8 bits. The offset is 5 bits. Tag $= 32 - 8 - 5 = 19$ bits.
+Per line: $19 + 1 + 1 = 21$ bits. Total $= 256 \times 21 = 5376$ bits → **(D)**.
+
+## 54 | os | Disk: access time
+H: Each library costs an average seek + average rotational latency (half a rotation).
+S: 6000 rpm means 10 ms per rotation, so the average latency is 5 ms.
+Per library: $10 + 5 = 15$ ms. For 100 libraries: $1.5$ s → **(B)**.
+
+## 55 | toc | DFA Minimization
+H: s and t are both accepting traps (they accept everything afterwards), so they are equivalent.
+S: The language of D: strings starting with **a**, or starting with **ba**. q is reached by b, then 'a' → accept and 'b' → r (dead).
+Merging s and t gives: p —a→ s, p —b→ q, q —a→ s, q —b→ r (dead), with s and r looping on a and b. These 4 states are pairwise distinguishable, so the DFA is minimal.
+That is **(A)**.
+
+## 56 | db | SQL: natural join count
+H: S and T share only the column Bank_Manager.
+S: S has (Ramesh, Sunderajan), (Suresh, Ramgopal), (Mahesh, Sunderajan). T has (Sunderajan, 10000), (Ramgopal, 5000), (Sunderajan, 7000).
+Sunderajan: 2 rows in S × 2 rows in T = 4. Ramgopal: 1 × 1 = 1.
+count(∗) = **5** → **(C)**.
+
+## 57 | ga | Software Testing: equivalence classes
+H: The input classes are: a = 0, discriminant > 0, discriminant = 0 and discriminant < 0. Pick one test from each.
+S: a = 0: T1, T2 (same class). Discriminant = 0: T3 ($4 - 4 = 0$) and T4 ($144 - 144 = 0$). Discriminant > 0: T5 ($4 + 12$). Discriminant < 0: T6 ($1 - 16$).
+One per class: {T1 or T2}, {T3 or T4}, T5, T6. The option that matches is **T2, T4, T5, T6** → **(C)**.
+
+## 58 | pds | Recursion: tracing a function
+H: foo(n, r) = (n mod r) + foo(n/r, r): this adds up the digits of n in base r.
+S: foo(345, 10) = digit sum of 345 = 3 + 4 + 5 = **12** → **(B)**.
+
+## 59 | pds | Recursion: tracing a function
+H: With r = 2 it counts the 1-bits of n.
+S: $513 = 512 + 1 = (1000000001)_2$, which has **2** one-bits → **(D)**.
+
+## 60 | dl | Sequential Circuits: next state
+H: From the circuit: $D_P = R$, $D_Q = \overline{P + R}$ (the NOR gate), $D_R = Q \cdot \overline{R}$ (the AND gate).
+S: Present state P, Q, R = 0, 1, 0.
+$P^+ = R = 0$. $Q^+ = \overline{0 + 0} = 1$. $R^+ = 1 \cdot 1 = 1$.
+Next state **011** → **(D)**.
+
+## 61 | dl | Sequential Circuits: counter states
+H: Start at 000 and apply the same next-state equations until a state repeats.
+S: 000 → (P⁺ = 0, Q⁺ = 1, R⁺ = 0) **010** → **011** → (P⁺ = 1, Q⁺ = 0, R⁺ = 1·0 = 0) **100** → (0, $\overline{1}$ = 0, 0) **000**.
+The cycle is 000, 010, 011, 100: **4** distinct states → **(B)**.
+
+## 62 | cn | Distance Vector Routing: one update round
+H: N3 recomputes from its neighbours' **old** vectors (N2 and N4), now using cost 2 to N2.
+S: N3's neighbours are N2 (cost 2) with vector (1, 0, 6, 7, 3), and N4 (cost 2) with vector (8, 7, 2, 0, 4).
+To N1: min(2 + 1, 2 + 8) = 3. N2: min(2 + 0, 2 + 7) = 2. N3: 0. N4: min(2 + 7, 2 + 0) = 2. N5: min(2 + 3, 2 + 4) = 5.
+New vector (3, 2, 0, 2, 5) → **(A)**.
+
+## 63 | cn | Distance Vector Routing: count to infinity
+H: N2 now reports ∞ to N1. N3 must use N4's latest distance to N1.
+S: In the previous round N4 computed its distance to N1 from N3's old 7 and N5's 4: min(2 + 7, 4 + 4) = 8.
+In this round N3 gets N2's ∞ and N4's 8. The cost via N4 is $2 + 8 = 10$.
+So the new cost from N3 to N1 is **10** → **(C)**.
+
+## 64 | algo | Minimum Spanning Tree: pattern
+H: For each new vertex $v_j$ (j ≥ 3), the cheapest edge back is $(v_{j-2}, v_j)$ with weight $2j - 2$.
+S: MST = edge $(v_1, v_2)$ of weight 3, plus $(v_{j-2}, v_j)$ for $j = 3..n$:
+$3 + \sum_{j=3}^{n}(2j - 2) = 3 + (n - 2)(n + 1) = n^2 - n + 1$.
+Check with n = 4: $3 + 4 + 6 = 13 = 16 - 4 + 1$ ✔ → **(B)**.
+
+## 65 | algo | Minimum Spanning Tree: path length
+H: The MST edges are (1, 2) and $(j - 2, j)$. Odd and even vertices form two chains joined through $v_1$–$v_2$.
+S: The path $v_5 → v_3 → v_1 → v_2 → v_4 → v_6$ has edges of weight $(3+5) + (1+3) + 3 + (2+4) + (4+6) = 8 + 4 + 3 + 6 + 10 = 31$ → **(C)**.
