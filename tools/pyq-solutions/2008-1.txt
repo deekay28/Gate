@@ -1,0 +1,507 @@
+## 1 | em | Calculus: limits at infinity
+K: MCQ A 1
+H: sin x and cos x stay between −1 and 1, while x grows.
+S: Divide by x: $\frac{1 - \frac{\sin x}{x}}{1 + \frac{\cos x}{x}} \to \frac{1 - 0}{1 + 0} = 1$ → **(A)**.
+
+## 2 | dl | Set Theory: simplification
+K: MCQ D 1
+H: Combine the first two terms on P, then use De Morgan.
+S: $(P∩Q∩R) ∪ (P^c∩Q∩R) = Q ∩ R$. And $Q^c ∪ R^c = (Q ∩ R)^c$.
+So the expression is $(Q∩R) ∪ (Q∩R)^c = U$ → **(D)**.
+
+## 3 | em | Linear Algebra: unique solution
+K: MCQ D 1
+H: A unique solution exists iff the coefficient determinant is non-zero.
+S: $\det\begin{pmatrix}1&1&2\\1&2&3\\1&4&α\end{pmatrix} = 1(2α-12) - 1(α-3) + 2(4-2) = α - 5$.
+A unique solution exists for every $α \neq 5$. Among the options, 0, 1 and −1 all work, so the intended answer is "any real number" (other than 5) → **(D)**.
+
+## 4 | dl | IEEE 754: zero
+K: MCQ D 1
+H: Exponent bits all 0 and mantissa all 0 is a special pattern.
+S: 0x00000000 has sign 0, exponent 0 and fraction 0. This is the special value **+0** (not a normalised number) → **(D)**.
+
+## 5 | dl | K-maps: with don't cares
+K: MCQ A 1
+H: Use the don't cares to make the largest groups.
+S: The four corners (ab ∈ {00, 10}, cd ∈ {00, 10}) are 1 or X, giving $\overline{b}\,\overline{d}$.
+The cells ab = 00, 01 with cd = 00, 10 are all 1, giving $\overline{a}\,\overline{d}$.
+These cover every 1: $f = \overline{b}\,\overline{d} + \overline{a}\,\overline{d}$ → **(A)**.
+
+## 6 | dl | Number Systems: radix
+K: MCQ D 1
+H: $121_r = r^2 + 2r + 1 = (r + 1)^2$ and $11_r = r + 1$.
+S: $\sqrt{(r+1)^2} = r + 1$ holds for **every** base in which the digit 2 exists, i.e. $r > 2$ → **(D)**.
+
+## 7 | algo | Graph Algorithms: connected components
+K: MCQ C 1
+H: One DFS/BFS sweep over all vertices.
+S: Run DFS from each unvisited vertex and count the starts. Every vertex and edge is processed once: $Θ(m + n)$ → **(C)**.
+
+## 8 | dl | Logic Circuits: solving for an input function
+K: MCQ C 1
+H: $f = f_1 f_2 + f_3$. $f_1 f_2$ must cover the minterms of f missing from $f_3$, and nothing outside f.
+S: f has 8 that $f_3$ lacks, so $f_1f_2$ must contain 8. $f_1f_2 ⊆ f_1 = \{4,5,6,7,8\}$ and must lie inside f = {1, 6, 8, 15}.
+So $f_1 f_2 ⊆ \{6, 8\}$ and contains 8. Of the options only $f_2 = Σm(6, 8)$ works: $f_1f_2 = \{6, 8\}$ ✔ → **(C)**.
+
+## 9 | toc | Language Classes: primes in unary
+K: MCQ D 1
+H: Pumping a string of prime length produces lengths in an arithmetic progression, which must hit a composite.
+S: $\{a^p \mid p \text{ prime}\}$ is not regular (pumping lemma) and not context-free (unary CFLs are regular, by Parikh's theorem). A Turing machine can test primality, so it is decidable → **(D)**.
+
+## 10 | toc | Decidability: properties
+K: MCQ B 1
+H: Questions about regular languages are decidable. Equivalence of CFLs or PDAs, and regularity of a CFL, are not.
+S: I. Is the intersection of two regular languages infinite? Build the product DFA and check for a cycle — **decidable**.
+II. Is a CFL regular? Undecidable. III. Do two PDAs accept the same language? Undecidable.
+IV. Is a grammar context-free? Check that every left side is a single non-terminal — **decidable**.
+I and IV → **(B)**.
+
+## 11 | cd | LR Parsing: handles
+K: MCQ D 1
+H: A handle is what gets reduced **next**, and where.
+S: A handle is the production used in the next reduction, together with the position in the sentential form where its right-hand side occurs → **(D)**.
+
+## 12 | cd | Code Optimisation: intermediate code
+K: MCQ A 1
+H: Intermediate code does not depend on the machine.
+S: Optimisations done on the intermediate code are machine-independent. The same optimiser works for every back end, which makes the compiler easier to port to new target processors → **(A)**.
+
+## 13 | toc | Decidability: L and its complement both r.e.
+K: MCQ D 1
+H: Run the recognisers for L and $\overline{L}$ side by side.
+S: Every string is in exactly one of L and $\overline{L}$, so one of the two machines must accept. Running both in parallel always halts, so L is **recursive** → **(D)**.
+
+## 14 | cn | Transport Layer: application data size
+K: MCQ A 1
+H: TCP is a byte stream. It splits data into segments itself.
+S: The application can hand TCP data of **any size**. TCP breaks it into segments (and IP fragments if needed) → **(A)**.
+
+## 15 | db | Relational Calculus: universal quantifier
+K: MCQ C 1
+H: $∀t\,P(t) ≡ ¬∃t\,¬P(t)$.
+S: "Every tuple in r satisfies P" is "there is no tuple in r failing P": $¬∃t ∈ r(¬P(t))$, which is III only → **(C)**.
+
+## 16 | db | Indexing: clustering index
+K: MCQ A 1
+H: A clustering index is on an ordering field that is not a key.
+S: A **primary** index is on an ordering key field. A **clustering** index is on an ordering **non-key** field (many records share each value) → **(A)**.
+
+## 17 | cn | Sockets: SYN
+K: MCQ D 1
+H: Which call starts the three-way handshake?
+S: The client's `connect()` sends the SYN segment. socket, bind and listen send nothing → **(D)**.
+
+## 18 | pds | C Programming: conditional operator
+K: MCQ A 1
+H: The expression computes the maximum of x, y and z.
+S: If x > y it takes max(x, z), else max(y, z): this is max(x, y, z).
+Only (A) has maximum 4: x = 3, y = 4, z = 2 → **(A)**.
+
+## 19 | algo | Graph Traversal: BFS order
+K: MCQ C 1
+H: In BFS, all neighbours of a vertex are visited before neighbours of later vertices.
+S: Start at Q: its neighbours M, N, P come next (any order). Then M's unvisited neighbour R, then N's (or P's) neighbour O.
+QMNPRO fits. QMNPOR puts O (from N or P) before R (from M), but M was dequeued first. MNOPQR and NQMPOR break the level order too → **(C)**.
+
+## 20 | os | File Systems: Unix block allocation
+K: MCQ D 1
+H: Unix inodes have direct pointers plus single, double and triple indirect blocks.
+S: Very large files use the indirect blocks, i.e. an **extension of indexed allocation** (multilevel index) → **(D)**.
+
+## 21 | em | Numerical Methods: trapezoidal error bound
+K: MCQ A 2
+H: Error $\le \frac{(b-a)h^2}{12}\max|f''|$.
+S: $f = xe^x$, $f'' = (x+2)e^x$, maximum on [1, 2] is $4e^2$.
+Need $\frac{h^2}{12} \cdot 4e^2 \le \frac{1}{3} \times 10^{-6}$, so $h^2 \le \frac{10^{-6}}{e^2}$ and $h \le \frac{10^{-3}}{e}$.
+Number of intervals $n = 1/h \ge 1000e$ → **(A)**.
+
+## 22 | em | Numerical Methods: Newton iteration
+K: MCQ C 2
+H: Find the fixed point: $x = \frac{1}{2}(x + R/x)$.
+S: $2x = x + R/x$, so $x^2 = R$. The iteration converges to $\sqrt{R}$ (it is Newton's method for $x^2 - R = 0$) → **(C)**.
+
+## 23 | dl | Graph Theory: planar graphs
+K: MCQ C 2
+H: Every planar graph is 4-colourable. Look at the largest colour class.
+S: The largest of 4 colour classes has at least n/4 vertices and is independent. Its complement is a vertex cover of size at most $n - n/4 = 3n/4$ ✔.
+(A) and (B) fail for disconnected graphs. (D) fails for $K_4$, whose largest independent set is 1 < 4/3 → **(C)**.
+
+## 24 | dl | Summations: odd vs even
+K: MCQ A 2
+H: Sum of the first k odd numbers is $k^2$. Sum of the first k even numbers is $k(k + 1)$.
+S: $P = k^2$ and $Q = k^2 + k$, so $P = Q - k$ → **(A)**.
+
+## 25 | em | Calculus: counting extrema
+K: MCQ B 2
+H: An extremum needs f′ to change sign.
+S: $f' = 12x^3 - 48x^2 + 48x = 12x(x - 2)^2$.
+At x = 0 the sign changes (minimum). At x = 2, $(x-2)^2 \ge 0$ so f′ does not change sign: not an extremum.
+**1** extremum → **(B)**.
+
+## 26 | dl | Boolean Algebra: simplification
+K: MCQ A 2
+H: Factor P out of the middle term.
+S: $P\overline{Q} + PR = P(\overline{Q} + R)$. Then $(P + \overline{Q}) \cdot P = P$.
+So the expression is $P(\overline{Q} + R)(\overline{P}\,\overline{R} + \overline{Q})$. With P = 1, $\overline{P}\,\overline{R} = 0$, giving $P(\overline{Q} + R)\overline{Q} = P\overline{Q}$ → **(A)**.
+
+## 27 | em | Probability: Markov chain
+K: MCQ C 2
+H: Add over Tuesday's subject.
+S: Monday CS. Tuesday CS (0.4) then Wednesday CS (0.4): 0.16. Tuesday Maths (0.6) then Wednesday CS (0.4): 0.24.
+Total $= 0.4$ → **(C)**.
+
+## 28 | em | Linear Algebra: eigenvalue 1
+K: MCQ A 2
+H: Triangular matrices show their eigenvalues on the diagonal.
+S: [[1, 0], [0, 0]]: 1, 0 ✔. [[0, 1], [0, 0]]: 0, 0. [[1, −1], [1, 1]]: $1 ± i$. [[−1, 0], [1, −1]]: −1, −1.
+Only **one** has eigenvalue 1 → **(A)**.
+
+## 29 | em | Probability: normal distributions
+K: MCQ A 2
+H: Standardise both. Symmetry of the normal curve gives the answer.
+S: $P(X \le -1) = P\left(Z \le \frac{-1-1}{2}\right) = P(Z \le -1)$.
+$P(Y \ge 2) = P\left(Z \ge \frac{2 - (-1)}{σ}\right) = P(Z \ge 3/σ)$.
+By symmetry these are equal when $3/σ = 1$, so $σ = 3$ → **(A)**.
+
+## 30 | dl | Predicate Logic: translation
+K: MCQ A 2
+H: "Every FSA has an equivalent PDA": for each x that is an FSA, some y is a PDA equivalent to x.
+S: The meaning is $∀x(fsa(x) → ∃y(pda(y) ∧ equivalent(x, y)))$. Option (A) writes this form.
+(C) and (D) claim that everything is an FSA (or a PDA), and (B) negates the claim → **(A)**.
+
+## 31 | dl | Propositional Logic: equivalences
+K: MCQ B 2
+H: Simplify each to a disjunction.
+S: I: $P ∨ ¬Q$. II: $¬(¬P ∧ Q) = P ∨ ¬Q$. III: $(P∧Q) ∨ (P∧¬Q) ∨ (¬P∧¬Q) = P ∨ ¬Q$.
+IV also contains $¬P ∧ Q$, so it is a tautology — different.
+I, II and III → **(B)**.
+
+## 32 | os | Disk: seek latency
+K: MCQ B 2
+H: The arm must speed up and slow down.
+S: For short seeks the time is dominated by **starting and stopping the arm** (inertia), so seek time is not proportional to distance → **(B)**.
+
+## 33 | coa | Addressing Modes: auto-increment
+K: MCQ C 2
+H: The register advances by the size of the item, to point at the next element.
+S: I. Self-relocating code uses PC-relative addressing, not auto-increment — false.
+II. The increment can use the existing adder or a simple incrementer; no extra ALU is required — false.
+III. The step depends on the operand size (1, 2, 4 or 8 bytes) — true.
+III only → **(C)**.
+
+## 34 | coa | Exceptions: return from exception
+K: MCQ D 2
+H: RFE switches back to user mode and restores the PC.
+S: RFE is a **trap-type** (privileged control-transfer) instruction. It must be **privileged**, since user code must not be able to jump into kernel mode state. It changes the mode and PC atomically, so **no exception may occur during it**.
+I, II and III → **(D)**.
+
+## 35 | coa | Multilevel Caches: inclusion
+K: MCQ A 2
+H: Inclusion means that everything in L1 is also in L2.
+S: L2 must be at least as large as L1 (IV). The write policies (I, II) and L2's associativity (III) are not necessary for inclusion; it can be enforced with back-invalidation.
+IV only → **(A)**.
+
+## 36 | coa | Pipelining: hazards
+K: MCQ B 2
+H: Find each statement's counter-example.
+S: I. A load followed by a use still needs a stall even with bypassing — **not true**.
+II. Register renaming removes all register WAR (and WAW) hazards — true.
+III. Dynamic prediction only reduces control penalties (mispredictions remain) — **not true**.
+I and III → **(B)**.
+
+## 37 | coa | Register Windows
+K: MCQ A 2
+H: Overlapping windows pass parameters in registers and keep locals there.
+S: With overlap, a call's parameters and locals live in registers, so memory accesses for **function locals and parameters** drop.
+Saves and restores still happen on window overflow or underflow, and instruction fetches are unaffected.
+I only → **(A)**.
+
+## 38 | coa | Pipelining: data TLB timing
+K: MCQ C 2
+H: The data TLB translates a virtual data address.
+S: The virtual data address exists only after **effective address calculation completes**, and that is the earliest the D-TLB can be used → **(C)**.
+
+## 39 | algo | Asymptotics: comparing growth
+K: MCQ D 2
+H: Take logs: $\log f = n$, $\log g = Θ(n\log n)$, $\log h = (\log n)^2$.
+S: Order: $h < f < g$.
+So $h(n) = O(f(n))$ and $g(n) = Ω(f(n))$ → **(D)**.
+
+## 40 | algo | Searching: majority in a sorted array
+K: MCQ B 2
+H: If x occurs more than n/2 times, its run is long. One binary search finds where it starts.
+S: Binary search for the first occurrence i of x (O(log n)). Then check whether $Y[i + n/2] = x$.
+Total $Θ(\log n)$ → **(B)**.
+
+## 41 | pds | B-Trees: maximum splits
+K: MCQ C 2
+H: Order 4: at most 3 keys per node, so a node splits on the 4th key. Ascending inserts cause the most splits.
+S: Inserting 1–10 in order: leaf splits happen at the 4th, 6th, 8th and 10th insertions (4 splits). The root then holds 3 keys and overflows on the last promotion, splitting once more.
+Maximum **5** splits → **(C)**.
+
+## 42 | dl | Graph Theory: union of two spanning trees
+K: MCQ D 2
+H: Two edge-disjoint spanning trees make the graph 2-edge-connected, but not necessarily 2-vertex-connected.
+S: (A) Each tree contributes at most $k - 1$ edges inside a k-vertex subset, so at most $2k - 2$ ✔. (B) Removing one edge leaves the other tree connected, so the min cut ≥ 2 ✔. (C) The two trees give two edge-disjoint paths ✔.
+(D) A cut vertex can exist (for example, two such graphs glued at one vertex), so two **vertex-disjoint** paths are not guaranteed → **(D)**.
+
+## 43 | algo | Quicksort: recurrence with a 1/5 split
+K: MCQ B 2
+H: In the worst allowed split, one side has n/5 and the other 4n/5.
+S: Partition costs about n comparisons. Then sort both sides: $T(n) \le T(n/5) + T(4n/5) + n$ → **(B)**.
+
+## 44 | algo | Complexity: pseudo-polynomial time
+K: MCQ B 2
+H: The input size of W in binary is log W, so $O(nW)$ is exponential in the input size.
+S: In unary, W takes W symbols, so $O(nW)$ is polynomial (A true). In binary, $W = 2^{\log W}$ makes it exponential, so (B) is **false**. Subset-sum is NP-complete (C, D true) → **(B)**.
+
+## 45 | algo | Shortest Paths: Dijkstra with negative edges
+K: MCQ D 2
+H: Dijkstra can fail with negative edges, but only if a finalised vertex later gets a shorter path. Run it and compare with the true distances.
+S: Running Dijkstra from a on this graph and then checking every edge, no edge (u, v) has $d(u) + w(u, v) < d(v)$. The negative edges never lead back into a vertex that was finalised too early.
+So the distances to **all vertices** are correct here → **(D)**.
+
+## 46 | pds | BST: reconstruction from postorder
+K: MCQ B 2
+H: The keys are 1..n, so the in-order traversal is known. The last postorder element is the root.
+S: Rebuild recursively with a stack (or by key ranges), placing each element once: $Θ(n)$ → **(B)**.
+
+## 47 | pds | Heaps: bulk insertion
+K: MCQ B 2
+H: Inserts need not be one at a time: append all n, then re-heapify.
+S: Append the new n elements and run build-heap on the 2n elements: $O(2n) = Θ(n)$ → **(B)**.
+
+## 48 | toc | Language Classes: false statement
+K: MCQ D 2
+H: Subsets of easy languages can be hard.
+S: (A), (B) and (C) are true. (D) is false: every language over Σ is a subset of $Σ^*$ (which is r.e.), including undecidable ones → **(D)**.
+
+## 49 | toc | Finite Automata: product construction
+K: MCQ MTA 2
+H: Product state (z, y): on a symbol each component moves on its own.
+S: With P = (1,1) as the start, the transitions are: P —a→ (2,1), P —b→ (2,2); (1,2) —a→ (2,2), —b→ (2,1); (2,2) —a→ (1,2), —b→ (1,1); (2,1) —a→ (1,1), —b→ (1,2).
+Option (A) (with R = (2,2), S = (2,1), Q = (1,2)) matches three of the four rows, but its row S should read a → P, b → Q. No option is exactly the product automaton.
+Answer books give (A). Since there is no official key and the options are flawed, every answer is accepted here.
+
+## 50 | toc | Grammars: true statements
+K: MCQ C 2
+H: ε-productions cannot always be removed: what if ε is in the language?
+S: I. Left recursion can always be removed (and introduced) — true.
+II. False: if ε ∈ L, the grammar needs some ε-production (at least S → ε).
+III. Right-linear grammars generate exactly the regular languages — true.
+IV. CNF rules A → BC make every internal branching binary — true.
+I, III and IV → **(C)**.
+
+## 51 | toc | Language Classes: matching
+K: MCQ C 2
+H: Which language captures "declare before use"? Counting parameters? Nesting? Palindromes?
+S: E (declared before use) ↔ $wcw$ (R): the copy language, the classic non-CF check.
+F (parameter counts match) ↔ $a^nb^mc^nd^m$ (P).
+G (matched parentheses) ↔ X → XbX | XcX | dXf | g (Q).
+H (palindromes) ↔ X → bXb | cXc | ε (S).
+E-R, F-P, G-Q, H-S → **(C)**.
+
+## 52 | toc | Finite Automata: NFA to regular expression
+K: MCQ C 2
+H: Each NFA has a start state, a loop state and a return arc. Read off the strings for the loop and the return.
+S: Read each machine's cycle: in P the loop state is entered on 0, loops on 1, and returns to the start on 1 then 0, giving $ε + 0(01^*1 + 00)^*01^*$ (1).
+In the same way Q gives (2), R gives (3) and S gives (4).
+P-1, Q-2, R-3, S-4 → **(C)**.
+
+## 53 | toc | Regular Sets: which are regular
+K: MCQ A 2
+H: Independent counts are regular. Counts tied together are not.
+S: I. $a^n b^{2m}$: n and m are independent = $a^*(bb)^*$ — regular.
+II. $n = 2m$ and III. $n \neq m$ need counting — not regular.
+IV. $xcy$ with $x, y ∈ \{a, b\}^*$ = $(a+b)^*c(a+b)^*$ — regular.
+I and IV → **(A)**.
+
+## 54 | cd | Runtime Environments: true statements
+K: MCQ A 2
+H: Recursion needs a stack. Nested procedures need access links. Returning functions needs heap-allocated environments.
+S: I. False: recursion needs one activation record per call.
+II. True: access links or displays are needed only for nested procedures.
+III. False: dynamic (stack or heap) allocation is exactly how recursion works.
+IV. False: a stack with access links handles nesting plus recursion.
+V. True: a returned function may refer to frames that have already been popped.
+II and V → **(A)**.
+
+## 55 | cd | LALR vs LR(1): conflicts
+K: MCQ B 2
+H: Merging LR(1) states with the same core can create R-R conflicts, never new S-R conflicts.
+S: The shift actions depend only on the cores, so an S-R conflict in an LALR state already exists in one of the merged LR(1) states. So LALR(1) has S-R conflicts **iff** LR(1) has them → **(B)**.
+
+## 56 | cn | TCP: slow start
+K: MCQ D 2
+H: Each ACK increases cwnd by one segment.
+S: In slow start, cwnd doubles every RTT: it grows **exponentially** → **(D)**.
+
+## 57 | cn | Subnetting: hosts per subnet
+K: MCQ C 2
+H: Count the 0 bits in the mask.
+S: 255.255.248.0 leaves $3 + 8 = 11$ host bits. Hosts $= 2^{11} - 2 = 2046$ → **(C)**.
+
+## 58 | cn | Token Bucket: burst duration
+K: MCQ B 2
+H: While sending at full speed, the bucket drains at (output − refill).
+S: The bucket holds 16 Mb and drains at $10 - 2 = 8$ Mbps. Duration $= 16/8 = 2$ s → **(B)**.
+
+## 59 | cn | Sockets: connect before accept
+K: MCQ A 2
+H: After listen(), the kernel completes handshakes into the backlog queue by itself.
+S: Once S has called listen(), the kernel answers the SYN and completes the three-way handshake, queuing the connection. accept() only takes it from the queue later.
+So the client's connect() **returns successfully** → **(A)**.
+
+## 60 | pds | C Programming: pointers to pointers
+K: MCQ B 2
+H: x is a copy (4). py points to c. ppz points to b, which points to c.
+S: `**ppz += 1` sets c = 5, and z = 5 (the value of c).
+`*py += 2` sets c = 7, and y = 7.
+`x += 3` gives x = 7.
+Return $7 + 7 + 5 = 19$ → **(B)**.
+
+## 61 | pds | Recursion: reversing input
+K: MCQ D 2
+H: Read a character and recurse until newline. Print it while unwinding.
+S: `?1` must read into c and test it: `(c = getchar()) != '\n'`. After the recursive call returns, `?2` prints the saved character: `putchar(c)`.
+This prints the input in reverse → **(D)**.
+
+## 62 | pds | Linked Lists: tracing
+K: MCQ B 2
+H: Each iteration swaps the values of p and p->next, then moves two nodes on.
+S: It swaps (1, 2), (3, 4) and (5, 6). Node 7 has no partner.
+Result: 2, 1, 4, 3, 6, 5, 7 → **(B)**.
+
+## 63 | os | Semaphores: building counting from binary
+K: MCQ C 2
+H: $x_b$ protects s (a mutex). $y_b$ is where processes wait.
+S: $x_b$ must start at 1 so the first process can enter. $y_b$ must start at 0 so that $P_b(y_b)$ blocks until a V wakes it.
+1 and 0 → **(C)**.
+
+## 64 | os | I/O: synchronous vs asynchronous
+K: MCQ A 2
+H: Both kinds of I/O end with a device interrupt.
+S: An ISR runs at the end of **both** synchronous and asynchronous I/O. So (A) "ISR in synchronous but not in asynchronous" is **not true** → **(A)**.
+
+## 65 | os | Deadlock: prevention vs avoidance
+K: MCQ A 2
+H: Only avoidance checks for safe states.
+S: Prevention breaks one of the four deadlock conditions by design. It does not check for safe states, so (A) is **not true**.
+(B), (C) and (D) correctly describe avoidance → **(A)**.
+
+## 66 | os | Processes: fork in a loop
+K: MCQ B 2
+H: Each fork doubles the number of processes.
+S: After n iterations there are $2^n$ processes, including the original. Children created $= 2^n - 1$ → **(B)**.
+
+## 67 | os | Paging: entry widths in a 3-level table
+K: MCQ D 2
+H: A page-table entry stores the base of the next table (or a frame). Its width depends on the alignment of what it points to.
+S: The second- and third-level tables each have $2^9$ entries × 4 B = 2 KB, so they are 2 KB-aligned: $36 - 11 = 25$ bits.
+Third-level entries point to 4 KB frames: $36 - 12 = 24$ bits.
+25, 25 and 24 → **(D)**.
+
+## 68 | db | Relational Algebra: equivalent queries
+K: MCQ D 2
+H: The natural join on the key {P, Q} keeps the (P, Q) pairs present in both relations.
+S: I. $Π_P(R ⋈ S)$: P of pairs in both.
+III. $Π_P(Π_{PQ}(R) ∩ Π_{PQ}(S))$: the same.
+IV. $A - (A - B) = A ∩ B$: the same.
+II. Joining only the P values matches a P from R with a different Q in S: not equivalent.
+I, III and IV → **(D)**.
+
+## 69 | db | Normal Forms: two schemas
+K: MCQ C 2
+H: Book has a transitive dependency to Price. Collection has only key dependencies.
+S: Book: keys {Title, Author} and {Catalog_no}. Publisher Title Year → Price: Price is non-prime and its determinant is not a superkey, so Book is **not in 3NF**. There is no partial dependency on a key, so it is in **2NF**.
+Collection (Title, Author, Catalog_no): TA → C and C → TA, both from keys, so BCNF (hence 3NF).
+→ **(C)**.
+
+## 70 | db | Indexing: secondary index blocks
+K: MCQ C 2
+H: A secondary index on a key is dense: one entry per record.
+S: Entry = 6 + 10 = 16 B, so 1024/16 = 64 entries per block.
+First level: 16384/64 = **256** blocks. Second level: 256/64 = **4** blocks → **(C)**.
+
+## 71 | coa | Cache: tag directory size
+K: MCQ D 2
+H: Lines = 64 KB / 16 B. Sets = lines / 2.
+S: 4096 lines, 2048 sets, so index 11 bits and offset 4 bits. Tag $= 32 - 11 - 4 = 17$ bits.
+Total $= 4096 \times 17 = 69632$ bits = **68 Kbits** → **(D)**.
+
+## 72 | coa | Cache: index conflicts
+K: MCQ B 2
+H: Addresses that differ by a multiple of (sets × block size) = 32 KB share an index.
+S: ARR[i][j] is at offset $8(1024i + j)$. Same index as ARR[0][0] when $8(1024i + j)$ is a multiple of 32768, i.e. $1024i + j$ is a multiple of 4096.
+ARR[4][0]: $4096$ ✔ → **(B)**.
+
+## 73 | coa | Cache: hit ratio
+K: MCQ C 2
+H: A 16-byte block holds two doubles. The loop goes in row-major (sequential) order.
+S: Each block gets one miss (the first double) and one hit (the second).
+Hit ratio **50%** → **(C)**.
+
+## 74 | algo | Recursion vs Iteration: running time
+K: MCQ B 2
+H: f1 makes two recursive calls with no memoisation. f2 is a single loop.
+S: f1: $T(n) = T(n-1) + T(n-2) + c$, which is exponential ($Θ(2^n)$ class).
+f2: one loop of n steps, $Θ(n)$ → **(B)**.
+
+## 75 | algo | Recurrences: computing values
+K: MCQ C 2
+H: Both compute $a_n = 2a_{n-1} + 3a_{n-2}$ with $a_0 = 0$, $a_1 = 1$.
+S: f2: $X[i] = Y[i-1] + Z[i-2] = 2X[i-1] + 3X[i-2]$, the same recurrence.
+0, 1, 2, 7, 20, 61, 182, 547, **1640**. Both return 1640 → **(C)**.
+
+## 76 | coa | Pipelining: delayed branch
+K: MCQ A 2
+H: The delay slot is the instruction right after the branch.
+S: With delayed branching, the instruction in the delay slot (the next instruction in memory) is **always executed**, taken or not → **(A)**.
+
+## 77 | coa | Pipelining: filling a delay slot
+K: MCQ D 2
+H: The moved instruction must not affect the branch condition (R1) and must not depend on anything after it.
+S: I1 computes R2, which I3 needs. I2 computes R4, which I4 needs. I3 computes R1, which the branch tests.
+I4 (STORE Memory[R4] ← R1) changes no register and does not affect the branch, so it can go in the delay slot → **(D)**.
+
+## 78 | dl | Recurrences: strings with no "00"
+K: MCQ D 2
+H: Classify by the last symbol.
+S: Ending in 1: any valid string of length n − 1 followed by 1 ($x_{n-1}$). Ending in 0: it must be "…10", so a valid string of length n − 2 followed by "10" ($x_{n-2}$).
+$x_n = x_{n-1} + x_{n-2}$ → **(D)**.
+
+## 79 | dl | Recurrences: computing a value
+K: MCQ MTA 2
+H: Start with $x_1 = 2$ (0, 1) and $x_2 = 3$ (01, 10, 11).
+S: $x_3 = 5$, $x_4 = 8$, $x_5 = 13$.
+13 is not among the options (5, 7, 8, 16), so this question has no correct option. Every answer is accepted here.
+
+## 80 | algo | Dynamic Programming: subset-sum recurrence
+K: MCQ B 2
+H: Either $a_i$ is left out or it is used.
+S: $X[i, j] = X[i-1, j] ∨ X[i-1, j - a_i]$ → **(B)**.
+
+## 81 | algo | Dynamic Programming: answer cell
+K: MCQ C 2
+H: Use all n elements with target W.
+S: $X[n, W]$ is true iff some subset of all n numbers sums to W → **(C)**.
+
+## 82 | db | ER to Tables: minimum count
+K: MCQ B 2
+H: Merge the many-one relationship R1 into M's table. The identifying relationship R2 is absorbed into the weak entity N.
+S: Tables: M (with P1 as a foreign key for R1), P, and N (with P1 as part of its key). **3** tables → **(B)**.
+
+## 83 | db | ER to Tables: attribute set
+K: MCQ A 2
+H: M's table absorbs R1.
+S: M's attributes plus P's key: {M1, M2, M3, P1} → **(A)**.
+
+## 84 | pds | Binary Search: finding the bug
+K: MCQ C 2
+H: Look for a case where i and j stop changing.
+S: With all 2s and x > 2: Y[k] < x always, so i = k. k reaches 8 with j = 9; then k = (8 + 9)/2 = 8 again forever: an **infinite loop** → **(C)**.
+
+## 85 | pds | Binary Search: the fix
+K: MCQ A 2
+H: Make the range shrink in every iteration.
+S: Change line 6 to `if (Y[k] < x) i = k + 1; else j = k - 1;`. Now k is excluded from the range each time, so the loop always ends → **(A)**.

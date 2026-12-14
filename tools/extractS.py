@@ -25,9 +25,9 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
         if first and y < 115 and not re.match(r'^Q[.,]?[\dlsoOGIL]', t): first = False; hy = y; top = y + 30; continue
         first = False
         if y > 1495: fy = y; bot = y - 12; continue
-        if re.search(r'(?i)carry|\bto Q|Q\.\s*\d+\s*[-—–]', txt) or re.match(r'^Q\.?\d*\s*[-—–]', t): marks.append((p, y, 'stop', 0)); continue
-        if re.match(r'^[QO0-9][.,]?[\dlsoOGIL.]{0,4}[._—-]*$', t) and re.search(r'[Q\d]', t): marks.append((p, y, 'q', t)); continue
-        if re.match(r'(?i)^(common data for|statement for)', txt): marks.append((p, y, 'cd', 0)); continue
+        if re.search(r'(?i)carry|\bto Q|Q\.\s*\d+\s*[-—–]\s*Q', txt) or re.match(r'^Q\.?\d*\s*[-—–]', t): marks.append((p, y, 'stop', 0)); continue
+        if re.match(r'^[QO0-9][.,]?[\dlsoOGILiSI.]{0,4}[._—-]*$', t) and re.search(r'[Q\d]', t): marks.append((p, y, 'q', t)); continue
+        if re.match(r'(?i)^(common data for|statement for)', txt): marks.append((p, y, 'cd', max(2, len(re.findall(r'\b\d{1,2}\b', txt))))); continue
         if t in ('Q.', 'General', 'Common', 'Linked'): marks.append((p, y, 'stop', 0))
     im = Image.open(f'{pdir}/p-{p:02d}.png').convert('L'); arr = np.array(im)
     # erase the (skewed) header and footer rules: long horizontal dark runs in those bands
@@ -43,7 +43,7 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
                 else: x += 1
     for r in rows:
         x, y, w, h = (int(r[k]) for k in ('left', 'top', 'width', 'height'))
-        if (y < hy + 40 and x > 0.75 * arr.shape[1]) or y >= fy - 4: arr[y - 2:y + h + 3, x - 2:x + w + 3] = 255
+        if (abs(y - hy) < 14 and x > 0.75 * arr.shape[1]) or y >= fy - 4: arr[y - 2:y + h + 3, x - 2:x + w + 3] = 255
     top = hy + 15
     pages[p] = (Image.fromarray(arr), top, bot, left)
 marks.sort()
@@ -51,7 +51,7 @@ qs = [m for m in marks if m[2] == 'q']
 for i, m in enumerate(qs):
     d = re.sub(r'\D', '', m[3])
     if d and int(d) != i + 1: print('label mismatch', i + 1, m)
-marks = [(m[0], m[1], m[2], qs.index(m) + 1 if m[2] == 'q' else 0) for m in marks]
+marks = [(m[0], m[1], m[2], qs.index(m) + 1 if m[2] == 'q' else m[3]) for m in marks]
 qs = [m for m in marks if m[2] == 'q']
 assert [m[3] for m in qs] == list(range(1, int(os.environ.get('NQ', 65)) + 1)), [m[3] for m in qs]
 def gap(p, y):
@@ -88,12 +88,12 @@ for i, (p, y, _, n) in enumerate(qs):
         if c is None: continue
         fn = f'q{n:02d}{"" if j == 0 else "-" + str(j)}.webp'; c.save(f'img/{key}/{fn}', 'WEBP', quality=60); imgs.append(fn)
     out.append(dict(n=n, text='', imgs=imgs, pages=[s[0] for s in segs], label=f'Q.{n}'))
-for (p, y, k, _) in marks:
+for (p, y, k, cnt) in marks:
     if k != 'cd': continue
     nq = next(m for m in qs if (m[0], m[1]) > (p, y))
     assert nq[0] == p
     c = crop(p, gap(p, y), gap(p, nq[1])); fn = f'cd{nq[3]}.webp'; c.save(f'img/{key}/{fn}', 'WEBP', quality=60)
-    for j in (nq[3], nq[3] + 1): out[j - 1]['imgs'].insert(0, fn)
-    print('common data', nq[3], nq[3] + 1)
+    for j in range(nq[3], nq[3] + cnt): out[j - 1]['imgs'].insert(0, fn)
+    print('common data', list(range(nq[3], nq[3] + cnt)))
 json.dump(out, open(f'q-{key}.json', 'w'), indent=1)
 print(key, len(out), 'multi', [(q['n'], q['imgs']) for q in out if len(q['imgs']) > 1])

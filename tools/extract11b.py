@@ -39,7 +39,7 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
                 else: x += 1
     for r in rows:
         x, y, w, h = (int(r[k]) for k in ('left', 'top', 'width', 'height'))
-        if (y < hy + 40 and x > 0.75 * arr.shape[1]) or y >= fy - 4: arr[y - 2:y + h + 3, x - 2:x + w + 3] = 255
+        if (abs(y - hy) < 14 and x > 0.75 * arr.shape[1]) or y >= fy - 4: arr[y - 2:y + h + 3, x - 2:x + w + 3] = 255
     top = hy + 15
     pages[p] = (Image.fromarray(arr), top, bot, left)
 marks.sort()
