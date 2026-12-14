@@ -15,13 +15,15 @@ for f in sorted(glob.glob(f'{tdir}/*.tsv')):
     lines = {}
     for r in rows: lines.setdefault((r['block_num'], r['par_num'], r['line_num']), []).append(r)
     top, bot, left, hy, fy = 130, 1540, 2000, 100, 1550
+    first = True
     for l in sorted(lines.values(), key=lambda l: int(l[0]['top'])):
         w = min(l, key=lambda r: int(r['left'])); x, y = int(w['left']), int(w['top'])
         txt = ' '.join(r['text'] for r in sorted(l, key=lambda r: int(r['left'])))
         if x >= col - 40: continue
         left = min(left, x)
         t = w['text']
-        if y < 112 and t != 'Q.': hy = y; top = y + 30; continue
+        if first and y < 115 and not re.match(r'^Q[.,]?[\dlsoOGIL]', t): first = False; hy = y; top = y + 30; continue
+        first = False
         if y > 1495: fy = y; bot = y - 12; continue
         if re.search(r'(?i)carry|\bto Q|Q\.\s*\d+\s*[-—–]', txt) or re.match(r'^Q\.?\d*\s*[-—–]', t): marks.append((p, y, 'stop', 0)); continue
         if re.match(r'^[QO0-9][.,]?[\dlsoOGIL.]{0,4}[._—-]*$', t) and re.search(r'[Q\d]', t): marks.append((p, y, 'q', t)); continue
@@ -51,7 +53,7 @@ for i, m in enumerate(qs):
     if d and int(d) != i + 1: print('label mismatch', i + 1, m)
 marks = [(m[0], m[1], m[2], qs.index(m) + 1 if m[2] == 'q' else 0) for m in marks]
 qs = [m for m in marks if m[2] == 'q']
-assert [m[3] for m in qs] == list(range(1, 66)), [m[3] for m in qs]
+assert [m[3] for m in qs] == list(range(1, int(os.environ.get('NQ', 65)) + 1)), [m[3] for m in qs]
 def gap(p, y):
     im, top, bot, left = pages[p]
     a = np.array(im)[:, max(0, left - 15):im.width - 30] < 150

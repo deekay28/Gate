@@ -301,7 +301,7 @@
     if (kind === 'full') { qs = pickFull(); title = `Full mock (${S.paper})`; dur = Math.round((180 * 60 * qs.length) / 65); }
     else if (kind === 'quick') { qs = shuffle(allQ()).slice(0, 10); title = `Quick 10 (${S.paper})`; dur = 25 * 60; }
     else if (kind === 'subject') { qs = shuffle(allQ().filter((q) => q.subject === subject)).slice(0, 15); title = `${subjName(subject)} test`; dur = qs.length * 180; }
-    else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${set > 1 || allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = Math.round((180 * 60 * qs.length) / 65); }
+    else if (kind === 'pyq') { qs = allQ().filter((q) => q.source === 'pyq' && q.year === year && (q.set || 1) === set).sort((a, b) => a.qno - b.qno); title = `GATE ${S.paper} ${year}${set > 1 || allQ().some((q) => q.source === 'pyq' && q.year === year && (q.set || 1) !== set) ? ` · Set ${set}` : ''}`; dur = 180 * 60; } // every GATE paper, whatever its length (60, 65 or 85 questions), ran for 3 hours
     if (!qs || !qs.length) { toast('No questions available for this test yet.'); return; }
     S.activeTest = { paper: S.paper, title, qids: qs.map((q) => q.id), dur, startedAt: Date.now(), resp: {}, marked: {}, seen: { 0: true }, cur: 0 };
     save(); location.hash = '#/test';

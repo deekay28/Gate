@@ -10,7 +10,7 @@ for x in q:
   x['pages']=x['pages'][:len([f for f in x['imgs'] if not f.startswith('cd')])]
 json.dump(q,open(f'q-{k}.json','w'),indent=1)
 P
-python3 -I remap55.py $K; python3 -I cleanfrag.py img/$K
+[ -z "$NOREMAP" ] && python3 -I remap55.py $K; python3 -I cleanfrag.py img/$K
 python3 - $K <<'P'
 from PIL import Image;import os,json,sys
 k=sys.argv[1];q=json.load(open(f'q-{k}.json'))

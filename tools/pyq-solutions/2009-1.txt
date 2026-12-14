@@ -1,0 +1,373 @@
+## 1 | dl | Group Theory: axioms
+K: MCQ A 1
+H: The group axioms are closure, associativity, identity and inverses.
+S: Associativity, identity and inverses are required. **Commutativity** is not: groups that have it are called abelian, and many groups (for example, matrix groups) lack it → **(A)**.
+
+## 2 | dl | Graph Theory: bipartite graphs
+K: MCQ A 1
+H: A graph with no odd cycle is bipartite.
+S: No odd cycle means the graph is bipartite, so 2 colours suffice. Being connected with $n \ge 2$ it has an edge, so it needs at least 2. Chromatic number **2** → **(A)**.
+
+## 3 | dl | Graph Theory: pigeonhole on degrees
+K: MCQ B 1
+H: In a connected graph with n vertices, the degrees lie in 1 … n − 1.
+S: Connected and $n > 2$, so no vertex has degree 0. The n degrees take at most $n - 1$ values (1 to n − 1), so by pigeonhole **at least two vertices have the same degree** → **(B)**.
+
+## 4 | dl | Relations: symmetry and antisymmetry
+K: MCQ D 1
+H: Look for a pair (a, b) without (b, a), and for a pair present both ways.
+S: (x, y) is in R but (y, x) is not, so R is **not symmetric**.
+(x, z) and (z, x) are both in R with x ≠ z, so R is **not antisymmetric** → **(D)**.
+
+## 5 | dl | Number Systems: octal to hex
+K: MCQ B 1
+H: Convert octal to binary (3 bits per digit), then regroup into 4 bits.
+S: $(1217)_8$ = 001 010 001 111 = 0010 1000 1111 = $(28F)_{16}$.
+Check: $1 \cdot 512 + 2 \cdot 64 + 1 \cdot 8 + 7 = 655 = 2 \cdot 256 + 8 \cdot 16 + 15$ ✔ → **(B)**.
+
+## 6 | dl | Logic Gates: NOR-only implementation
+K: MCQ B 1
+H: Write $AB + C$ as a product of sums.
+S: $AB + C = (A + C)(B + C) = \overline{\overline{A + C} + \overline{B + C}}$.
+That is NOR(NOR(A, C), NOR(B, C)): **3** NOR gates → **(B)**.
+
+## 7 | coa | Memory: chip count
+K: MCQ C 1
+H: Compare total bits needed with bits per chip.
+S: 256 KB $= 256K \times 8$ bits. Each chip holds $32K \times 1$ bit.
+Chips $= \frac{256K \times 8}{32K} = 8 \times 8 = 64$ → **(C)**.
+
+## 8 | coa | Interrupts: when they are serviced
+K: MCQ C 1
+H: An instruction is not abandoned half-way.
+S: The CPU checks for pending interrupts **after finishing the current instruction**, then jumps to the service routine → **(C)**.
+
+## 9 | os | Page Replacement: Belady's anomaly
+K: MCQ A 1
+H: Stack algorithms (LRU, Optimal) never show the anomaly.
+S: Belady's anomaly (more frames, more faults) can occur with **FIFO**. LRU and Optimal are stack algorithms, where the set of pages kept with k frames is always contained in the set kept with k + 1 frames → **(A)**.
+
+## 10 | os | Paging: page table entries
+K: MCQ B 1
+H: The page table is indexed by the virtual page number.
+S: The virtual page number is the **index**, so it need not be stored. The essential content is the **page frame number** (plus control bits) → **(B)**.
+
+## 11 | algo | Sorting: selection sort swaps
+K: MCQ A 1
+H: One swap per pass.
+S: Selection sort makes at most one swap in each of its $n - 1$ passes: $Θ(n)$ swaps → **(A)**.
+
+## 12 | toc | Grammars: generated language
+K: MCQ B 1
+H: Each step adds the same symbol at both ends. The derivation ends with a single a or b.
+S: $S → aSa \mid bSb$ builds a symmetric string, and $S → a \mid b$ puts one symbol in the middle. So the strings are exactly the **odd-length palindromes** (ε and even-length ones cannot be produced) → **(B)**.
+
+## 13 | algo | Shortest Paths: Bellman-Ford
+K: MCQ B 1
+H: Bellman-Ford only explores what the source can reach.
+S: After $|V| - 1$ rounds, an extra relaxation that still improves an edge reveals a negative cycle **reachable from the source**. Cycles not reachable from the source are never seen, so P is false → **(B)**.
+
+## 14 | algo | Complexity Classes: NP
+K: MCQ C 1
+H: NP-complete = in NP and NP-hard.
+S: (A) is not known (P might equal NP). (B) one NP problem being in P does not prove P = NP (only an NP-complete one would). (D) NP problems are decidable.
+(C) In NP and NP-hard means **NP-complete** → **(C)**.
+
+## 15 | toc | Regular Expressions: meaning
+K: MCQ C 1
+H: The expression forces two 0s, with anything before, between and after them.
+S: $(0+1)^*0(0+1)^*0(0+1)^*$ matches any string with **at least two 0s** (not necessarily adjacent) → **(C)**.
+
+## 16 | toc | Automata: facts
+K: MCQ D 1
+H: Which kind of machine loses power without nondeterminism?
+S: (A) minimal DFA is unique ✔. (B) NFA → PDA that ignores its stack ✔. (C) CFLs are decidable, so their complements are recursive ✔.
+(D) **False:** DPDAs are weaker than NPDAs (for example, even-length palindromes) → **(D)**.
+
+## 17 | cd | Compiler Phases: matching
+K: MCQ B 1
+H: Which phase uses each tool?
+S: Regular expressions → lexical analysis (3). Pushdown automata → syntax analysis (1). Dataflow analysis → code optimisation (4). Register allocation → code generation (2).
+P-3, Q-1, R-4, S-2 → **(B)**.
+
+## 18 | pds | Recursion: tracing with a pointer
+K: MCQ B 1
+H: `*f_p` carries the previous value. Each call returns the sum of the last two values: Fibonacci.
+S: fun(1) = 1, with *f_p = 1. fun(2): t = 1, f = 1 + 1 = 2, *f_p = 1. fun(3): t = 2, f = 2 + 1 = 3, *f_p = 2. fun(4): 3 + 2 = 5. fun(5): 5 + 3 = **8** → **(B)**.
+
+## 19 | ga | Software Engineering: coupling
+K: MCQ A 1
+H: The more a module depends on another's internals, the stronger (worse) the coupling.
+S: From strongest to weakest: content > common > control > stamp > data.
+I – II – III – IV – V → **(A)**.
+
+## 20 | cn | Web: HTML tables with rowspan and colspan
+K: MCQ C 1
+H: Lay the cells out on a grid, filling the spans.
+S: The grid is 3 × 3:
+Row 1: ab, cd, cd. Row 2: ab, ef, gh. Row 3: ik, ik, gh.
+Distinct cells per column: column 1 {ab, ik} = 2, column 2 {cd, ef, ik} = 3, column 3 {cd, gh} = 2 → ⟨2, 3, 2⟩.
+Cells per row: row 1 {ab, cd} = 2, row 2 = 3, row 3 {ik, gh} = 2 → ⟨2, 3, 2⟩ → **(C)**.
+
+## 21 | em | Probability: conditional probability
+K: MCQ B 2
+H: Find P(even) from P(odd) = 0.9 P(even), then use the conditional probability.
+S: $P(\text{even}) + 0.9P(\text{even}) = 1$, so $P(\text{even}) = 1/1.9 ≈ 0.526$ and each even face has $≈ 0.1754$.
+$P(\text{even} ∩ > 3) = P(4) + P(6) ≈ 0.351$.
+$P(>3) = \frac{0.351}{0.75} ≈ 0.468$ → **(B)**.
+
+## 22 | dl | Group Theory: generators of a cyclic group
+K: MCQ C 2
+H: Find the identity, then the order of each element.
+S: a is the identity (row a copies the header). $b \cdot b = a$, so b has order 2 — not a generator.
+$c \cdot c = b$ and $c^4 = b \cdot b = a$, so c has order 4 — a generator. Similarly $d \cdot d = b$, so d has order 4 — a generator.
+**c, d** → **(C)**.
+
+## 23 | dl | Predicate Logic: translation
+K: MCQ D 2
+H: "Gold and silver ornaments" means each ornament that is gold **or** silver.
+S: No ornament is both gold and silver, so ∧ would make the statement say nothing. The meaning is: anything that is gold or silver is precious: $∀x((G(x) ∨ S(x)) → P(x))$ → **(D)**.
+
+## 24 | dl | Logic: a new connective
+K: MCQ B 2
+H: From the table, $P □ Q$ is false only when P = F and Q = T: it is $P ∨ ¬Q$.
+S: $P □ ¬Q = P ∨ ¬(¬Q) = P ∨ Q$ → **(B)**.
+
+## 25 | em | Calculus: definite integral
+K: MCQ D 2
+H: $\frac{1 - \tan x}{1 + \tan x} = \tan\left(\frac{π}{4} - x\right)$.
+S: Substitute $u = π/4 - x$: $\int_0^{π/4} \tan u\,du = [-\ln \cos u]_0^{π/4} = -\ln\frac{1}{\sqrt{2}} = \frac{1}{2}\ln 2$ → **(D)**.
+
+## 26 | dl | Predicate Logic: equivalences
+K: MCQ B 2
+H: Move the negation through each quantifier.
+S: I: $¬∀xP ≡ ∃x¬P$. II: $¬∃xP ≡ ∀x¬P$. III: $¬∃x¬P ≡ ∀xP$. IV: $∃x¬P$.
+I and IV are the same → **(B)**.
+
+## 27 | dl | Finite State Machines: shortest input
+K: MCQ A 2
+H: Find which transition gives output 1 and ends in state (A, B) = (0, 1). Work backwards.
+S: From the table, the only transition into (0, 1) with output 1 is from (1, 0) on input 1.
+From (0, 0), input 1 leads to (0, 1) (output 0), and from (0, 1) input 0 leads to (1, 0). (From (0, 0), input 0 just stays at (0, 0).) No path of length 1 or 2 reaches (1, 0) and then makes the final move.
+Path: (0,0) —1→ (0,1) —0→ (1,0) —1→ (0,1) with output 1. Length **3** → **(A)**.
+
+## 28 | coa | Pipelining: stages with different delays
+K: MCQ B 2
+H: An instruction enters a stage when it has finished the previous stage **and** the previous instruction has left this stage.
+S: Finishing times for I1, I2, I3, I4, I1, I2, I3, I4 (stages S1 S2 S3 S4):
+I1: 2, 3, 4, 5. I2: 3, 6, 8, 10. I3: 5, 7, 9, 13. I4: 6, 9, 11, 15.
+I1: 8, 10, 12, 16. I2: 9, 13, 15, 18. I3: 11, 14, 16, 21. I4: 12, 16, 18, **23**.
+Total **23** cycles → **(B)**.
+
+## 29 | coa | Cache: set-associative with LRU
+K: MCQ D 2
+H: 16 blocks, 4-way → 4 sets. Set = block mod 4.
+S: Set 0 receives 0, 4, 8, 216 (full), then 8 (hit), then 48 (evicts 0), 32 (evicts 4), 92 (evicts the LRU, **216**).
+Set 3: 255, 3, 159, 63, then 155 evicts 255, so 3 stays. Set 1: 1, 133, 129, 73, so 129 stays. 8 is in set 0.
+**216** is not in the cache → **(D)**.
+
+## 30 | os | Deadlock: simulating requests
+K: MCQ A 2
+H: Simulate time step by step, tracking free units: R1 = 3, R2 = 2, R3 = 3, R4 = 2.
+S: t = 0: P1 takes 2 R2, P2 takes 2 R3, P3 takes 1 R4. t = 1: P1 takes 1 R3. t = 2: P2 takes 1 R4 and P3 takes 2 R1 (R1: 1 left).
+t = 3: P1 wants 2 R1, only 1 free, so it waits. t = 4: P2 takes the last R1.
+t = 5: P3 releases 2 R1, so P1 gets its 2 R1 and continues.
+From here every request can be met as resources are released (P2 finishes at 8, P3 at 9, and P1 gets 2 R4 after P2 and P3 release theirs). No cycle of waiting forms: **all processes finish** → **(A)**.
+
+## 31 | os | Disk Scheduling: SSTF
+K: MCQ B 2
+H: Always go to the nearest pending cylinder.
+S: From 50: 34 (16), 20 (14), 19 (1), 15 (4), 10 (5), 7 (3), 6 (1), 4 (2), 2 (2), 73 (71).
+Total $= 16+14+1+4+5+3+1+2+2+71 = 119$ ms → **(B)**.
+
+## 32 | os | Process States: transitions
+K: MCQ C 2
+H: The C transition (running → ready) means the OS can preempt.
+S: I. When a process terminates (D), a new process need not be admitted (A) right away — false.
+II. A blocked process can become ready (E) while another runs — true.
+III. Running → ready exists, so scheduling is preemptive — true. IV is then false.
+II and III → **(C)**.
+
+## 33 | os | Synchronization: test-and-set
+K: MCQ A 2
+H: Test-and-set gives mutual exclusion but no fairness.
+S: I. Deadlock-free: whenever X = 0, some waiting process gets in — true.
+II. Not starvation-free: an unlucky process may lose every race.
+III. No FIFO order is guaranteed.
+IV. False: test-and-set is atomic, so only one process enters.
+I only → **(A)**.
+
+## 34 | os | Paging: multilevel page tables
+K: MCQ B 2
+H: Large address spaces are mostly unused.
+S: A multilevel table only allocates the second-level tables for regions actually in use, so the **page table takes much less memory** than one huge single-level table. (It adds memory accesses, so A is wrong.) → **(B)**.
+
+## 35 | algo | Recurrences: master theorem
+K: MCQ A 2
+H: $T(n) = T(n/3) + cn$: a geometric series.
+S: $T(n) = cn(1 + 1/3 + 1/9 + \dots) ≤ \frac{3}{2}cn$. So $T(n) = Θ(n)$ (master theorem case 3) → **(A)**.
+
+## 36 | pds | Hashing: linear probing
+K: MCQ C 2
+H: Insert in the given order. On a collision, move to the next free slot.
+S: 12 → 2. 18 → 8. 13 → 3. 2 → 2 taken, 3 taken → 4. 3 → 3, 4 taken → 5. 23 → 3, 4, 5 taken → 6. 5 → 5, 6 taken → 7. 15 → 5, 6, 7, 8 taken → 9.
+That is table **(C)**.
+
+## 37 | pds | AVL Trees: maximum height
+K: MCQ B 2
+H: The fewest nodes for an AVL tree of height h: $N(h) = N(h-1) + N(h-2) + 1$.
+S: $N(0) = 1$, $N(1) = 2$, $N(2) = 4$, $N(3) = 7$, $N(4) = 12$.
+With 7 nodes the height can be at most **3** → **(B)**.
+
+## 38 | algo | Minimum Spanning Tree: Kruskal order
+K: MCQ D 2
+H: Kruskal adds edges in increasing weight. A heavier edge cannot come before a lighter one that is still usable.
+S: Weights from the figure: (b, e) 2, (e, f) 3, (a, c) 3, (b, c) 4, (f, g) 4, (c, d) 5, …
+In (D), (b, c) of weight 4 is added before (a, c) of weight 3, which Kruskal never does → **(D)**.
+
+## 39 | algo | Quicksort: guaranteed pivot quality
+K: MCQ B 2
+H: The pivot splits the array into n/4 and 3n/4.
+S: $T(n) = T(n/4) + T(3n/4) + O(n)$, which solves to $Θ(n \log n)$ (every level costs O(n), and there are $\log_{4/3} n$ levels) → **(B)**.
+
+## 40 | toc | Language Classes: intersection
+K: MCQ C 2
+H: $L_2 = a^*b^*c^*$: in $L_1$, a's after the c force n = 0.
+S: $L = \{a^mb^mc \mid m \ge 0\}$. It needs one counter (context-free) and is not regular (pumping lemma) → **(C)**.
+
+## 41 | toc | Finite Automata: reading a DFA
+K: MCQ C 2
+H: Track the last two symbols read.
+S: The middle state means "last symbol 0", and the accepting state means "last two symbols 00". A 1 sends us back to the start, and further 0s keep us in the accepting state.
+It accepts strings that **end with 00** → **(C)**.
+
+## 42 | cd | Compilers: true statements
+K: MCQ B 2
+H: Consider the counter-examples: recursion needs a stack, and some L-attributed definitions do work bottom-up.
+S: I. True: LL(1)/LR(1) parsing is linear.
+II. False: recursion needs a fresh activation record per call, which static allocation cannot give.
+III. False: L-attributed definitions based on LL grammars can be evaluated during bottom-up parsing (using markers).
+IV. True: optimisation can be done on source and on intermediate code.
+I and IV → **(B)**.
+
+## 43 | db | Conflict Serializability: four schedules
+K: MCQ B 2
+H: Draw edges for conflicting pairs. Acyclic means conflict-serializable.
+S: S1: $R_2[x] < W_1[x]$ gives T2 → T1, and $W_1[y] < W_2[y]$ gives T1 → T2. Cycle ✘.
+S2: every conflict gives T2 → T1 ($R_2x < W_1x$, $R_2y < W_1y$, $W_2y < W_1y$) ✔.
+S3: every conflict gives T1 → T2 ✔.
+S4: $R_2[x] < W_1[x]$ gives T2 → T1, and $W_1[y] < W_2[y]$ gives T1 → T2. Cycle ✘.
+S2 and S3 → **(B)**.
+
+## 44 | db | B+ Trees: counting leaf splits
+K: MCQ C 2
+H: A leaf holds 2 keys. Choose split positions to make later inserts split as often as possible.
+S: 10, 3 → [3, 10]. 6 → split (1): [3] [6, 10]. 8 → [6, 8, 10] splits (2): [6, 8] [10]. 4 → [3, 4]. 2 → [2, 3, 4] splits (3): [2, 3] [4]. 1 → [1, 2, 3] splits (4).
+Maximum **4** leaf splits → **(C)**.
+
+## 45 | db | Relational Division
+K: MCQ A 2
+H: Both I and II express "the R − S values paired with every value in S".
+S: I is the classic algebra definition of $r ÷ s$.
+II: t, for every u in s, appears in r with u — division in tuple calculus.
+III swaps the quantifiers (for every tuple of r …), which is different. IV is just a join.
+I and II → **(A)**.
+
+## 46 | cn | Network Security: RSA
+K: MCQ B 2
+H: RSA encrypts and decrypts **mod n**. The exponents are inverses **mod φ(n)**.
+S: I. $M' = M^e \bmod n$ and $M = (M')^d \bmod n$ ✔.
+III. $ed ≡ 1 \pmod{φ(n)}$ ✔.
+II (mod n) and IV (encrypting mod φ(n)) are wrong.
+I and III → **(B)**.
+
+## 47 | cn | TCP: sequence numbers from a clock
+K: MCQ A 2
+H: The 32-bit counter ticks every millisecond. Compare its full cycle with the 64 s lifetime.
+S: The low 32 bits of the clock repeat every $2^{32}$ ms $≈ 4.29 \times 10^6$ s.
+For the sequence numbers of a connection to keep ahead of the clock-based initial sequence numbers, they must advance at least $\frac{64}{2^{32}\ \text{ms}} = \frac{64}{4.29 \times 10^6\ \text{s}} ≈ 0.015$ per second → **(A)**.
+
+## 48 | cn | Error Detection: CRC and odd errors
+K: MCQ C 2
+H: Evaluate the error polynomial at x = 1.
+S: An error with an odd number of bits has E(1) = 1. If $(1 + x)$ divides G(x), then G(1) = 0, and every multiple of G has value 0 at 1, so E cannot be a multiple of G. Every odd error is caught → **(C)**.
+
+## 49 | ga | Software Engineering: data flow diagrams
+K: MCQ C 2
+H: Recall the DFD rules.
+S: I. The context diagram shows the whole system as one bubble — true.
+II. External entities need not appear at every DFD level — false.
+III. DFDs show data, not control — true.
+IV. A data store connects only through processes — false.
+I and III → **(C)**.
+
+## 50 | ga | Software Engineering: cyclomatic complexity
+K: MCQ D 2
+H: V(G) = E − N + 2 = decisions + 1 = number of independent paths.
+S: I. V(G) equals the number of linearly independent circuits (in the graph with an exit-to-entry edge) — true.
+II. Decisions + 1 — true.
+III. It equals the number of independent paths for basis path testing — true.
+All three → **(D)**.
+
+## 51 | os | Disk Addressing: triple to sector number
+K: MCQ C 2
+H: Sector number = c × (sectors per cylinder) + h × (sectors per track) + s.
+S: 20 surfaces × 63 = 1260 sectors per cylinder.
+$400 \times 1260 + 16 \times 63 + 29 = 504000 + 1008 + 29 = 505037$ → **(C)**.
+
+## 52 | os | Disk Addressing: sector number to triple
+K: MCQ C 2
+H: Divide by 1260, then by 63.
+S: $1039 < 1260$, so c = 0. $1039 = 16 \times 63 + 31$, so h = 16 and s = 31.
+⟨0, 16, 31⟩ → **(C)**.
+
+## 53 | algo | Dynamic Programming: LCS recurrence
+K: MCQ C 2
+H: If the last characters differ, drop one of them.
+S: When X[i−1] = Y[j−1]: $l(i, j) = l(i-1, j-1) + 1$ (so A and B are wrong).
+When they differ: $l(i, j) = \max(l(i-1, j),\ l(i, j-1))$ → **(C)**.
+
+## 54 | algo | Dynamic Programming: fill order
+K: MCQ B 2
+H: L[i][j] needs L[i−1][j−1], L[i−1][j] and L[i][j−1].
+S: All three are above or to the left. Both row-major and column-major order compute them before L[i][j] → **(B)**.
+(A is unnecessary: only row and column 0 need 0. D demands more than needed.)
+
+## 55 | db | SQL: nested NOT IN
+K: MCQ D_or_A 2
+H: Work from the inside out. The inner query returns the non-blue parts.
+S: Innermost: pids of **non-blue** parts. Middle: catalog sids whose pid is NOT non-blue, i.e. suppliers who supplied a **blue** part. Outer: suppliers NOT among those.
+So the query returns the suppliers who have **not supplied any blue part**. No option says this exactly. The closest is (D) (it includes suppliers who supply nothing, as the query does), and many answer books give (A).
+With no official key, both (D) and (A) are accepted here → **(D)**.
+
+## 56 | db | Normal Forms: keys only
+K: MCQ A 2
+H: If every non-trivial FD has a key on its left, the schema is in BCNF.
+S: In Suppliers the FDs come only from the keys sid and (sname, city). Parts and Catalog likewise have only key FDs.
+Every determinant is a superkey, so the schema is in **BCNF** → **(A)**.
+
+## 57 | cn | Sliding Window: sequence number bits
+K: MCQ D 2
+H: Count how many frames fit in the link during the propagation time.
+S: Transmitting one frame takes $1000/10^6 = 1$ ms. Propagation takes 25 ms, so 25 frames are in transit at once.
+Distinct sequence numbers ≥ 25 needs $l = 5$ bits ($2^5 = 32$) → **(D)**.
+
+## 58 | cn | Sliding Window: idle time
+K: MCQ C 2
+H: The ack for the first frame rides back on a 1 ms data frame.
+S: 32 frames take 32 ms to send.
+Frame 1 arrives at 1 + 25 = 26 ms. The piggy-backed ack frame takes 1 ms to send and 25 ms to propagate, so it arrives at 52 ms.
+The sender waits $52 - 32 = 20$ ms → **(C)**.
+
+## 59 | pds | Heaps: checking an array
+K: MCQ C 2
+H: Children of index i (0-based) are at 2i + 1 and 2i + 2.
+S: (A) 12 has child 13 ✘. (B) 14 has child 16 ✘. (D) 12 has child 16 ✘.
+(C) 25 → 14, 16. 14 → 13, 10. 16 → 8, 12. All valid ✔ → **(C)**.
+
+## 60 | pds | Heaps: two deletions
+K: MCQ D 2
+H: Delete-max: move the last element to the root, then sift it down.
+S: Start {25, 14, 16, 13, 10, 8, 12}.
+Delete 25: 12 goes to the root → swap with 16 → {16, 14, 12, 13, 10, 8}.
+Delete 16: 8 goes to the root → swap with 14 → swap with 13 → {14, 13, 12, 8, 10} → **(D)**.
