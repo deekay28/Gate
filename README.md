@@ -23,10 +23,10 @@ GateMentor is a free GATE preparation app for **CS (Computer Science & IT)** and
 
 | Paper | Previous-year questions | Practice questions | Flashcards |
 |---|---|---|---|
-| CS | 1985 (31 papers: 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 + 3 predicted papers (CS1–CS3, 195 questions) | 40 |
-| DA | 195 (2024, 2025, 2026) | 78 + 2 predicted papers (DA1–DA2, 130 questions) | 32 |
+| CS | 1985 (31 papers: 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 ×3, 2015 ×3, 2016 ×2, 2017 ×2, 2018, 2019, 2020, 2021 ×2, 2022, 2023, 2024 ×2, 2025 ×2, 2026 ×2) | 82 + 133 extra Engineering Maths & Aptitude + 3 predicted papers (CS1–CS3, 195 questions) | 40 |
+| DA | 195 (2024, 2025, 2026) | 78 + 66 extra Aptitude + 2 predicted papers (DA1–DA2, 130 questions) | 32 |
 
-The General Aptitude section of predicted set 1 is shared by CS1 and DA1, and set 2's by CS2 and DA2; CS3 has its own. Sets 2 and 3 are generated from compact specs: edit `tools/predicted/setN.py`, then run `python3 tools/gen-predicted.py 2 3` (it also shuffles which letter is the correct MCQ option).
+The General Aptitude section of predicted set 1 is shared by CS1 and DA1, and set 2's by CS2 and DA2; CS3 has its own. Sets 2 and 3 are generated from compact specs: edit `tools/predicted/setN.py`, then run `python3 tools/gen-predicted.py 2 3` (it also shuffles which letter is the correct MCQ option). The extra Engineering Maths (67) and General Aptitude (66) practice bank works the same way: edit `tools/predicted/practice_em_ga.py`, then run `python3 tools/gen-predicted.py practice_em_ga`.
 
 **Previous-year questions** are shown as crops of the official question papers, so diagrams and maths look exactly as in the exam. Answers are checked against the **official answer keys** (including "marks to all" and multiple accepted answers). Hints and step-by-step solutions were written for GateMentor. Where no official key exists (GATE 2010 and earlier), the answers were worked out and the app labels them "worked answers".
 
