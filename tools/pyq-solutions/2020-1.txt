@@ -1,0 +1,335 @@
+## 1 | ga | Verbal Aptitude: prepositions
+H: A future duration ("in six months' time") vs a period up to now ("the last three weeks").
+S: "confident of speaking English **within** six months as he has been practising regularly **for** the last three weeks" → **(D)**.
+
+## 2 | ga | Verbal Aptitude: contrast
+H: "but" signals the opposite of "excellent".
+S: Knowledge was excellent **but** classroom performance was **extremely poor** → **(A)**.
+
+## 3 | ga | Verbal Aptitude: analogy
+H: Cook (verb) : Cook (the person). Fly (verb) : ?
+S: The person who cooks is a cook, and the person who flies is a **flyer** → **(A)**.
+
+## 4 | ga | Verbal Aptitude: inference
+H: Who does the passage say depends on the glaciers for water?
+S: The passage says billions of people depend on glaciers for fresh water and that glaciers are melting, so **billions of people are affected by melting glaciers** → **(D)**. The other options aren't supported.
+
+## 5 | ga | Analytical Aptitude: cheapest route
+H: Cost = edge costs + toll at each toll node passed (a, e: ₹200; b, c, d, f: ₹100).
+S: 1-a-c-2: 200 + 100 + 100 + tolls 200 + 100 = 700.
+1-f-b-2: 100 + 0 + 200 + tolls 100 + 100 = **500**.
+1-b-2: 300 + 200 + toll 100 = 600.
+1-f-e-2: 100 + 100 + 200 + tolls 100 + 200 = 700.
+Cheapest → **(B)**.
+
+## 6 | ga | Verbal Aptitude: inference
+H: "Destination-based tax … imposed at the point of usage" is stated directly.
+S: GST is levied where goods and services are consumed, so it is **imposed at the point of usage** → **(D)**. GST does have a UT component and does not include all indirect taxes.
+
+## 7 | ga | Quantitative Aptitude: number patterns
+H: P, R, T are $3^1, 3^3, 3^5$.
+S: The pattern is $3^1, 3^2, 3^3, 3^4, 3^5$, so $Q = 9$ and $S = 81$, giving $Q + S = \mathbf{90}$ → **(C)**.
+
+## 8 | ga | Quantitative Aptitude: mensuration
+H: Each circle's diameter is the ring width $b - a$.
+S: Ring area $= \pi(b^2 - a^2)$. Each circle has radius $\tfrac{b-a}{2}$ and area $\tfrac{\pi}{4}(b-a)^2$.
+Unpainted area $= \pi(b^2 - a^2) - n\cdot\tfrac{\pi}{4}(b-a)^2 = \pi\left[(b^2 - a^2) - \tfrac n4 (b - a)^2\right]$ → **(A)**.
+
+## 9 | ga | Quantitative Aptitude: geometry
+H: Perpendicular lines make a right-angled triangle with the x-axis.
+S: The two lines and the x-axis form a triangle with a 90° angle where the lines meet. Its other two angles are α and β, so $\alpha + \beta = \mathbf{90°}$ → **(B)**.
+
+## 10 | ga | Data Interpretation: profit
+H: Add up the five years' revenue and compare it with 5 × 500.
+S: Revenue $= 500 + 700 + 800 + 600 + 400 = 3000$. Expenditure $= 5 \times 500 = 2500$.
+Profit $= \tfrac{500}{2500} = \mathbf{20\%}$ profit → **(C)**.
+
+## 11 | em | Increasing functions
+H: Check the sign of the derivative on [0, 1].
+S: I: $-e^{-x} < 0$, so decreasing.
+II: $2x - \cos x$ is $-1$ at $x = 0$, so not increasing everywhere.
+III: $\tfrac{3x^2}{2\sqrt{x^3 + 1}} \ge 0$, so increasing.
+**III only** → **(A)**.
+
+## 12 | algo | Recurrences
+H: After k steps the argument is $n^{1/a^k}$. Stop when it reaches b.
+S: $n^{1/a^k} = b \Rightarrow a^k = \log_b n \Rightarrow k = \log_a \log_b n$.
+Each level adds 1, so $T(n) = \Theta(\log_a \log_b n)$ → **(A)**.
+
+## 13 | coa | Interrupts and DMA
+H: Vectored interrupts identify the device without polling. During DMA the bus has only one master at a time.
+S: I: daisy chaining sets interrupt priority. True.
+II: a vectored interrupt supplies the source, so no polling is needed. False.
+III: polling checks status bits periodically. True.
+IV: the CPU and the DMA controller can't both be bus masters at the same time. False.
+**I and III only** → **(C)**.
+
+## 14 | coa | Data path control sequence
+H: Fetch the instruction first, then load the operands into the ALU's temporary registers.
+S: (3) PCr, MARw, MEMr: fetch.
+(5) MDRr, IRw: load IR.
+(2) R1r, TEMP1w: first operand.
+(1) R2r, ALUadd, TEMP2w: add.
+(4) TEMP2r, R0w: store.
+Order 3, 5, 2, 1, 4 → **(C)**.
+
+## 15 | pds | BST traversals
+H: The first element of a preorder is the root. Split the rest into < root and > root.
+S: Root 15. Left subtree: 10 (right child 12 with left child 11). Right subtree: 20 (left child 18 with children 16, 19).
+Postorder: 11, 12, 10, 16, 19, 18, 20, 15 → **(B)**.
+
+## 16 | pds | AVL tree insertion
+H: The tree has at most $n + n^2$ nodes, so each insertion costs $O(\log(n^2))$.
+S: There are $n^2$ insertions at $\Theta(\log(n^2)) = \Theta(\log n)$ each, for a total of $\Theta(n^2\log n)$ → **(C)**.
+
+## 17 | toc | Regular expressions
+H: Test each expression on short strings with an odd number of 1s, such as 1, 01, 10.
+S: None of the four expressions describes exactly the strings with an odd number of 1s. For example, (B) requires the string to end in 1, so it misses "10". (C) requires a leading 1, so it misses "01". (A) and (D) also accept strings with an even number of 1s, or miss valid ones. The official key gave **marks to all**.
+
+## 18 | toc | Regular languages
+H: Try a non-regular $L_1$ together with $L_2 = \Sigma^∗$.
+S: I: $L_1 \cup \Sigma^∗ = \Sigma^∗$ is regular even when $L_1$ isn't. False.
+II: any language is an infinite union of singletons, so infinite union doesn't preserve regularity. False.
+**Neither** → **(D)**.
+
+## 19 | cd | Compiler facts
+H: When is the symbol table used? What needs dynamic allocation?
+S: I: the symbol table is used in every phase, including semantic analysis and code generation. False.
+II: languages with recursion and dynamic data need heap or stack allocation at run time. Per the key, this is true.
+III: "declare before use" is checked by the semantic analyser, not by syntax analysis. False.
+**II only** → **(C)**.
+
+## 20 | toc | DCFL and LL(k)
+H: A deterministic PDA can push a's and decide at the end. An LL(k) parser must choose a production before seeing the b's.
+S: $L = \{a^n\} \cup \{a^nb^n\}$ is deterministic context-free (push a's, then match the b's if any arrive). So I is true and II is false.
+An LL(k) parser must decide between the two forms after reading only k symbols, which is impossible when $n > k$. So it is not LL(k) for any k, and III is true.
+**I and III** → **(C)**.
+
+## 21 | os | Memory allocation holes
+H: Best fit picks the smallest hole that is big enough, so it leaves the smallest leftover.
+S: Best fit chooses the hole with the minimum size ≥ request, so the hole it leaves is never larger than the one first fit leaves → **(C)**.
+
+## 22 | os | Process states
+H: Can a blocked process be scheduled directly?
+S: Running → ready (preemption), ready → running (dispatch) and blocked → ready (I/O done) are valid. Blocked → running is not.
+**I, II and IV** → **(C)**.
+
+## 23 | db | SQL with a subquery
+H: The subquery returns the average cost of part P4.
+S: P4 costs are 200 and 250, so the average is 225.
+Catalogue rows with cost > 225: (S2, P5, 250), (S3, P1, 250), (S3, P5, 300), (S3, P4, 250).
+Joined with suppliers this gives **4** rows (the query has no DISTINCT) → **(A)**.
+
+## 24 | db | ER diagrams
+H: Weak entities and their identifying relationships use double borders.
+S: The identifying relationship of a weak entity set is drawn as a **diamond with a double border** → **(A)**.
+
+## 25 | cn | Router functions
+H: Does a router change the TTL? Does it reassemble fragments?
+S: I: routers do modify packets (TTL, checksum). False.
+II: static routes work, so no routing protocol is required. True.
+III: reassembly happens only at the destination. False.
+**II only** → **(D)**.
+
+## 26 | pds | Sorted linked list
+H: Each insertion may need to scan the whole list.
+S: The i-th insertion costs up to $O(i)$, and $\sum i = \Theta(n^2)$ → **(C)**.
+
+## 27 | em | Counting relations
+H: A relation on a 3-element set is a subset of the 9 ordered pairs.
+S: Reflexive relations must contain the 3 diagonal pairs, which leaves $2^6$ choices out of $2^9$.
+$P = 2^6/2^9 = \mathbf{0.125}$.
+
+## 28 | em | Group theory
+H: Lagrange: a subgroup's order divides 35.
+S: The proper divisors of 35 are 1, 5 and 7. Groups of order 35 have subgroups of orders 5 and 7, so the largest proper subgroup has order **7**.
+
+## 29 | dl | Multiplexers
+H: The multiplexer selects one of 32 registers.
+S: $\log_2 32 = \mathbf{5}$ select lines.
+
+## 30 | dl | Decoders
+H: Byte-addressable 1 KB means 1024 addresses.
+S: Address lines $m = 10$ and decoder outputs $n = 2^{10} = 1024$, so $m + n = \mathbf{1034}$.
+
+## 31 | coa | Average memory access time
+H: Block = 256 B = 32 words. The miss penalty is 20 ns for the first word plus 5 ns for each of the other 31.
+S: Miss penalty $= 20 + 31 \times 5 = 175$ ns.
+$T = 0.94 \times 3 + 0.06 \times (3 + 175) = 2.82 + 10.68 = \mathbf{13.5}$ ns.
+
+## 32 | pds | C: pointer arithmetic on 2-D arrays
+H: `**a` is `a[0][0]` = 1.
+S: `a + **a + 2 = a + 3`, which points to row 3. `*(a + 3) + 3` points to `a[3][3]`.
+`a[3][3] = ` **19**.
+
+## 33 | pds | Double hashing
+H: The probe i address is $(h_1 + i\cdot h_2) \bmod 23$.
+S: $h_1(90) = 90 \bmod 23 = 21$ and $h_2(90) = 1 + (90 \bmod 19) = 1 + 14 = 15$.
+Probe 1: $(21 + 15) \bmod 23 = 36 \bmod 23 = \mathbf{13}$.
+
+## 34 | cd | Bottom-up parsing
+H: Count the reductions: one for each $B \to b$, one $S \to d$, and one for each $S \to aSB$.
+S: aaadbbb: d→S (1), then three rounds of b→B followed by aSB→S (3 + 3).
+Total $= 1 + 3 + 3 = \mathbf{7}$.
+
+## 35 | cn | Non-persistent HTTP
+H: In non-persistent mode each object needs its own TCP connection.
+S: 1 HTML page + 5 images $= \mathbf{6}$ connections.
+
+## 36 | toc | Decidability
+H: Rice's theorem covers non-trivial properties of L(M). A fixed step count can be simulated.
+S: $L_1$ (empty language), $L_3$ (not recursive) and $L_4$ (at least 21 members) are non-trivial semantic properties, so they are undecidable.
+$L_2$ only needs exactly 100 steps of simulation, so it is decidable.
+**$L_1, L_3, L_4$** → **(A)**.
+
+## 37 | em | Rank and determinant
+H: Try small examples: $A = \text{diag}(1, 0)$, $B = \text{diag}(0, 1)$.
+S: I: $\text{rank}(AB) = \text{rank}(A)\,\text{rank}(B)$ fails for that example ($0 \ne 1$). False.
+II: $\det(AB) = \det A \det B$. True.
+III: $\text{rank}(A + B) \le \text{rank} A + \text{rank} B$. True.
+IV: $\det(I + I) = 2^n > 2$ for $n \ge 2$. False.
+**II and III** → **(C)**.
+
+## 38 | dl | Logic circuits
+H: Read off the gates: b is inverted and ANDed with c, and the result is ORed with a.
+S: $z = a + \bar b c$.
+a = 1 gives minterms 4, 5, 6, 7. a = 0, b = 0, c = 1 gives minterm 1.
+$z = \sum(1, 4, 5, 6, 7)$ → **(B)**.
+
+## 39 | coa | IEEE 754 arithmetic
+H: Decode both numbers: sign, exponent − 127, 1.mantissa.
+S: 0x42200000: exponent 132 → $2^5$, mantissa 1.25, value 40.
+0xC1200000: exponent 130 → $2^3$, mantissa 1.25, value −10.
+$R3 = 40/(-10) = -4 = -1.0 \times 2^2$, which is sign 1, exponent 129: **0xC0800000** → **(B)**.
+
+## 40 | coa | Set-associative cache mapping
+H: 64 KB / 256 B = 256 lines; with 4 ways that is 64 sets, so 6 set bits after 8 offset bits.
+S: Set = (address >> 8) mod 64.
+A1: 0x42C8 → 0x08. A2: 0x5468 → 0x28. A3: 0x6A28 → 0x28. A4: 0x5E48 → 0x08.
+**A2 and A3 map to the same set** → **(B)**.
+
+## 41 | algo | Updating an MST
+H: Adding an edge to T creates exactly one cycle.
+S: Find the path from u to v in T (DFS in $O(|V|)$, since T has $|V| - 1$ edges). If the new edge is lighter than the heaviest edge on that path, T is no longer an MST.
+Worst case **Θ(|V|)** → **(D)**.
+
+## 42 | toc | Regular vs context-free
+H: In $L_1$, take x to be a single symbol.
+S: $L_1 = \{wxyx\}$ is all strings of the form $\ldots a \ldots a$ (some symbol appears twice with something between), which is regular.
+$L_2 = \{xy : |x| = |y|, x \ne y\}$ is context-free (guess the position where they differ), but not regular.
+→ **(A)**.
+
+## 43 | cd | L-attributed definitions
+H: An inherited attribute may depend only on the parent's inherited attributes and on siblings to its left.
+S: Rule 1: P.i uses A.i, and Q.i uses P.i (left sibling). This is L-attributed.
+Rule 2: X.i uses Y.s (a right sibling). This is not L-attributed.
+**Only Rule 1** → **(B)**.
+
+## 44 | os | Barrier synchronization
+H: The last process to arrive signals b, and each process passes the signal on.
+S: Nobody passes `wait(b)` until count = n, which means all n processes have finished section P. Then each one signals b for the next. This is a **barrier**: no process enters Q before all have finished P → **(A)**.
+
+## 45 | os | SSTF disk scheduling
+H: From cylinder 100, always go to the nearest pending request.
+S: 100 → 110 (R) → 115 (T) → 85 (Q) → 30 (S) → 155 (P).
+"Q is serviced after S" is **false**, since Q comes before S → **(B)**.
+
+## 46 | db | 3NF vs BCNF
+H: 3NF allows $X \to A$ with X not a superkey only when A is prime.
+S: A relation in 3NF but not in BCNF must have $X \to A$ with X not a superkey and **A a prime attribute** → **(A)**.
+
+## 47 | db | Conflict equivalence
+H: List every conflicting pair in the original schedule and check that each option keeps the same order.
+S: Conflicts: T2's RB and WB come before T1's WB; T2's RD comes before T1's WD; T1's RC comes before T2's WC.
+In (A), T2 does RB, WB, RD first, then T1 does RA, RC, WD, WB, then T2 does WC. Every conflicting pair keeps its order → **(A)**.
+
+## 48 | cn | CIDR allocation
+H: 1500 hosts need a /21 (2048 addresses). The block must be /21-aligned and inside 202.61.0.0/17.
+S: /21 alignment needs the third octet to be a multiple of 8. 84 is not.
+202.61.0.0/17 covers third octets 0–127, so 144 is outside.
+Valid: 202.61.104.0/21 and 202.61.64.0/21 → **(B)**.
+
+## 49 | em | Predicate logic
+H: Moving a quantifier out of the left side of an implication flips ∀ and ∃.
+S: $\forall x(p(x) \to W) \equiv \forall x(\lnot p(x) \lor W) \equiv \lnot\exists x\,p(x) \lor W \equiv \exists x\,p(x) \to W$, not $\forall x\,p(x) \to W$.
+So (C) is **not** valid → **(C)**.
+
+## 50 | algo | Reweighting shortest paths
+H: Add up $w'$ along a path: the f terms telescope.
+S: For a path $s \to \cdots \to t$: $w'(\text{path}) = w(\text{path}) + f(s) - f(t)$.
+Every s–t path shifts by the same constant, so the shortest paths are unchanged **for every f** → **(A)**.
+
+## 51 | pds | Range query in a BST
+H: Find a, then walk to b. Each step is a path or an in-order step.
+S: Searching costs $O(\log n)$ and reporting k elements costs $O(k)$, so the total is **Θ(log n + k)** → **(B)**.
+
+## 52 | em | Derangements with repeated letters
+H: The two L's (positions 1 and 3) must go to positions 2, 4, 5.
+S: Choose 2 of {2, 4, 5} for the L's: 3 ways. In each case, I, A and C fill the other 3 positions with one forbidden placement among them: $3! - 2! = 4$ ways.
+Total $= 3 \times 4 = \mathbf{12}$.
+
+## 53 | coa | Pipeline speedup with stalls
+H: Branches are 100% − 30% − 60% = 10% of instructions.
+S: Non-pipelined: 5 cycles × 0.4 ns = 2 ns per instruction.
+Pipelined CPI $= 1 + 0.3 \times 0.05 \times 50 + 0.1 \times 0.5 \times 2 = 1 + 0.75 + 0.1 = 1.85$. At 0.5 ns per cycle that is 0.925 ns.
+Speedup $= 2/0.925 \approx \mathbf{2.16}$.
+
+## 54 | coa | Expanding opcodes
+H: Count the encoding space: I-type instructions use $8 \times 2^{6+4}$ codes.
+S: Total $2^{16} = 65536$. I-type uses $8 \times 2^{10} = 8192$.
+Each R-type opcode uses $2^{12} = 4096$ codes (two 6-bit registers).
+$(65536 - 8192)/4096 = \mathbf{14}$.
+
+## 55 | em | Parity probability
+H: Pick an index j with $a_j = 1$ and pair each x with x flipped at position j.
+S: Flipping $x_j$ changes the parity of $\sum a_i x_i$. This pairs odd and even vectors one to one, so $P(\text{odd}) = \mathbf{0.5}$.
+
+## 56 | pds | C: static variables
+H: Both functions keep their `i` across calls. fun1's i keeps growing.
+S: fun1's i after successive calls fun1(5), fun1(4), …, fun1(1): 5, 9, 12, 14, 15.
+fun2's i adds these up: $5 + 9 + 12 + 14 + 15 = \mathbf{55}$.
+
+## 57 | pds | Heaps
+H: The maximum of a min-heap is a leaf.
+S: 1023 elements give 512 leaves. Finding the maximum of 512 elements takes **511** comparisons.
+
+## 58 | pds | C: fast exponentiation
+H: `tob` stores the bits of b (LSB first). `pp` squares ex at each bit and multiplies tot when the bit is 1.
+S: $4 = 100_2$ gives arr = [0, 0, 1].
+i = 0: ex = 9. i = 1: ex = 81. i = 2: tot = 81.
+So pp(3, 4) $= 3^4 = \mathbf{81}$.
+
+## 59 | algo | MST of a complete graph
+H: The cheapest edges have weight 1 (consecutive vertices).
+S: The path $v_1 - v_2 - \cdots - v_{100}$ uses 99 edges of weight 1, and no spanning tree can be cheaper, so the weight is **99**.
+
+## 60 | os | SJF vs round robin
+H: Draw both Gantt charts. All processes arrive at time 0, so turnaround = completion time.
+S: SJF: P3 (2), P4 (6), P2 (13), P1 (21). Average $= 42/4 = 10.5$.
+RR (q = 4): P1 0–4, P2 4–8, P3 8–10, P4 10–14, P1 14–18, P2 18–21. Completions 18, 21, 10, 14, average $= 63/4 = 15.75$.
+Difference $= \mathbf{5.25}$.
+
+## 61 | toc | Minimal DFA
+H: You only need the number of a's mod 6.
+S: Divisible by 2 but not by 3 means the count mod 6 is 2 or 4. A cyclic counter mod 6 is needed (all residues are distinguishable), so **6** states.
+
+## 62 | em | Edge colouring
+H: Edge chromatic number ≥ maximum degree. The new vertex s has degree 7.
+S: Degree of s is 7, the 3-side vertices have 4 + 1 = 5, and the 4-side vertices have 3 + 1 = 4.
+A proper colouring with 7 colours exists: colour $K_{4,3}$ with 4 colours (bipartite), then give s's 7 edges colours chosen to avoid conflicts. Minimum **7**.
+
+## 63 | os | Effective memory access time
+H: On a TLB miss, read the page table, then either access memory or service a page fault.
+S: TLB hit: $0.95(20 + 100) = 114$.
+TLB miss: $0.05\big[20 + 100 + 0.9(100) + 0.1(5000 + 0.2 \cdot 5000 + 100)\big] = 0.05(120 + 90 + 610) = 41$.
+EMAT $= 114 + 41 = \mathbf{155}$ ns.
+
+## 64 | db | B+ tree height
+H: Order p: $8p + 12(p - 1) \le 4096$.
+S: $20p \le 4108 \Rightarrow p = 205$.
+Two levels index 42,025 keys, which is too few. Three levels index $205^3 > 10^6$. So 3 index blocks + 1 record block = **4** disk accesses.
+
+## 65 | cn | TCP congestion window
+H: Slow start doubles cwnd every RTT up to ssthresh, then it grows by 1 MSS per RTT.
+S: RTT 6 ms, MSS 2 KB. cwnd: 2 (t = 0) → 4 → 8 → 16 → 32 (t = 24 ms).
+Then +2 KB per RTT: 34, 36, 38, 40, 42, **44** KB at t = 60 ms (still below the 50 KB receive window).
